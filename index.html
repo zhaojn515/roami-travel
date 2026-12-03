@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0f766e">
 <title>Roami Playbook v2.0 — Shenzhen Walking Routes</title>
-<meta name="description" content="12 curated walking routes in Shenzhen for international visitors. Curated by Roami Travel.">
+<meta name="description" content="13 curated routes · 36 field-verified stops in Shenzhen for international visitors. Measured walk times, metro exits, Chinese addresses for drivers. Curated by Roami Travel.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='none' stroke='%230f766e' stroke-width='2'/><path d='M16 0.5 L17.6 4.2 L14.4 4.2 Z' fill='%23fbbf24'/><path fill='%230f766e' d='M10.2 8.2h6.6c2.5 0 4.1 1.5 4.1 3.6 0 1.7-1.0 3.0-2.6 3.4L22.4 24h-3.3l-4.1-9.1H12.6V24h-2.4V8.2zm2.4 2.2v5.8h3.8c1.4 0 2.1-.85 2.1-1.9 0-1.05-.7-1.9-2.1-1.9h-3.8z'/></svg>">
 <style>
@@ -68,17 +68,19 @@ img { max-width: 100%; display: block; }
   position: fixed; inset: 0; z-index: 9999;
   background: linear-gradient(135deg, var(--green-900), var(--green-700));
   color: white;
-  display: flex; align-items: center; justify-content: center;
+  display: flex; align-items: flex-start; justify-content: center;
   padding: 24px;
+  overflow-y: auto;
 }
 .landing-card {
   background: white;
   color: var(--gray-900);
   border-radius: var(--radius-lg);
-  padding: 48px 32px;
-  width: 100%; max-width: 440px;
+  padding: 40px 28px;
+  width: 100%; max-width: 560px;
   box-shadow: var(--shadow-lg);
   text-align: center;
+  margin: auto;
 }
 .landing-logo {
   width: 72px; height: 72px;
@@ -89,7 +91,45 @@ img { max-width: 100%; display: block; }
   color: white;
 }
 .landing-title { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
-.landing-sub { font-size: 15px; color: var(--gray-500); margin-bottom: 32px; line-height: 1.5; }
+.landing-sub { font-size: 15px; color: var(--gray-500); margin-bottom: 20px; line-height: 1.5; }
+.landing-points { text-align: left; margin-bottom: 22px; display: flex; flex-direction: column; gap: 10px; }
+.landing-point {
+  font-size: 13px; color: var(--gray-700); line-height: 1.45;
+  background: var(--green-50); border: 1px solid var(--green-100);
+  border-radius: var(--radius-sm); padding: 10px 12px;
+}
+.landing-point strong { color: var(--green-900); }
+.landing-preview-title {
+  font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;
+  color: var(--gray-500); margin-bottom: 10px; text-align: left;
+}
+.landing-preview-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 24px;
+}
+.landing-preview-item { text-align: left; }
+.landing-preview-item img {
+  width: 100%; aspect-ratio: 16/9; object-fit: cover;
+  border-radius: 8px; border: 1px solid var(--gray-200); background: var(--gray-100);
+}
+.landing-preview-name {
+  font-size: 11px; font-weight: 600; color: var(--gray-700); line-height: 1.3; margin-top: 4px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.landing-preview-meta { font-size: 10px; color: var(--gray-500); }
+.landing-sample-btn {
+  width: 100%; padding: 13px 24px;
+  background: white; color: var(--green-700);
+  border: 1.5px solid var(--green-700);
+  border-radius: var(--radius-sm);
+  font-weight: 600; font-size: 15px;
+  transition: background 0.2s;
+}
+.landing-sample-btn:hover { background: var(--green-50); text-decoration: none; }
+.landing-note { font-size: 12px; color: var(--gray-500); margin-top: 16px; }
+@media (max-width: 480px) {
+  .landing-card { padding: 28px 18px; }
+  .landing-preview-grid { grid-template-columns: repeat(2, 1fr); }
+}
 .landing-cta-row {
   display: flex; flex-direction: column; gap: 12px; align-items: center;
 }
@@ -400,6 +440,7 @@ img { max-width: 100%; display: block; }
 .badge-type { background: var(--green-100); color: var(--green-900); }
 .badge-walking { background: var(--amber-100); color: var(--amber-600); }
 .badge-daytrip { background: var(--red-100); color: var(--red-600); }
+.badge-deepdive { background: #ede9fe; color: #6d28d9; }
 .route-card-stats {
   display: flex; flex-wrap: wrap; gap: 12px;
   font-size: 12px; color: var(--gray-500);
@@ -901,6 +942,138 @@ img { max-width: 100%; display: block; }
 }
 .empty-state-icon { font-size: 48px; margin-bottom: 12px; opacity: 0.3; }
 
+/* ========== START HERE / FIRST-TIME PICKS ========== */
+.start-here {
+  background: linear-gradient(135deg, var(--green-50), white);
+  border: 1.5px solid var(--green-700);
+  border-radius: var(--radius-md);
+  padding: 14px 16px; margin-bottom: 16px;
+}
+.start-here-title { font-size: 14px; font-weight: 700; color: var(--green-900); margin-bottom: 4px; }
+.start-here-sub { font-size: 12px; color: var(--gray-500); margin-bottom: 10px; }
+.start-here-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.start-here-card {
+  background: white; border: 1px solid var(--gray-200); border-radius: var(--radius-sm);
+  padding: 10px; cursor: pointer; transition: border-color 0.15s, box-shadow 0.15s;
+}
+.start-here-card:hover { border-color: var(--green-700); box-shadow: var(--shadow-sm, 0 1px 4px rgba(0,0,0,0.08)); }
+.start-here-num { font-size: 10px; font-weight: 700; color: var(--green-700); letter-spacing: 0.5px; }
+.start-here-name { font-size: 12px; font-weight: 600; line-height: 1.3; margin: 2px 0 4px; }
+.start-here-meta { font-size: 11px; color: var(--gray-500); }
+@media (max-width: 640px) { .start-here-row { grid-template-columns: 1fr; } }
+
+/* ========== VERIFIED BADGE ========== */
+.verified-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 8px; border-radius: 999px;
+  font-size: 10px; font-weight: 600;
+  background: var(--green-100); color: var(--green-900);
+}
+.verified-strip {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  background: var(--green-50); border: 1px solid var(--green-100);
+  border-radius: var(--radius-sm); padding: 8px 12px;
+  font-size: 12px; color: var(--green-900); margin-bottom: 14px;
+}
+
+/* ========== STOP FACTS (Ticket / Phone / Metro / Address) ========== */
+.stop-facts {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  margin-bottom: 14px;
+}
+@media (max-width: 640px) { .stop-facts { grid-template-columns: 1fr; } }
+.fact-item {
+  background: var(--gray-50); border: 1px solid var(--gray-200);
+  border-radius: var(--radius-sm); padding: 8px 10px;
+}
+.fact-label {
+  display: flex; align-items: center; gap: 5px;
+  font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px;
+  color: var(--gray-500); margin-bottom: 3px;
+}
+.fact-label svg { width: 12px; height: 12px; color: var(--green-700); }
+.fact-value { font-size: 13px; color: var(--gray-900); line-height: 1.4; word-break: break-word; }
+.fact-value a { color: var(--green-700); font-weight: 600; }
+.fact-src { font-size: 10px; color: var(--gray-400, #9ca3af); margin-top: 2px; }
+
+/* ========== MAP NOTE / NAV HINTS ========== */
+.map-note {
+  font-size: 11px; color: var(--gray-500);
+  padding: 6px 12px; background: var(--gray-50);
+  border-top: 1px solid var(--gray-200);
+}
+.pin-nav-hint { font-size: 11px; color: var(--gray-500); margin-top: 8px; line-height: 1.4; }
+.pin-btn-driver { background: var(--gray-900); color: white; }
+.pin-btn-driver:hover { background: black; }
+.pin-btn-didi { background: #FF7F32; color: white; }
+.pin-btn-didi:hover { background: #e5661a; }
+.seg-cost { font-size: 11px; color: var(--gray-500); margin-left: 6px; white-space: nowrap; }
+
+/* ========== SHOW DRIVER MODAL ========== */
+.driver-modal {
+  display: none; position: fixed; inset: 0; z-index: 10000;
+  background: white; padding: 20px;
+  padding-top: calc(20px + env(safe-area-inset-top, 0));
+  flex-direction: column;
+}
+.driver-modal.open { display: flex; }
+.driver-modal-close {
+  align-self: flex-end; background: none; border: none;
+  font-size: 26px; cursor: pointer; padding: 8px; color: var(--gray-500);
+}
+.driver-modal-content {
+  flex: 1; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center;
+}
+.driver-modal-poi-name { font-size: 18px; font-weight: 600; margin-bottom: 16px; color: var(--gray-500); }
+.driver-modal-address {
+  font-size: 34px; font-weight: 700; line-height: 1.45;
+  color: var(--gray-900); margin-bottom: 24px;
+  padding: 28px 24px; background: var(--gray-50); border-radius: var(--radius-md); width: 100%;
+  word-break: break-all;
+}
+.driver-modal-hint { font-size: 14px; color: var(--gray-500); margin-bottom: 20px; }
+.driver-modal-copy {
+  padding: 12px 28px; border-radius: 999px;
+  background: var(--green-700); color: white; font-weight: 600; font-size: 15px;
+}
+.driver-modal-copy:hover { background: var(--green-900); }
+
+/* ========== MORE TO EXPLORE ========== */
+.more-explore { margin-top: 28px; }
+.more-explore-title { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+.more-explore-sub { font-size: 12px; color: var(--gray-500); margin-bottom: 12px; }
+.more-explore-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.more-card {
+  background: white; border: 1px solid var(--gray-200); border-radius: var(--radius-sm);
+  padding: 12px;
+}
+.more-card-name { font-size: 13px; font-weight: 700; line-height: 1.3; }
+.more-card-zh { font-size: 12px; color: var(--gray-500); margin: 2px 0 6px; word-break: break-all; }
+.more-card-note { font-size: 12px; color: var(--gray-700); line-height: 1.45; margin-bottom: 6px; }
+.more-card-meta { font-size: 11px; color: var(--gray-500); line-height: 1.5; }
+.more-card-actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.more-card-actions .pin-btn { padding: 5px 10px; font-size: 11px; }
+
+/* ========== WHAT TO AVOID ========== */
+.avoid-block {
+  margin-top: 14px;
+  background: #fef2f2; border: 1px solid #fecaca;
+  border-radius: var(--radius-sm); padding: 10px 12px;
+}
+.avoid-block .stop-section-title { color: #b91c1c; margin-bottom: 4px; }
+.avoid-block .stop-section-content { color: #7f1d1d; font-size: 13px; }
+
+/* ========== DISH RECOMMENDATION ========== */
+.eat-dish {
+  font-size: 12px; color: var(--green-900); line-height: 1.4;
+  background: var(--green-50); border-radius: 6px; padding: 6px 8px; margin-top: 4px;
+}
+.eat-dish strong { font-weight: 700; }
+.eat-closed {
+  font-size: 11px; color: #b91c1c; font-weight: 600; margin-top: 3px;
+}
+
 /* ========== TOAST ========== */
 .toast {
   position: fixed; bottom: 20px; left: 50%;
@@ -971,11 +1144,20 @@ img { max-width: 100%; display: block; }
       <svg viewBox="0 0 32 32" width="36" height="36" fill="none" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="14.5" stroke="white" stroke-width="1.6"/><path d="M16 0.5 L17.6 4.2 L14.4 4.2 Z" fill="#fbbf24"/><path d="M16 31.5 L17.2 28.4 L14.8 28.4 Z M0.5 16 L4.2 14.4 L4.2 17.6 Z M31.5 16 L27.8 14.4 L27.8 17.6 Z" fill="white" opacity="0.55"/><path fill="white" d="M10.2 8.2h6.6c2.5 0 4.1 1.5 4.1 3.6 0 1.7-1.0 3.0-2.6 3.4L22.4 24h-3.3l-4.1-9.1H12.6V24h-2.4V8.2zm2.4 2.2v5.8h3.8c1.4 0 2.1-.85 2.1-1.9 0-1.05-.7-1.9-2.1-1.9h-3.8z"/></svg>
     </div>
     <div class="landing-title">Roami Playbook v2.0</div>
-    <div class="landing-sub">12 curated walking routes in Shenzhen for international visitors. Your complete guide to exploring the city on foot.</div>
+    <div class="landing-sub" id="landing-sub">13 curated routes · 36 stops across Shenzhen — built for international visitors. Walk times measured with Amap, metro exits down to the letter, Chinese addresses ready to show your driver.</div>
+    <div class="landing-points">
+      <div class="landing-point"><strong>Field-verified Oct 2026</strong> — every stop checked on the ground; walking legs measured with Amap's routing API, not estimates.</div>
+      <div class="landing-point"><strong>Actually usable in China</strong> — metro exit numbers, floor-by-floor plans, ticket prices, phone numbers, and a full-screen Chinese address for taxis.</div>
+      <div class="landing-point"><strong>Eat like a local</strong> — 3 hand-picked restaurants near every stop, with per-person prices and what to order.</div>
+    </div>
+    <div class="landing-preview-title">Inside the Playbook</div>
+    <div class="landing-preview-grid" id="landing-preview-grid"></div>
     <div class="landing-cta-row">
-      <button class="landing-get-btn" id="landing-get-btn">Get Playbook</button>
+      <button class="landing-get-btn" id="landing-get-btn">Get Playbook — $5</button>
+      <a class="landing-sample-btn" href="/sample/">Try a free sample route →</a>
       <span class="landing-already-link" id="landing-already-link">Already purchased? Enter code</span>
     </div>
+    <div class="landing-note">Access code by email within 24h of purchase · works offline once loaded</div>
   </div>
 </div>
 
@@ -986,7 +1168,7 @@ img { max-width: 100%; display: block; }
       <svg class="icon" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
     </div>
     <div class="payment-modal-title">Shenzhen Playbook</div>
-    <div class="payment-modal-sub">12 curated walking routes in Shenzhen — detailed stops, food picks and navigation tips for exploring the city on foot.</div>
+    <div class="payment-modal-sub">13 curated routes · 36 verified stops in Shenzhen — detailed action plans, food picks, measured walk times and navigation built for foreign visitors.</div>
     <div class="payment-price">$5 <span>USD · one-time</span></div>
     <a class="payment-buy-btn" href="https://www.creem.io/payment/prod_7d6dJccrK2CiesvbTo3CNl" target="_blank" rel="noopener">Buy Now — $5</a>
     <div class="payment-note">After payment, we'll email your personal access code within 24 hours (usually much faster).<br>Enter the code to unlock your Playbook.</div>
@@ -1004,7 +1186,7 @@ img { max-width: 100%; display: block; }
     </div>
     <div class="gate-title">Enter Access Code</div>
     <div class="gate-sub">Enter the code you received via email</div>
-    <input type="text" id="gate-code" class="gate-input" placeholder="RM-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false">
+    <input type="text" id="gate-code" class="gate-input" placeholder="ROAMI-XXXXXXXXX" autocomplete="off" spellcheck="false">
     <button class="gate-btn" id="gate-submit">Unlock Playbook</button>
     <div class="gate-err" id="gate-err"></div>
     <div class="gate-back-link" id="gate-back-link">← Back to home</div>
@@ -1053,8 +1235,9 @@ img { max-width: 100%; display: block; }
     <!-- ROUTES TAB -->
     <div id="tab-routes">
       <div class="toolbar">
-        <button class="filter-btn" data-filter="all">All (12)</button>
+        <button class="filter-btn" data-filter="all">All (13)</button>
         <button class="filter-btn" data-filter="walking">Walking</button>
+        <button class="filter-btn" data-filter="deep_dive">Deep Dive</button>
         <button class="filter-btn" data-filter="half_day">Half-Day</button>
         <button class="filter-btn" data-filter="day_trip">Day Trip</button>
         <button class="filter-btn" id="rain-filter">
@@ -1062,11 +1245,13 @@ img { max-width: 100%; display: block; }
           Rain-safe
         </button>
       </div>
+      <div id="start-here"></div>
       <div id="route-grid" class="route-grid"></div>
       <div id="search-empty" class="empty-state" style="display:none">
         <div class="empty-state-icon"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
         <div>No routes or stops match your search.</div>
       </div>
+      <div id="more-to-explore"></div>
     </div>
 
     <!-- ARRIVAL TAB -->
@@ -1108,6 +1293,17 @@ img { max-width: 100%; display: block; }
 </div>
 
 <div id="toast" class="toast"></div>
+
+<!-- ========== SHOW DRIVER MODAL (full-screen Chinese address) ========== -->
+<div class="driver-modal" id="driver-modal">
+  <button class="driver-modal-close" id="driver-modal-close" aria-label="Close">✕</button>
+  <div class="driver-modal-content">
+    <div class="driver-modal-poi-name" id="driver-modal-name"></div>
+    <div class="driver-modal-address" id="driver-modal-address"></div>
+    <div class="driver-modal-hint">Show this screen to the driver · 请给司机看这个地址</div>
+    <button class="driver-modal-copy" id="driver-modal-copy">Copy address</button>
+  </div>
+</div>
 
 <script src="data/data.js"></script>
 <script>
@@ -1342,19 +1538,40 @@ img { max-width: 100%; display: block; }
 
   function getRouteType(type) {
     if (type === 'walking') return { label: 'WALKING', cls: 'badge-type' };
+    if (type === 'deep_dive') return { label: 'DEEP DIVE', cls: 'badge-deepdive' };
     if (type === 'half_day') return { label: 'HALF-DAY', cls: 'badge-walking' };
     if (type === 'day_trip') return { label: 'DAY-TRIP', cls: 'badge-daytrip' };
     return { label: type.toUpperCase(), cls: 'badge-type' };
   }
 
+  function mapSrc(num) {
+    // some route maps were converted PNG->JPG during the 2026-12-03 compression pass
+    const jpgMaps = ['R02', 'R07', 'R10', 'R13'];
+    return `assets/maps/route-${num}.${jpgMaps.includes(num) ? 'jpg' : 'png'}`;
+  }
+
+  function fmtDuration(h) {
+    return (h % 1 === 0 ? h.toFixed(0) : h.toFixed(1)) + 'h';
+  }
+
+  function taxiEstimate(seg) {
+    // rough Shenzhen taxi estimate: ~¥10 flag fall + ~¥2.5/km (marked estimated in UI)
+    const km = (seg.distance_m || 0) / 1000;
+    const fare = 10 + 2.5 * km;
+    const lo = Math.max(10, Math.floor(fare * 0.85 / 5) * 5);
+    const hi = Math.ceil(fare * 1.3 / 5) * 5;
+    return `~¥${lo}–${hi} est.`;
+  }
+
   function renderCard(route) {
     const type = getRouteType(route.type);
     const stopCount = route.stops.length;
-    const heroSrc = `assets/routes-hero/${route.route_num}.jpg`;
+    const heroSrc = `assets/routes-hero/thumbs/${route.route_num}.jpg`;
+    const showKm = route.walking_distance_km > 0;
     return `
     <div class="route-card" data-route-id="${route.route_id}">
       <div class="route-hero-wrap">
-        <img class="route-hero-img" loading="lazy" src="${heroSrc}" alt="${escapeHtml(route.name_en)}" onerror="this.style.display='none'">
+        <img class="route-hero-img" loading="lazy" src="${heroSrc}" alt="${escapeHtml(route.name_en)}" onerror="this.onerror=null;this.src='assets/routes-hero/${route.route_num}.jpg'">
         <span class="route-hero-tag">${route.route_num}</span>
       </div>
       <div class="route-card-body">
@@ -1366,8 +1583,11 @@ img { max-width: 100%; display: block; }
         </div>
         <div class="badge-row">
           <span class="badge ${type.cls}">${type.label}</span>
+          <span class="verified-badge">✓ Verified Oct 2026</span>
         </div>
         ${route.theme_en ? `<div class="route-card-theme">${escapeHtml(route.theme_en)}</div>` : ''}
+        ${route.card_note ? `<div class="route-card-theme" style="color:var(--amber-600);font-weight:600">${escapeHtml(route.card_note)}</div>` : ''}
+        ${route.transport_budget_note ? `<div class="route-card-theme" style="color:var(--red-600);font-weight:600">${escapeHtml(route.transport_budget_note)}</div>` : ''}
         ${route.metro_hub_en ? `<div class="route-card-metro">
           <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18"/></svg>
           ${escapeHtml(route.metro_hub_en)}
@@ -1375,15 +1595,15 @@ img { max-width: 100%; display: block; }
         <div class="route-card-stats">
           <span>
             <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            ${route.duration_hours}h
+            ${fmtDuration(route.duration_hours)}
           </span>
-          <span>
+          ${showKm ? `<span>
             <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
             ${route.walking_distance_km}km
-          </span>
+          </span>` : ''}
           <span>
             <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            ${stopCount} stops
+            ${stopCount} ${stopCount === 1 ? 'stop' : 'stops'}
           </span>
         </div>
       </div>
@@ -1408,16 +1628,87 @@ img { max-width: 100%; display: block; }
   function renderHome() {
     const grid = $('#route-grid');
     const filtered = DATA.routes.filter(routeMatchesFilter);
+    renderStartHere();
     if (filtered.length === 0) {
       grid.innerHTML = '';
       $('#search-empty').style.display = 'block';
     } else {
       $('#search-empty').style.display = 'none';
       grid.innerHTML = filtered.map(renderCard).join('');
-      $$('.route-card').forEach(card => {
+      $$('.route-card', grid).forEach(card => {
         card.addEventListener('click', () => showDetail(card.dataset.routeId));
       });
     }
+    renderMoreToExplore();
+  }
+
+  /* ---------- First-time recommendations (N15) ---------- */
+  function renderStartHere() {
+    const el = $('#start-here');
+    if (!el) return;
+    // only show on the unfiltered, unsearched home view
+    if (currentFilter !== 'all' || rainSafe || searchQuery) { el.innerHTML = ''; return; }
+    if (el.dataset.rendered) return;
+    const picks = [
+      { num: 'R01', why: 'The classic first day: civic icons, museum, books, skyline hill.' },
+      { num: 'R08', why: 'Arriving from HK overland? Turn your border crossing into day one.' },
+      { num: 'R05', why: 'The expat waterfront: English-friendly food, art and an old town.' },
+    ];
+    const cards = picks.map(p => {
+      const r = DATA.routes.find(x => x.route_num === p.num);
+      if (!r) return '';
+      return `<div class="start-here-card" data-route-id="${r.route_id}">
+        <div class="start-here-num">${r.route_num} · ${fmtDuration(r.duration_hours)}</div>
+        <div class="start-here-name">${escapeHtml(r.name_en)}</div>
+        <div class="start-here-meta">${escapeHtml(p.why)}</div>
+      </div>`;
+    }).join('');
+    el.innerHTML = `<div class="start-here">
+      <div class="start-here-title">First time in Shenzhen? Start with these 3</div>
+      <div class="start-here-sub">${DATA.stats ? DATA.stats.stops : 36} stops across ${DATA.stats ? DATA.stats.routes : DATA.routes.length} routes · 1.5–6h each · walk legs measured with Amap · verified Oct 2026</div>
+      <div class="start-here-row">${cards}</div>
+    </div>`;
+    el.dataset.rendered = '1';
+    $$('.start-here-card', el).forEach(c => c.addEventListener('click', () => showDetail(c.dataset.routeId)));
+  }
+
+  /* ---------- More to explore appendix (N12) ---------- */
+  function renderMoreToExplore() {
+    const el = $('#more-to-explore');
+    if (!el || el.dataset.rendered) return;
+    const items = DATA.more_to_explore || [];
+    if (!items.length) return;
+    const cards = items.map(m => {
+      const copyText = `${m.name_zh} · ${m.address_zh}`;
+      const amapUrl = m.lat && m.lng ? `https://uri.amap.com/marker?position=${m.lng},${m.lat}&name=${encodeURIComponent(m.name_zh)}` : null;
+      const appleUrl = m.lat && m.lng ? `https://maps.apple.com/?q=${encodeURIComponent(m.name_zh)}&ll=${m.lat},${m.lng}` : null;
+      return `<div class="more-card">
+        <div class="more-card-name">${escapeHtml(m.name_en)}</div>
+        <div class="more-card-zh">${escapeHtml(m.name_zh)} · ${escapeHtml(m.address_zh || '')}</div>
+        ${m.note_en ? `<div class="more-card-note">${escapeHtml(m.note_en)}</div>` : ''}
+        <div class="more-card-meta">
+          ${m.hours_en ? `Hours: ${escapeHtml(m.hours_en)}<br>` : ''}
+          ${m.metro_en ? `Metro: ${escapeHtml(m.metro_en)}<br>` : ''}
+          ${m.phone ? `Tel: ${escapeHtml(String(m.phone).split(';')[0])}` : ''}
+        </div>
+        <div class="more-card-actions">
+          <a href="#" class="pin-btn pin-btn-copy more-copy" data-copy="${escapeHtml(copyText)}">Copy</a>
+          ${appleUrl ? `<a href="${appleUrl}" target="_blank" rel="noopener" class="pin-btn pin-btn-apple">Apple Maps</a>` : ''}
+          ${amapUrl ? `<a href="${amapUrl}" target="_blank" rel="noopener" class="pin-btn pin-btn-amap" title="Opens Chinese map app">Amap</a>` : ''}
+        </div>
+      </div>`;
+    }).join('');
+    el.innerHTML = `<div class="more-explore">
+      <div class="more-explore-title">More to explore</div>
+      <div class="more-explore-sub">${items.length} additional verified spots from our POI database — not on the routes, but worth a look. Verified Oct 2026 unless noted.</div>
+      <div class="more-explore-grid">${cards}</div>
+    </div>`;
+    el.dataset.rendered = '1';
+    $$('.more-copy', el).forEach(btn => btn.addEventListener('click', e => {
+      e.preventDefault();
+      const txt = btn.dataset.copy;
+      copyText(txt).then(() => showToast('Copied Chinese address'));
+    }));
   }
 
   /* ---------- Detail View ---------- */
@@ -1446,7 +1737,8 @@ img { max-width: 100%; display: block; }
 
     view.innerHTML = `
     <div class="detail-hero">
-      <img src="assets/maps/route-${route.route_num}.png" alt="Route ${route.route_num} map" loading="lazy" onerror="this.parentElement.style.display='none'">
+      <img src="${mapSrc(route.route_num)}" alt="Route ${route.route_num} map" loading="lazy" onerror="this.parentElement.style.display='none'">
+      <div class="map-note">Map labels in Chinese — tap Apple Maps on any stop for English navigation.</div>
     </div>
     <div class="detail-header">
       <a href="#" class="back-btn" id="back-btn">
@@ -1460,9 +1752,17 @@ img { max-width: 100%; display: block; }
       <div class="detail-title">${escapeHtml(route.name_en)}</div>
       <div class="detail-sub">${escapeHtml(route.name_zh)}</div>
 
+      <div class="verified-strip">
+        <span class="verified-badge">✓ Verified Oct 2026</span>
+        <span>Walking legs measured with Amap's routing API · metro exits checked on the ground · Chinese addresses ready for your driver.</span>
+      </div>
+      ${route.duration_note ? `<div class="verified-strip" style="background:#fffbeb;border-color:#fde68a;color:#92400e">${escapeHtml(route.duration_note)}</div>` : ''}
+      ${route.season_note ? `<div class="verified-strip" style="background:#fffbeb;border-color:#fde68a;color:#92400e">${escapeHtml(route.season_note)}</div>` : ''}
+      ${route.transport_budget_note ? `<div class="verified-strip" style="background:#fef2f2;border-color:#fecaca;color:#b91c1c">${escapeHtml(route.transport_budget_note)}</div>` : ''}
+
       ${route.time_breakdown ? `
       <div class="time-breakdown">
-        <div class="time-breakdown-title">Time Budget · ${route.duration_hours}h</div>
+        <div class="time-breakdown-title">Time Budget · ${fmtDuration(route.duration_hours)}</div>
         <div class="time-breakdown-bars">
           <div class="time-bar visit" style="width:${barW(visitMins)}%">${visitMins}m</div>
           <div class="time-bar walk" style="width:${barW(walkMins)}%">${walkMins}m</div>
@@ -1482,7 +1782,7 @@ img { max-width: 100%; display: block; }
           <div class="meta-icon">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
           </div>
-          <div><div class="meta-label">Walking</div><div class="meta-value">${route.walking_distance_km} km</div></div>
+          <div><div class="meta-label">Walking</div><div class="meta-value">${route.walking_distance_km > 0 ? route.walking_distance_km + ' km' : 'Single-stop deep dive'}</div></div>
         </div>
         <div class="meta-item">
           <div class="meta-icon">
@@ -1538,15 +1838,24 @@ img { max-width: 100%; display: block; }
       head.addEventListener('click', () => card.classList.toggle('open'));
     });
 
-    // Wire up copy buttons (pin blocks)
-    $$('.pin-btn-copy', view).forEach(btn => {
+    // Wire up copy buttons (pin blocks + Copy for DiDi)
+    $$('.pin-btn-copy, .pin-btn-didi', view).forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
         const text = btn.dataset.copy;
         copyText(text).then(() => {
-          showToast('Copied: ' + text.slice(0, 40) + (text.length > 40 ? '...' : ''));
+          showToast(btn.classList.contains('pin-btn-didi') ? 'Copied — paste as destination in DiDi' : 'Copied: ' + text.slice(0, 40) + (text.length > 40 ? '...' : ''));
         });
+      });
+    });
+
+    // Wire up Show Driver buttons (full-screen Chinese address)
+    $$('.pin-btn-driver', view).forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        openDriverModal(btn.dataset.driverName, btn.dataset.driverZh, btn.dataset.driverAddr);
       });
     });
 
@@ -1600,6 +1909,8 @@ img { max-width: 100%; display: block; }
             ${telHtml ? `<span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px; margin-right: 2px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>${escapeHtml(telHtml)}</span>` : ''}
           </div>
           ${r.en_note ? `<div class="eat-note">${escapeHtml(r.en_note)}</div>` : ''}
+          ${r.dish_en ? `<div class="eat-dish"><strong>What to order:</strong> ${escapeHtml(r.dish_en)}</div>` : ''}
+          ${r.closed_note ? `<div class="eat-closed">⚠ ${escapeHtml(r.closed_note)}</div>` : ''}
         </div>
       </div>`;
     }).join('');
@@ -1629,6 +1940,27 @@ img { max-width: 100%; display: block; }
       const appleUrl = stop.lat && stop.lng ? `https://maps.apple.com/?q=${encodeURIComponent(stop.name_zh)}&ll=${stop.lat},${stop.lng}` : null;
 
       const spotImgSrc = `assets/spots/${stop.pin_id}.jpg`;
+      const spotThumbSrc = `assets/spots/thumbs/${stop.pin_id}.jpg`;
+      const verifiedLabel = stop.verified_date ? 'Verified ' + new Date(stop.verified_date + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : '';
+
+      const factItem = (label, icon, valueHtml, src) => valueHtml ? `
+        <div class="fact-item">
+          <div class="fact-label">${icon} ${label}</div>
+          <div class="fact-value">${valueHtml}</div>
+          ${src ? `<div class="fact-src">${escapeHtml(src)}</div>` : ''}
+        </div>` : '';
+      const ticketIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>`;
+      const phoneIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
+      const metroIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>`;
+      const addrIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`;
+      const phoneHtml = stop.phone ? String(stop.phone).split(';').map(t => `<a href="tel:${escapeHtml(t.trim())}">${escapeHtml(t.trim())}</a>`).join(' · ') : '';
+      const factsHtml = `
+        <div class="stop-facts">
+          ${factItem('Ticket', ticketIcon, stop.ticket_en ? escapeHtml(stop.ticket_en) : '', stop.ticket_source || '')}
+          ${factItem('Metro', metroIcon, stop.metro_en ? escapeHtml(stop.metro_en) : '', '')}
+          ${factItem('Phone', phoneIcon, phoneHtml, stop.phone_source || '')}
+          ${factItem('Address (EN)', addrIcon, stop.address_en ? escapeHtml(stop.address_en) : '', stop.address_en_source || '')}
+        </div>`;
 
       const sectionHtml = (title, icon, content) => {
         if (!content) return '';
@@ -1646,7 +1978,7 @@ img { max-width: 100%; display: block; }
       <div class="stop-card" data-stop="${stop.pin_id}">
         <div class="stop-card-head">
           <div class="stop-number">${stop.order}</div>
-          <img class="stop-thumb" loading="lazy" src="${spotImgSrc}" alt="${escapeHtml(stop.name_en)}" onerror="this.style.display='none'">
+          <img class="stop-thumb" loading="lazy" src="${spotThumbSrc}" alt="${escapeHtml(stop.name_en)}" onerror="this.onerror=null;this.src='${spotImgSrc}'">
           <div class="stop-info">
             <div class="stop-name">${escapeHtml(stop.name_en)}</div>
             <div class="stop-zh-name">${escapeHtml(stop.name_zh)}</div>
@@ -1655,6 +1987,7 @@ img { max-width: 100%; display: block; }
                 <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
                 ${escapeHtml(rainLabel)}
               </span>
+              ${verifiedLabel ? `<span class="verified-badge">✓ ${escapeHtml(verifiedLabel)}</span>` : ''}
             </div>
           </div>
           <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
@@ -1672,20 +2005,31 @@ img { max-width: 100%; display: block; }
             <div class="pin-zh-name">${escapeHtml(stop.name_zh)}</div>
             <div class="pin-zh-addr">${escapeHtml(stop.address_zh || '—')}</div>
             <div class="pin-actions">
-              <a href="#" class="pin-btn pin-btn-copy" data-copy="${escapeHtml(pinCopyText)}">
-                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                Copy
+              <a href="#" class="pin-btn pin-btn-driver" data-driver-name="${escapeHtml(stop.name_en)}" data-driver-zh="${escapeHtml(stop.name_zh)}" data-driver-addr="${escapeHtml(stop.address_zh || '')}">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 9h20M7 18v2M17 18v2"/></svg>
+                Show Driver
               </a>
-              ${amapUrl ? `<a href="${amapUrl}" target="_blank" rel="noopener" class="pin-btn pin-btn-amap">
-                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Amap
-              </a>` : ''}
+              <a href="#" class="pin-btn pin-btn-didi" data-copy="${escapeHtml(pinCopyText)}">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M5 17a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1l2-3h8l2 3h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2M5 17v2M19 17v2"/><circle cx="7.5" cy="13" r="1.5"/><circle cx="16.5" cy="13" r="1.5"/></svg>
+                Copy for DiDi
+              </a>
               ${appleUrl ? `<a href="${appleUrl}" target="_blank" rel="noopener" class="pin-btn pin-btn-apple">
                 <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.82M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.42-2.35 1.05-3.11"/></svg>
                 Apple Maps
               </a>` : ''}
+              ${amapUrl ? `<a href="${amapUrl}" target="_blank" rel="noopener" class="pin-btn pin-btn-amap" title="Opens Chinese map app">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Amap
+              </a>` : ''}
+              <a href="#" class="pin-btn pin-btn-copy" data-copy="${escapeHtml(pinCopyText)}">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Copy
+              </a>
             </div>
+            <div class="pin-nav-hint">Apple Maps recommended — English labels, no VPN needed. Amap opens a Chinese map app/site (most accurate in China). No Google Maps: it needs a VPN in mainland China and its road data is offset.</div>
           </div>
+
+          ${factsHtml}
 
           ${stop.hours_en ? `
           <div class="stop-section">
@@ -1701,6 +2045,15 @@ img { max-width: 100%; display: block; }
           ${sectionHtml('Before You Go', `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>`, stop.before_you_go)}
           ${sectionHtml('Plan B', `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>`, stop.plan_b)}
           ${sectionHtml('Getting There', `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`, stop.getting_there)}
+
+          ${stop.what_to_avoid_en ? `
+          <div class="avoid-block">
+            <div class="stop-section-title">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              What to Avoid
+            </div>
+            <div class="stop-section-content">${renderStopContent(stop.what_to_avoid_en)}</div>
+          </div>` : ''}
 
           ${renderEatSection(stop)}
         </div>
@@ -1737,12 +2090,14 @@ img { max-width: 100%; display: block; }
           }
 
           const distText = seg.distance_m ? `${seg.distance_m}m · ` : '';
+          const costHtml = (mode === 'taxi' || mode === 'taxi_or_metro') && seg.distance_m ? `<span class="seg-cost">${taxiEstimate(seg)}</span>` : '';
           const noteText = seg.note ? `<span style="margin-left:auto;font-size:11px">${escapeHtml(seg.note)}</span>` : '';
 
           html += `
           <div class="segment-bar ${modeClass}">
             ${iconSvg}
             <span><strong>${modeLabel}</strong> · ${distText}${mins} min</span>
+            ${costHtml}
             ${noteText}
           </div>`;
         } else {
@@ -1781,6 +2136,39 @@ img { max-width: 100%; display: block; }
     $('#detail-view').innerHTML = '';
     $('#tab-routes').style.display = 'block';
     $$('.tabs').forEach(t => t.style.display = 'flex');
+  }
+
+  /* ---------- Show Driver modal (ported from demo-alex, N16) ---------- */
+  let driverCopyText = '';
+  function openDriverModal(nameEn, nameZh, addrZh) {
+    $('#driver-modal-name').textContent = nameEn || '';
+    $('#driver-modal-address').textContent = (nameZh ? nameZh + '\n' : '') + (addrZh || '');
+    driverCopyText = `${nameZh} · ${addrZh}`;
+    $('#driver-modal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDriverModal() {
+    $('#driver-modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function initDriverModal() {
+    $('#driver-modal-close').addEventListener('click', closeDriverModal);
+    $('#driver-modal-copy').addEventListener('click', () => {
+      copyText(driverCopyText).then(() => showToast('Address copied'));
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDriverModal(); });
+  }
+
+  /* ---------- Landing route previews (N15) ---------- */
+  function renderLandingPreview() {
+    const el = $('#landing-preview-grid');
+    if (!el || !DATA || !DATA.routes) return;
+    el.innerHTML = DATA.routes.map(r => `
+      <div class="landing-preview-item">
+        <img loading="lazy" src="assets/routes-hero/thumbs/${r.route_num}.jpg" alt="${escapeHtml(r.name_en)}" onerror="this.style.display='none'">
+        <div class="landing-preview-name">${escapeHtml(r.name_en)}</div>
+        <div class="landing-preview-meta">${r.route_num} · ${fmtDuration(r.duration_hours)} · ${r.stops.length} ${r.stops.length === 1 ? 'stop' : 'stops'}</div>
+      </div>`).join('');
   }
 
   /* ---------- Tabs ---------- */
@@ -1874,11 +2262,17 @@ img { max-width: 100%; display: block; }
 
   /* ---------- Init ---------- */
   window.addEventListener('DOMContentLoaded', () => {
-    // 初始化 landing page（不需要访问检查）
+    // Landing / gate (server-side code verification; unchanged 2026-12-03 bypass fix)
     initLanding();
-    
-    // 只有当用户进入完整内容时才检查访问权限
-    // Landing page 和 sample routes 总是可以访问
+    // N13: these were defined but never called — filters/search/tabs/guides were dead
+    initFilters();
+    initTabs();
+    initHome();
+    renderFixedSections();
+    initDriverModal();
+    renderLandingPreview();
+    // N14: register the service worker so the offline promise is real
+    registerSW();
   });
 })();
 </script>

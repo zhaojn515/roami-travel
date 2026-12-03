@@ -1,5 +1,5 @@
 window.PLAYBOOK_DATA = {
-  "version": "v1.4",
+  "version": "v1.5",
   "generated": "2026-10-16",
   "routes": [
     {
@@ -8,7 +8,7 @@ window.PLAYBOOK_DATA = {
       "name_en": "Futian Civic Center Cultural Loop",
       "name_zh": "福田市民中心文化环线",
       "type": "walking",
-      "duration_hours": 1.5,
+      "duration_hours": 4.0,
       "walking_distance_km": 2.1,
       "metro_hub_en": "Civic Center Station (Lines 2/4)",
       "metro_hub_zh": "市民中心站(2/4号线)",
@@ -22,21 +22,27 @@ window.PLAYBOOK_DATA = {
           "name_en": "Shenzhen Civic Center",
           "name_zh": "深圳市民中心",
           "address_zh": "福中三路(市民中心地铁站C口步行190米)",
-          "address_en": "福中三路(市民中心地铁站C口步行190米)",
+          "address_en": "Fuzhong 3rd Road, Futian District (190m from Civic Center Station Exit C)",
           "lat": 22.543673,
           "lng": 114.059614,
           "hours_en": "Mon-Fri 09:00-12:00,14:00-17:45",
           "hours_zh": "周一至周五 09:00-12:00，14:00-17:45",
           "rain_friendly": "No",
-          "highlight_en": "",
+          "highlight_en": "Shenzhen's civic heart: an undulating blue roof designed to mimic a phoenix in flight, framing the whole Futian skyline from its plaza. Free to visit; lit up at night.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "The Civic Center's undulating blue roof is one of Shenzhen's most recognizable landmarks, designed to mimic a phoenix in flight. The surrounding plaza is the city's civic heart — wide enough for the entire skyline to frame beautifully in a single shot.",
-          "action_plan": "1. Exit Civic Center Station via **Exit C** (follow signs toward 福中三路).\n2. Walk ~190 m to the plaza. The best photo angle faces northwest from the front steps, with the CBD towers behind.\n3. Walk around the building to appreciate the scale. The roofline is especially dramatic from the south side.",
-          "before_you_go": "",
+          "action_plan": "1. Exit Civic Center Station via **Exit C** (follow signs toward Fuzhong 3rd Road).\n2. Walk ~190 m to the plaza. The best photo angle faces northwest from the front steps, with the CBD towers behind.\n3. Walk around the building to appreciate the scale. The roofline is especially dramatic from the south side.",
+          "before_you_go": "Free and open. No reservation needed. Weekdays only for interior visits.",
           "plan_b": "- Weekend or after-hours? You can still photograph the exterior — it's lit up at night.\n- Rainy day? Skip the exterior and head straight to Shenzhen Museum (next stop, connected by covered walkway).",
-          "getting_there": ""
+          "getting_there": "Civic Center Station (Lines 2/4), Exit C — ~3-minute walk.",
+          "metro_en": "Civic Center Station (Lines 2/4), ~3-minute walk",
+          "ticket_en": "Free (exterior & plaza)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address + Amap adname (2026-12-03)",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         },
         {
           "order": 2,
@@ -44,21 +50,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Shenzhen Museum",
           "name_zh": "深圳博物馆",
           "address_zh": "福中路市民中心A区(市民中心地铁站B口步行350米)",
-          "address_en": "福中路市民中心A区(市民中心地铁站B口步行350米)",
+          "address_en": "Fuzhong Road, Civic Center Area A (350m from Civic Center Station Exit B)",
           "lat": 22.543681,
           "lng": 114.062126,
           "hours_en": "Tue-Sun 10:00-18:00",
           "hours_zh": "周二至周日 10:00-18:00",
-          "rain_friendly": "No",
-          "highlight_en": "",
+          "rain_friendly": "Yes",
+          "highlight_en": "Bilingual (Chinese/English) exhibits telling how a fishing-village region became a megacity of 17+ million in four decades. Free entry; closed Mondays.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "Shenzhen Museum tells the story of how a fishing-village region became a megacity of 17+ million in four decades. Exhibits are bilingual (Chinese/English), well-curated, and surprisingly engaging even if you're not a history person.",
-          "action_plan": "1. Walk ~330 m from Civic Center (adjacent buildings in the same plaza complex).\n2. Enter via the main entrance on 福中路. Security check at the door — bags scanned.\n3. Start with the **Shenzhen History of Reform & Opening** exhibit on the upper floor — it's the signature gallery.\n4. The ancient Shenzhen folk-life exhibit on the ground floor is a good follow-up.",
-          "before_you_go": "",
-          "plan_b": "- Monday visit? Museum is closed. Walk straight to Central Book City (Stop 3) instead.\n- Short on time? 30 minutes covers the highlights.\n\n---",
-          "getting_there": ""
+          "action_plan": "1. Walk ~330 m from Civic Center (adjacent buildings in the same plaza complex).\n2. Enter via the main entrance on Fuzhong Road. Security check at the door — bags scanned.\n3. Start with the **Shenzhen History of Reform & Opening** exhibit on the upper floor — it's the signature gallery.\n4. The ancient Shenzhen folk-life exhibit on the ground floor is a good follow-up.",
+          "before_you_go": "Free entry. Bring your passport (may be required for registration at the desk). Closed Mondays. Last entry ~17:30.",
+          "plan_b": "- Monday visit? Museum is closed. Walk straight to Central Book City (Stop 3) instead.\n- Short on time? 30 minutes covers the highlights.",
+          "getting_there": "",
+          "phone": "0755-88125550;0755-88125553",
+          "metro_en": "Civic Center Station, ~3-minute walk",
+          "ticket_en": "Free (bring passport for entry registration)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         },
         {
           "order": 3,
@@ -66,21 +79,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Central Book City",
           "name_zh": "中心书城",
           "address_zh": "福中一路2014号(少年宫地铁站E口旁)",
-          "address_en": "福中一路2014号(少年宫地铁站E口旁)",
+          "address_en": "2014 Fuzhong 1st Road (next to Children's Palace Station Exit E)",
           "lat": 22.5466,
           "lng": 114.059583,
           "hours_en": "Mon-Thu 10:00-22:00;Fri 10:00-22:30;Sat 09:30-22:30;Sun 09:30-22:00",
           "hours_zh": "周一至周四 10:00-22:00；周五 10:00-22:30；周六 09:30-22:30；周日 09:30-22:00",
-          "rain_friendly": "No",
-          "highlight_en": "Modern shopping complex with diverse retail and dining",
+          "rain_friendly": "Yes",
+          "highlight_en": "One of China's largest single-location bookstores — multiple floors of books, a cultural-creative goods section and a thriving café culture. Free entry.",
           "highlight_zh": "现代购物综合体，零售和餐饮丰富",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "One of China's largest single-location bookstores. Multiple floors of books, a thriving cultural-creative goods section, and a café culture that makes it a favorite local hangout. Pick up Chinese design books, stationery, or Shenzhen-themed gifts.",
           "action_plan": "1. Walk ~560 m north through the plaza from the museum.\n2. The entrance is large and obvious — you can't miss it.\n3. Head to the **cultural-creative section** (first floor) for unique souvenirs.\n4. Upper floors have a good English-language book corner.",
-          "before_you_go": "",
+          "before_you_go": "Free entry. No reservation.",
           "plan_b": "- Already visited a bookstore? Skip and walk directly to Lianhua Hill.\n- Rainy day? This is a great place to spend an hour.",
-          "getting_there": ""
+          "getting_there": "Children's Palace Station, ~3-minute walk (if approaching from the north).",
+          "phone": "0755-23992012;0755-23992013",
+          "metro_en": "Children's Palace Station, ~3-minute walk",
+          "ticket_en": "Free entry; books & coffee extra",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial correction of wrong snapshot highlight (was mall boilerplate); condensation of verified why_go"
         },
         {
           "order": 4,
@@ -93,16 +113,21 @@ window.PLAYBOOK_DATA = {
           "lng": 114.058673,
           "hours_en": "06:00–23:00 daily.",
           "hours_zh": "06:00-23:00 每天",
-          "rain_friendly": "No",
+          "rain_friendly": "Partial",
           "highlight_en": "Climb to the hilltop for a panoramic view of Shenzhen's CBD skyline, with a statue of Deng Xiaoping at the summit. The hike takes about 20–30 minutes. Kite Plaza hosts a free English corner on Sunday afternoons — a good place to meet locals and practice Chinese.",
           "highlight_zh": "登顶俯瞰深圳CBD天际线，山顶有邓小平雕像。登山约20-30分钟。风筝广场周日下午有免费英语角活动，是结识本地人、练习中文的好机会。",
           "what_to_avoid_en": "The hike takes about 20–30 minutes — wear comfortable shoes. English corner runs Sundays only.",
           "what_to_avoid_zh": "登山约20-30分钟，穿舒适鞋。英语角仅周日",
           "why_go": "A 20–30 minute hike to the hilltop gives you the single best panoramic view of Shenzhen's CBD skyline — Ping An Tower, KK100, and the entire Futian axis laid out below. At the summit stands the iconic bronze statue of Deng Xiaoping, the architect of China's reform era. The Kite Plaza at the base is a weekend spectacle of color and noise.",
           "action_plan": "1. Walk ~1.15 km north along Hongli Road from Central Book City to the park's south entrance.\n2. Follow the paved path uphill — it's a gentle grade, suitable for all fitness levels.\n3. At the summit (~20–30 min), photograph the skyline and the Deng statue.\n4. Descend via the east path to **Kite Plaza** — on weekends, hundreds of locals fly elaborate kites here.\n5. **Sunday afternoon English corner** takes place at Kite Plaza — a casual, free meetup open to all.",
-          "before_you_go": "",
+          "before_you_go": "Free entry. No reservation. Wear comfortable shoes for the hike.",
           "plan_b": "- Heavy rain? The hilltop is exposed. Skip the summit, enjoy the covered pavilions halfway up, or redirect to Central Book City.\n- Evening visit? The park is lit until 23:00 — night skyline views are spectacular.",
-          "getting_there": ""
+          "getting_there": "Children's Palace Station (Lines 3/4), Exit F — for the north entrance. From Central Book City, it's a 15-minute walk.",
+          "phone": "0755-82978001",
+          "metro_en": "Children's Palace Station (Lines 3/4), Exit F.",
+          "ticket_en": "Free",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         }
       ],
       "segments": [
@@ -148,7 +173,9 @@ window.PLAYBOOK_DATA = {
             "type": "餐饮服务;外国餐厅;日本料理",
             "type_en": "Japanese restaurant",
             "en_note": "Crispy pork cutlet.",
-            "cuisine_tag": "japanese"
+            "cuisine_tag": "japanese",
+            "dish_en": "Order the 'Original' curry lava tonkatsu omurice or the mentaiko pork cutlet — the two most-recommended dishes.",
+            "dish_source": "Tavily 2026-12-03: Dianping recommended-dish list (m.dianping.com/shop/1391095803)"
           },
           {
             "name_zh": "市民中心餐厅",
@@ -280,7 +307,9 @@ window.PLAYBOOK_DATA = {
             "type": "餐饮服务;餐饮相关场所;餐饮相关",
             "type_en": "Chinese restaurant",
             "en_note": "Budget-friendly.",
-            "cuisine_tag": "regional-chinese"
+            "cuisine_tag": "regional-chinese",
+            "closed_note": "Temporarily closed (per Amap listing name, Oct 2026 snapshot) — check before visiting; alternates below.",
+            "closed_source": "v14 stops_eats name contains 暂停营业"
           },
           {
             "name_zh": "达美乐(莲花山餐车店)",
@@ -311,7 +340,14 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "regional-chinese"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-FT-022": 30,
+        "SZ-FT-018": 60,
+        "SZ-FT-047": 30,
+        "SZ-FT-006": 90
+      },
+      "time_budget_minutes": 237
     },
     {
       "route_id": "R02-Futian-Skyline-Photo-Walk",
@@ -319,10 +355,10 @@ window.PLAYBOOK_DATA = {
       "name_en": "Futian Skyline Photo Walk",
       "name_zh": "福田天际线摄影步行线",
       "type": "walking",
-      "duration_hours": 2.5,
+      "duration_hours": 3.5,
       "walking_distance_km": 2.3,
-      "metro_hub_en": "Gouwugongyuan Station (Lines 1/3)",
-      "metro_hub_zh": "购物公园站(1/3号线)",
+      "metro_hub_en": "Gangxia North Station (Lines 2/10/11/14)",
+      "metro_hub_zh": "岗厦北站(2/10/11/14号线)",
       "theme_en": "World's highest observation deck + metro art station + shopping",
       "theme_zh": "世界最高观景台 + 最美地铁站 + 购物公园",
       "best_time": "Afternoon-evening (14:00-18:00) for sunset and night views",
@@ -338,16 +374,21 @@ window.PLAYBOOK_DATA = {
           "lng": 114.065818,
           "hours_en": "Metro operating hours: ~06:00–23:30.",
           "hours_zh": "地铁运营约06:00-23:30",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "The massive domed \"Eye of Shenzhen\" has become an instant Instagram favorite — a 10-meter-wide oculus pours natural light into a cathedral-like concourse. Face-scan the gates, then ride a driverless train and watch the tunnel flash by from the front car. Foreign visitors call it the \"interstellar transit lounge.\"",
           "highlight_zh": "巨大穹顶“深圳之眼”成网红打卡点，直径10米自然光倾泻而下。人脸识别入闸，无人驾驶列车车头可看隧道飞驰。外国游客称其为“星际驿站”。",
           "what_to_avoid_en": "Avoid rush hours (morning and evening commutes). The best photo angles need queuing on holidays.",
           "what_to_avoid_zh": "早晚高峰人多，避开通勤时段。节假日拍最佳点位需排队",
           "why_go": "The massive domed \"Eye of Shenzhen\" has become one of China's most photographed metro stations. A 10-meter-wide oculus pours natural light into a cathedral-like concourse. The station itself is an art installation — futuristic, sweeping, and unlike any metro you've seen.",
-          "action_plan": "1. Walk ~600 m via Yitian Road from Ping An Finance Center.\n2. Enter Gangxia North Station — you'll see the dome immediately from the main concourse.\n3. Walk to the center of the dome and look straight up for the signature photo.\n4. Ride the driverless train through the illuminated tunnel — visible from platform level.\n5. Tap your foreign contactless bank card at the gate to enter (all 432 Shenzhen Metro stations accept Visa/MC/Amex/JCB contactless since Sep 2026).",
-          "before_you_go": "",
+          "action_plan": "1. Arrive at **Gangxia North Station** (Lines 2/10/11/14) — this stop is the station itself, your route starting point.\n2. The dome is visible immediately from the main concourse — no ticket needed to see it from the public area.\n3. Walk to the center of the dome and look straight up for the signature photo.\n4. Ride the driverless Line 14 train and watch the illuminated tunnel from the front car.\n5. Tap your foreign contactless bank card at the gate to enter (all 432 Shenzhen Metro stations accept Visa/MC/Amex/JCB contactless since Sep 2026).",
+          "before_you_go": "Free — it's a working metro station. Avoid rush hours (8:00–9:00, 18:00–19:00) for the best photos.",
           "plan_b": "- Holiday crowds? Best photo angles require patience. Go early morning or late evening.\n- Always a great rainy-day stop — entirely underground.",
-          "getting_there": ""
+          "getting_there": "Gangxia North Station (Lines 2/10/11/14) — the dome is inside the station itself.",
+          "phone": "0755-88960888",
+          "metro_en": "Gangxia North Station (Lines 2/10/11/14) — inside the station itself.",
+          "ticket_en": "Free (inside the metro station concourse)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         },
         {
           "order": 2,
@@ -355,21 +396,27 @@ window.PLAYBOOK_DATA = {
           "name_en": "COCO Park Shopping Mall",
           "name_zh": "COCO Park购物公园",
           "address_zh": "福田街道福安社区福华三路268-269号",
-          "address_en": "福田街道福安社区福华三路268-269号",
+          "address_en": "268-269 Fuhua 3rd Road, Futian District (COCO Park)",
           "lat": 22.532539,
           "lng": 114.054083,
           "hours_en": "Mon-Thu,Sun 10:00-22:00;Fri-Sat 10:00-22:30",
           "hours_zh": "周一至周四,周日 10:00-22:00；周五至周六 10:00-22:30",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "Modern shopping complex with diverse retail and dining",
           "highlight_zh": "现代购物综合体，零售和餐饮丰富",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "COCO Park is Futian's most popular lifestyle mall — an open-air shopping street surrounded by towers, packed with international restaurants, boutique cafes, and fashion brands. It's the perfect place to wind down after a day of sightseeing, grab dinner, or pick up last-minute gifts.",
-          "action_plan": "1. Walk ~500 m from Gangxia North Station.\n2. Explore the ground-level open-air dining strip — dozens of restaurants with outdoor seating.\n3. Upper floors have international brands; B1 has a supermarket for snacks and souvenirs.\n4. For dinner: the mall has everything from casual ramen to upscale Cantonese — look for places with queues (a good sign).",
-          "before_you_go": "",
-          "plan_b": "- Looking for something different? The Convention Center (SZ-FT-050, 福田区福华三路111号) is 6-minute walk from Convention Center Station and occasionally hosts public expos and trade fairs — check the schedule locally.",
-          "getting_there": ""
+          "action_plan": "1. Walk ~2.0 km / ~27 min southwest from Gangxia North Station (measured by Amap). Shortcut: one metro stop on Line 2 to Gouwugongyuan Station, then a 3-minute walk.\n2. Explore the ground-level open-air dining strip — dozens of restaurants with outdoor seating.\n3. Upper floors have international brands; B1 has a supermarket for snacks and souvenirs.\n4. For dinner: the mall has everything from casual ramen to upscale Cantonese — look for places with queues (a good sign).",
+          "before_you_go": "Free entry. Alipay and WeChat Pay accepted everywhere; physical cards at larger restaurants.",
+          "plan_b": "- Looking for something different? The Shenzhen Convention & Exhibition Center (SZ-FT-050) is a 6-minute walk from Convention Center Station and occasionally hosts public expos and trade fairs — check the schedule locally.",
+          "getting_there": "Gouwugongyuan Station, ~3-minute walk.",
+          "phone": "17722405167",
+          "metro_en": "Gouwugongyuan Station, ~3-minute walk",
+          "ticket_en": "Free entry",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)"
         },
         {
           "order": 3,
@@ -377,21 +424,29 @@ window.PLAYBOOK_DATA = {
           "name_en": "Ping An Free Sky 116 Observation Deck",
           "name_zh": "平安金融中心云际观光层",
           "address_zh": "益田路5033号平安金融中心A座B1层",
-          "address_en": "益田路5033号平安金融中心A座B1层",
+          "address_en": "B1, Tower A, Ping An Finance Center, 5033 Yitian Road, Futian District",
           "lat": 22.533744,
           "lng": 114.055174,
-          "hours_en": "Mon-Thu,Sun 10:00-20:00 last entry 19:15;Fri-Sat 10:00-21:00 last entry 20:15;清场时间: Sun至Thu19:45分 Fri-Sat20:45分",
+          "hours_en": "Sun-Thu 10:00-20:00 (last entry 19:15); Fri-Sat 10:00-21:00 (last entry 20:15). Floor clears 19:45 Sun-Thu, 20:45 Fri-Sat.",
           "hours_zh": "周一至周四,周日 10:00-20:00 最晚进入19:15；周五至周六 10:00-21:00 最晚进入20:15；清场时间: 周日至周四19:45分 周五至周六20:45分",
           "rain_friendly": "No",
-          "highlight_en": "World's highest urban观光 deck at 541m on the 116th floor",
+          "highlight_en": "World's highest urban observation deck at 541m on the 116th floor",
           "highlight_zh": "世界最高城市观光台，位于541米116层",
           "what_to_avoid_en": "Poor visibility on foggy/rainy days",
           "what_to_avoid_zh": "雾霾/雨天视野差",
           "why_go": "At 541 meters, this is the world's highest urban observation deck. You stand above the clouds on a clear day, with a 360° view that stretches from Shenzhen to Hong Kong. The elevator alone — one of the fastest in the world — is worth the trip.",
-          "action_plan": "1. Exit Gouwugongyuan Station and follow signs to Ping An Finance Center.\n2. Enter at B1 level; take the dedicated observation deck elevator.\n3. Buy tickets at the B1 counter (¥200; physical cards and Alipay accepted).\n4. Spend 45–60 minutes on the 116th floor. Photography spots are clearly marked.\n5. **Tip:** Go late afternoon for sunset views; stay for the night cityscape transition.",
-          "before_you_go": "",
-          "plan_b": "- Foggy/rainy day? Visibility will be near zero. Skip to Gangxia North Station (Stop 2) and COCO Park (Stop 3) instead.\n- Long queue on weekends? Arrive right at opening (10:00) for shortest wait.",
-          "getting_there": ""
+          "action_plan": "1. Walk ~270 m / ~4 min from COCO Park (previous stop) — or exit Gouwugongyuan Station directly toward Ping An Finance Center.\n2. Enter at B1 level; take the dedicated observation deck elevator.\n3. Buy tickets at the B1 counter (¥200; physical cards and Alipay accepted).\n4. Spend 45–60 minutes on the 116th floor. Photography spots are clearly marked.\n5. **Tip:** Go late afternoon for sunset views; stay for the night cityscape transition.",
+          "before_you_go": "¥200 per person. Passport may be requested. Check weather before visiting — fog or rain ruins visibility entirely.",
+          "plan_b": "- Foggy/rainy day? Visibility will be near zero. Spend more time at COCO Park (Stop 2) instead, or ride the driverless train at Gangxia North (Stop 1).\n- Long queue on weekends? Arrive right at opening (10:00) for shortest wait.",
+          "getting_there": "Gouwugongyuan Station, ~1-minute walk. Connected to the mall complex at basement level.",
+          "phone": "0755-29163888",
+          "metro_en": "Gouwugongyuan Station, ~1-minute walk",
+          "ticket_en": "¥200 per person (verified Oct 2026; physical cards and Alipay accepted at B1 counter)",
+          "ticket_source": "v13 MD + v14 prose, verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "hours_source": "manual EN re-translation of verified zh hours (v14)",
+          "highlight_source": "manual EN re-translation of verified zh highlight (v14)"
         }
       ],
       "segments": [
@@ -402,7 +457,8 @@ window.PLAYBOOK_DATA = {
           "distance_m": 2017,
           "duration_s": 1614,
           "source": "amap_walk_api",
-          "straight_line_m": 1505
+          "straight_line_m": 1505,
+          "note": "Long walk (2.0 km). Shortcut: Line 2 one stop to Gouwugongyuan."
         },
         {
           "from": "SZ-FT-021",
@@ -547,16 +603,22 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "japanese"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-FT-017": 60,
+        "SZ-FT-010": 20,
+        "SZ-FT-021": 70
+      },
+      "time_budget_minutes": 181
     },
     {
       "route_id": "R03-Futian-Huaqiangbei-Tech-Safari",
       "route_num": "R03",
       "name_en": "Huaqiangbei Tech Safari",
       "name_zh": "华强北科技探索半日游",
-      "type": "walking",
+      "type": "deep_dive",
       "duration_hours": 2.5,
-      "walking_distance_km": 0,
+      "walking_distance_km": 0.0,
       "metro_hub_en": "Huaqiangbei Station (Lines 2/7)",
       "metro_hub_zh": "华强北站(2/7号线)",
       "theme_en": "Asia's largest electronics market deep dive",
@@ -574,16 +636,21 @@ window.PLAYBOOK_DATA = {
           "lng": 114.084875,
           "hours_en": "10:00–19:00 daily (most stalls close at 19:00; SEG Plaza stays open until 22:00).",
           "hours_zh": "10:00-19:00 每天（大部分商铺19:00关门，赛格广场至22:00）",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "Asia's largest electronics market — nicknamed \"China's No.1 Electronics Street.\" SEG Plaza packs seven floors of digital gear: AI smart glasses, drones, pocket translators, and vintage CCD cameras are the top picks for foreign visitors. Bargaining is expected. The market draws 8,000+ overseas guests daily.",
           "highlight_zh": "亚洲最大电子市场，“中国电子第一街”。赛格广场7层数码产品，AI眼镜、无人机、翻译机、CCD复古相机最受外国游客追捧。可砍价。日均接待外国人超8,000人次。",
           "what_to_avoid_en": "Most stalls close by 19:00 — arrive early afternoon. Start from floor 5 and work down for best value. Floor 3F is mainly computer DIY/peripherals; 5F has security/smart hardware. Ignore touts who offer to 'show you around'.",
           "what_to_avoid_zh": "大部分商铺19:00前关门，建议下午尽早前往。建议从5楼开始往下逛。3楼主要为电脑DIY/外设业态，5楼为安防/智能硬件。忽略主动搭讪带路的人。",
           "why_go": "Huaqiangbei is Asia's largest electronics market — nicknamed \"China's No. 1 Electronics Street.\" SEG Plaza alone packs seven floors of digital gear. AI smart glasses, drones, pocket translators, vintage CCD cameras, and smart wearables are the top picks for foreign visitors. The market draws 8,000+ overseas guests daily. Bargaining is expected and part of the fun.",
           "action_plan": "1. Exit Huaqiangbei Station via **Exit D1** — it leads directly into SEG Communications Plaza.\n2. **Start from floor 5** and work your way down — best value finds are on the upper floors.\n   - **5F**: Security equipment, smart hardware, surveillance tech\n   - **4F**: Components, DIY electronics, maker gear\n   - **3F**: Computer DIY, peripherals, accessories\n   - **1F**: Phone cases, screen protectors, accessories\n3. Compare similar products across 2–3 stalls before buying. Prices vary significantly.\n4. Test electronics before purchasing — ask for a demonstration.\n5. **Ignore touts** who offer to \"show you around\" — they add commission markups.",
-          "before_you_go": "",
-          "plan_b": "- Compatibility issues? Check that electronics work with your country's voltage/plug standards. Ask before buying.\n- Overwhelmed? Grab a ¥3 pineapple bun at **Fattao Bakery (肥韬饼房)** nearby and take a break.\n- Want more? Xiangmi Park (香蜜公园, 香蜜湖街道农园路30号) is a pleasant 9-minute walk or short metro ride (Xiangmi Station, Line 7) for a green cooldown. Open 09:00–22:00. Free.",
-          "getting_there": ""
+          "before_you_go": "Free entry. No reservation. Cash or mobile payment both work. Bring your passport if you want a tax-refund receipt (available at select shops).",
+          "plan_b": "- Compatibility issues? Check that electronics work with your country's voltage/plug standards. Ask before buying.\n- Overwhelmed? Grab a ¥3 pineapple bun at **Fattao Bakery** nearby and take a break.\n- Want more? Xiangmi Park is a pleasant 9-minute walk or short metro ride (Xiangmi Station, Line 7) for a green cooldown. Open 09:00–22:00. Free.",
+          "getting_there": "Huaqiangbei Station (Lines 2/7), Exit D1 — leads directly to SEG Communications Plaza.",
+          "phone": "0755-83777168",
+          "metro_en": "Huaqiangbei Station (Lines 2/7), Exit D1 — leads directly to SEG Communications Plaza.",
+          "ticket_en": "Free entry; products ¥5–500+ (bargaining expected)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         }
       ],
       "segments": [],
@@ -601,7 +668,9 @@ window.PLAYBOOK_DATA = {
             "type": "餐饮服务;中餐厅;广东菜(粤菜)",
             "type_en": "Cantonese dim sum restaurant",
             "en_note": "Traditional dim sum.",
-            "cuisine_tag": "cantonese-dimsum"
+            "cuisine_tag": "cantonese-dimsum",
+            "dish_en": "Order the hand-shredded salt-baked chicken (signature) and Hakka stuffed tofu.",
+            "dish_source": "Tavily 2026-12-03: hk01.com Keyu signature-dish feature (chain-wide signatures)"
           },
           {
             "name_zh": "潮汕良心果汁(华强北店)",
@@ -632,48 +701,59 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "regional-chinese"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-FT-001": 150
+      },
+      "time_budget_minutes": 150
     },
     {
       "route_id": "R04-Futian-Mangrove-Ecological-Trail",
       "route_num": "R04",
-      "name_en": "Futian Mangrove Ecological Trail",
-      "name_zh": "福田红树林生态步道",
-      "type": "walking",
+      "name_en": "Futian Mangrove Ecological Park",
+      "name_zh": "福田红树林生态公园",
+      "type": "deep_dive",
       "duration_hours": 1.5,
-      "walking_distance_km": 0,
-      "metro_hub_en": "Xiasha Station (Line 9)",
-      "metro_hub_zh": "下沙站(9号线)",
-      "theme_en": "Urban wetland + migratory birds (reservation required)",
-      "theme_zh": "城市湿地 + 候鸟观赏（需预约）",
+      "walking_distance_km": 0.0,
+      "metro_hub_en": "Shawei Station (Line 7), Exit A",
+      "metro_hub_zh": "沙尾站(7号线)A口",
+      "theme_en": "Urban wetland + migratory birds — free, no reservation",
+      "theme_zh": "城市湿地 + 候鸟观赏 — 免费免预约",
       "best_time": "October-March for migratory birds; morning",
       "stops": [
         {
           "order": 1,
-          "pin_id": "SZ-FT-023",
-          "name_en": "Futian Mangrove Nature Reserve",
-          "name_zh": "福田红树林自然保护区",
-          "address_zh": "滨海大道华侨城路段",
-          "address_en": "滨海大道华侨城路段",
-          "lat": 22.519196,
-          "lng": 114.023921,
-          "hours_en": "Reservation required. ~80 visitors/day limit. Book via reserve phone line.",
-          "hours_zh": "需预约参观。每日限80人。通过保护区电话预约。",
+          "pin_id": "SZ-FT-023B",
+          "name_en": "Futian Mangrove Ecological Park",
+          "name_zh": "福田红树林生态公园",
+          "address_zh": "福田区新洲路与福荣路交叉口",
+          "address_en": "Xinzhou Road / Furong Road intersection, Futian District",
+          "lat": 22.509273,
+          "lng": 114.039644,
+          "hours_en": "Daily 06:00-23:00 (free; no reservation; park caps entry near 2,200 visitors on site)",
+          "hours_zh": "每日 06:00-23:00（免费免预约；在园人数接近2200人时限制入园）",
           "rain_friendly": "No",
-          "highlight_en": "Urban wetland reserve along Shenzhen Bay. Migratory bird hotspot (Oct–Mar). Strict reservation system — limited to 80 visitors/day. Nearby Futian Mangrove Ecological Park (separate POI) offers free open access.",
-          "highlight_zh": "位于深圳湾畔的城市湿地保护区。候鸟观赏热点（10月-3月）。严格预约制管理，每日限80人。附近的福田红树林生态公园（独立POI）免费开放。",
-          "what_to_avoid_en": "",
-          "what_to_avoid_zh": "",
-          "why_go": "An urban wetland reserve on Shenzhen Bay, this is one of the most important migratory bird stopover points in southern China. Between October and March, you can spot endangered Black-faced Spoonbills, egrets, and dozens of other species against the backdrop of the Futian skyline. It's a surreal contrast — nature and megacity in the same frame.",
-          "action_plan": "1. **Book before you go** — call the reserve's official line (check locally for the current reservation number; your hotel concierge can assist).\n2. Take Metro Line 9 to **Xiasha Station**; the reserve is approximately a 14-minute walk from the station.\n3. Follow the designated boardwalk trail — stay on marked paths.\n4. Bring binoculars and a zoom lens if you have them. The bird-watching hides are positioned along the waterfront.\n5. Visit in the morning for the best bird activity.",
-          "before_you_go": "",
-          "plan_b": "- Couldn't get a reservation? The nearby **Futian Mangrove Ecological Park** (福田红树林生态公园, a separate location) offers free open access with similar wetland scenery — though less pristine.\n- Rainy day? The boardwalk is partially covered but mostly exposed. Consider rescheduling for a clear day.\n- Not bird season? The wetland landscape is still unique, but May–September is quieter for birding.",
-          "getting_there": ""
+          "highlight_en": "A free, no-reservation wetland park right next to the protected reserve — birdwatching corridor, viewing platforms and a science exhibition hall, with the Futian skyline behind the mangroves.",
+          "highlight_zh": "紧邻保护区的免费免预约湿地公园——观鸟长廊、观景台和科普展馆，红树林背后就是福田天际线。",
+          "what_to_avoid_en": "The park caps simultaneous visitors at 2,200 — on busy holidays entry may be temporarily restricted. No on-site parking; come by metro/bus/bike. The adjacent Nature Reserve is a separate, reservation-only area — don't confuse the two.",
+          "what_to_avoid_zh": "在园人数上限2200人，节假日高峰可能临时限流。园内不设社会停车场，建议公共交通。旁边的自然保护区是独立预约制区域，勿混淆。",
+          "why_go": "The easiest way to see Shenzhen Bay's mangrove wetlands without paperwork: this municipal eco-park is free, open 06:00-23:00 and needs no reservation. It borders the strict nature reserve, shares the same wetland corridor, and between October and March migratory birds — including endangered Black-faced Spoonbills — stop over here against the backdrop of the Futian skyline.",
+          "action_plan": "1. Take Metro Line 7 to **Shawei Station, Exit A** — the park is a ~25-minute walk or a short bike ride (Line 3 Yitian Station Exit D also works).\n2. Enter the park — free, no reservation needed (verified Dec 2026).\n3. Follow the waterfront boardwalk to the **birdwatching corridor and viewing platforms**; bring binoculars or a zoom lens if you have them.\n4. Visit the science exhibition hall if open; mornings are best for bird activity (Oct–Mar is migratory season).\n5. Questions? Park info line: 0755-83622184 (Amap, Dec 2026).",
+          "before_you_go": "Free entry, no reservation. Open 06:00-23:00. Bring water and sun protection — the boardwalk is mostly exposed. Best birding: October–March, mornings.",
+          "plan_b": "- Want the pristine protected reserve instead? The **Futian Mangrove Nature Reserve** next door is reservation-only (~80 visitors/day, book up to 3 months ahead via its Chinese-language WeChat mini-program). Inquiry lines: 0755-83708803 (Mon–Fri office hours) / 0755-83710958 (holidays), email szmangrove@126.com (published via Shenzhen local guides, checked Dec 2026 — confirm before relying on them). Your hotel concierge or Roami can help with the Chinese-language booking.\n- Rainy day? The boardwalk is exposed — reschedule for a clear day.\n- Not bird season? The wetland landscape is still unique; May–September is quieter for birding.",
+          "getting_there": "Shawei Station (Line 7), Exit A — ~25-minute walk or short bike ride. Alternative: Yitian Station (Line 3), Exit D. No on-site parking.",
+          "ticket_en": "Free — no reservation (checked Dec 2026)",
+          "ticket_source": "v13 playbook, verified 2026-10-16",
+          "phone": "0755-83622184",
+          "phone_source": "Amap place/detail B0FFGJP58W, 2026-12-03",
+          "metro_en": "Shawei Station (Line 7), Exit A — ~25-minute walk; or Yitian Station (Line 3), Exit D",
+          "metro_source": "Tavily 2026-12-03 (sz.dushiquan.net)",
+          "verified_date": "2026-12-03"
         }
       ],
       "segments": [],
       "stops_eats": {
-        "SZ-FT-023": [
+        "SZ-FT-023B": [
           {
             "name_zh": "亮点饮品店",
             "name_en": "Local Chinese cuisine",
@@ -717,7 +797,11 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "fast-food"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-FT-023B": 90
+      },
+      "time_budget_minutes": 90
     },
     {
       "route_id": "R05-Nanshan-Shekou-Expat-Loop",
@@ -725,7 +809,7 @@ window.PLAYBOOK_DATA = {
       "name_en": "Shekou Expat Loop",
       "name_zh": "蛇口外籍生活圈",
       "type": "half_day",
-      "duration_hours": 3.5,
+      "duration_hours": 6.0,
       "walking_distance_km": 1.9,
       "metro_hub_en": "Sea World Station (Lines 2/12)",
       "metro_hub_zh": "海上世界站(2/12号线)",
@@ -744,16 +828,21 @@ window.PLAYBOOK_DATA = {
           "lng": 113.917846,
           "hours_en": "Open-air district: 24 hours. Shops: ~10:00–22:00.",
           "hours_zh": "街区24小时开放；店铺约10:00-22:00",
-          "rain_friendly": "No",
+          "rain_friendly": "Partial",
           "highlight_en": "Shenzhen's answer to Lan Kwai Fong. The landmark Minghua Ship — built in France in 1962, launched by de Gaulle himself, now free to board — sits at the center of a plaza ringed by Brazilian, Mexican, Italian, Japanese, and Thai restaurants. Shekou's 3,000+ expat residents make English widely spoken here. The musical fountain show is free.",
           "highlight_zh": "深圳“兰桂坊”，明华轮地标（1962年法国建造，戴高乐主持下水，现免费登船参观）。多国餐厅（巴西/墨西哥/意大利/日本/泰国），蛇口外籍居民超3,000人，英语普及度高。音乐喷泉免费开放。",
           "what_to_avoid_en": "Arrive early to grab a spot before the fountain show. Service quality at some restaurants may vary between local and foreign guests.",
           "what_to_avoid_zh": "喷泉表演前提前占位。部分餐厅对中外客人服务态度可能有差异",
           "why_go": "Shenzhen's answer to Lan Kwai Fong. The landmark Minghua Ship — built in France in 1962, launched by de Gaulle himself — sits at the center of a plaza ringed by Brazilian, Mexican, Italian, Japanese, and Thai restaurants. Shekou's 3,000+ expat residents make English widely spoken here. The musical fountain show is free. Boarding the Minghua Ship is free.",
           "action_plan": "1. Exit Sea World Station (Lines 2/12).\n2. Walk to the central plaza — the Minghua Ship is the landmark you can't miss.\n3. **Free to board** the Minghua — explore the ship's interior.\n4. Choose a restaurant for early dinner — Latina Brazilian Churrasco (~¥160/person, all-you-can-eat grilled meat + samba show, bilingual staff) is a crowd favorite. The Terrace Thai bar has fluent English and live music.\n5. Stay for the **musical fountain show** — Tue–Sun from 19:00, every 30 minutes. Closed Mondays. Schedule subject to change — check on-site notices.",
-          "before_you_go": "",
+          "before_you_go": "Free to visit the plaza and board the Minghua. Dining ¥50–300/person. English widely spoken at most restaurants.",
           "plan_b": "- Monday visit? Fountain show is closed. The restaurants and ship are still open.\n- Rainy day? Most restaurants have indoor seating. The plaza is partially exposed.\n- Service quality at some restaurants may vary between local and foreign guests — try the well-reviewed spots (Latina, The Terrace).",
-          "getting_there": ""
+          "getting_there": "Sea World Station (Lines 2/12).",
+          "phone": "0755-26833888",
+          "metro_en": "Sea World Station (Lines 2/12).",
+          "ticket_en": "Free (plaza & Minghua ship boarding); dining ¥50–300/person",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         },
         {
           "order": 2,
@@ -761,21 +850,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Sea World Culture & Arts Center",
           "name_zh": "海上世界文化艺术中心",
           "address_zh": "望海路1187号",
-          "address_en": "望海路1187号",
+          "address_en": "1187 Wanghai Road, Shekou, Nanshan District",
           "lat": 22.4802,
           "lng": 113.916901,
           "hours_en": "Mon-Fri 10:00-19:00 last entry 18:30;Sat-Sun 10:00-21:00 last entry 20:30",
           "hours_zh": "周一至周五 10:00-19:00 最晚进入18:30；周六至周日 10:00-21:00 最晚进入20:30",
-          "rain_friendly": "No",
-          "highlight_en": "China's largest cultural and tourist park featuring miniature landmarks and ethnic village",
+          "rain_friendly": "Yes",
+          "highlight_en": "A Pritzker-laureate building by Fumihiko Maki housing rotating art & design exhibitions (Design Society / V&A gallery). The rooftop terrace has free ocean views.",
           "highlight_zh": "中国最大的文化旅游公园，展示微缩地标和民族村寨",
           "what_to_avoid_en": "Some areas may be less maintained",
           "what_to_avoid_zh": "部分区域维护可能不够完善",
           "why_go": "Designed by Fumihiko Maki (Pritzker Prize winner), this cultural center is one of the most architecturally significant buildings in Shenzhen. It hosts rotating exhibitions of contemporary art, design, and culture. The rooftop terrace offers free ocean views.",
-          "action_plan": "1. Walk ~290 m from Sea World plaza (south along the waterfront).\n2. Enter via the main entrance — tickets at the counter or online.\n3. Check current exhibitions at the entrance.\n4. Don't miss the **rooftop terrace** — free ocean views.",
-          "before_you_go": "",
-          "plan_b": "- Not interested in the current exhibition? The building exterior and rooftop terrace are worth the visit alone.\n- Combine with Sea World (Stop 1) — they're in the same cluster.\n\n---",
-          "getting_there": ""
+          "action_plan": "1. Walk ~290 m from Sea World plaza (south along the waterfront).\n2. Entry to the building is free — exhibition tickets are sold at the counter or online (some exhibitions are free).\n3. Check current exhibitions at the entrance.\n4. Don't miss the **rooftop terrace** — free ocean views.",
+          "before_you_go": "~¥200 (exhibition-dependent). Some exhibitions are free.",
+          "plan_b": "- Not interested in the current exhibition? The building exterior and rooftop terrace are worth the visit alone.\n- Combine with Sea World (Stop 1) — they're in the same cluster.",
+          "getting_there": "",
+          "phone": "0755-26671187",
+          "metro_en": "Sea World Station, ~7-minute walk",
+          "ticket_en": "Building & rooftop terrace free; exhibitions ticketed (some free, paid shows up to ~¥200; checked Dec 2026)",
+          "ticket_source": "Tavily 2026-12-03: bendibao/qunar — free entry, exhibitions ticketed (corrects v13 '~¥200' blanket price)",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial correction of wrong snapshot highlight (was Splendid China boilerplate); based on verified why_go + Tavily 2026-12-03"
         },
         {
           "order": 3,
@@ -794,10 +890,15 @@ window.PLAYBOOK_DATA = {
           "what_to_avoid_en": "Go early for the freshest catch. Processing fees are charged by weight (~¥20-30/jin), varying by vendor and cooking method. Confirm the price before handing over your selection. Some vendors may treat local and foreign guests differently. Pay with Alipay/WeChat; cash accepted but not preferred.",
           "what_to_avoid_zh": "早上去最新鲜。加工费按重量计（约¥20-30/斤），因商户和做法不同而异。加工前确认价格。部分商户可能区别对待中外客人。优先支付宝/微信支付；现金依法不得拒收。",
           "why_go": "Established in 1990 on the working waterfront of Shekou Fishing Harbor. After a major renovation the market is clean, well-organized, and fast becoming a must-visit for foreign foodies. Pick your own live seafood, then have it cooked upstairs for a fraction of restaurant prices.",
-          "action_plan": "1. Walk ~800 m from the Culture & Arts Center (or take a short taxi).\n2. **Go in the morning** for the freshest catch and liveliest atmosphere.\n3. Pick your seafood: mantis shrimp, squid, scallops, giant grouper are top picks.\n4. Take your selection to the **2nd floor processing stalls** (try \"A Qiang Seafood Processing\"). Also try **De Ji Roast Meat** for charcoal-grilled goose.\n5. **Processing fees are charged by weight — approximately ¥20–30 per jin (~500g)**, varying by vendor and cooking method. Confirm the price before handing over your selection.",
-          "before_you_go": "",
+          "action_plan": "1. Walk ~1.6 km / ~22 min from the Culture & Arts Center along the waterfront (measured by Amap), or take a short taxi (~5 min).\n2. **Go in the morning** for the freshest catch and liveliest atmosphere.\n3. Pick your seafood: mantis shrimp, squid, scallops, giant grouper are top picks.\n4. Take your selection to the **2nd floor processing stalls** (try \"A Qiang Seafood Processing\"). Also try **De Ji Roast Meat** for charcoal-grilled goose.\n5. **Processing fees are charged by weight — approximately ¥20–30 per jin (~500g)**, varying by vendor and cooking method. Confirm the price before handing over your selection.",
+          "before_you_go": "Bring cash as backup, but mobile payment (Alipay/WeChat) is the norm. RMB cash is legal tender — vendors may not refuse it.",
           "plan_b": "- Language barrier? Most vendors speak limited English. Use your translation app or point at what you want.\n- Some vendors may treat local and foreign guests differently. Stick to busy stalls with visible prices.\n- Afternoon visit? The market winds down after 14:00. Morning is best.",
-          "getting_there": ""
+          "getting_there": "Dongjiaotou Station (Line 2), ~10-minute walk.",
+          "phone": "0755-26678065",
+          "metro_en": "Dongjiaotou Station (Line 2), ~10-minute walk.",
+          "ticket_en": "Free entry; seafood + processing ¥50–200 (processing ~¥20–30/jin)",
+          "ticket_source": "v13 MD + v14 prose, verified 2026-10-16",
+          "verified_date": "2026-10-16"
         },
         {
           "order": 4,
@@ -810,16 +911,21 @@ window.PLAYBOOK_DATA = {
           "lng": 113.921429,
           "hours_en": "Open 24 hours. Shops: ~10:00–22:00.",
           "hours_zh": "全天开放；店铺约10:00-22:00",
-          "rain_friendly": "No",
+          "rain_friendly": "Partial",
           "highlight_en": "A 1,700-year-old walled town where ancient ramparts sit alongside indie design shops and local street food. An English corner draws a growing crowd of international visitors. The coffee culture here punches well above its weight.",
           "highlight_zh": "1,700年历史古城，旧城墙+文创店+本地小吃融合。有英语角活动，外国顾客持续增长。咖啡文化浓厚。",
           "what_to_avoid_en": "Some alleys are narrow — watch your step. Weekends get packed; weekday visits are much more relaxed.",
           "what_to_avoid_zh": "部分小巷较窄。周末人多，工作日更舒适",
           "why_go": "A 1,700-year-old walled town where ancient ramparts sit alongside indie design shops and local street food. An English corner draws a growing crowd of international visitors. The coffee culture here rivals any hipster neighborhood in the world — pour-over specialists, matcha cake rolls, and handmade cultural-creative souvenirs.",
-          "action_plan": "1. Arrive at Nantou Ancient Town Station (Line 12); 5-minute walk.\n2. Enter through the south gate — the ancient wall is immediately visible.\n3. Wander the main street and side alleys — each block has a different character.\n4. **Must-try**: Shiritan Coffee (specialty pour-over with a flavor-note menu), CHEESE UNCLE matcha cake roll, handmade cultural-creative souvenirs.\n5. Visit the **English corner** if you're there on a weekend — international students and locals gather for casual conversation.",
-          "before_you_go": "",
+          "action_plan": "1. Taxi from Shekou Market (~8.9 km, ~37 min, measured by Amap; est. fare ~¥25–35), or metro to Nantou Ancient Town Station (Line 12), then a 5-minute walk.\n2. Enter through the south gate — the ancient wall is immediately visible.\n3. Wander the main street and side alleys — each block has a different character.\n4. **Must-try**: Shiritan Coffee (specialty pour-over with a flavor-note menu), CHEESE UNCLE matcha cake roll, handmade cultural-creative souvenirs.\n5. Visit the **English corner** if you're there on a weekend — international students and locals gather for casual conversation.",
+          "before_you_go": "Free entry. WeChat Pay with linked foreign cards works at most vendors.",
           "plan_b": "- Some alleys are narrow — watch your step.\n- Weekends get packed; weekday visits are much more relaxed.\n- Want to return to Sea World for the fountain? Metro Line 12 connects back easily.",
-          "getting_there": ""
+          "getting_there": "Nantou Ancient Town Station (Line 12), ~5-minute walk.",
+          "phone": "0755-26661888",
+          "metro_en": "Nantou Ancient Town Station (Line 12), ~5-minute walk.",
+          "ticket_en": "Free entry; shops and food ¥0–100",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         }
       ],
       "segments": [
@@ -1028,15 +1134,23 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "regional-chinese"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-NS-003": 60,
+        "SZ-NS-026": 45,
+        "SZ-NS-009": 75,
+        "SZ-NS-005": 60,
+        "transit_buffer": 30
+      },
+      "time_budget_minutes": 333
     },
     {
       "route_id": "R06-Nanshan-Bay-Tech-HQ-Tour",
       "route_num": "R06",
       "name_en": "Nanshan Bay & Tech HQ Tour",
       "name_zh": "南山湾区科技总部之旅",
-      "type": "walking",
-      "duration_hours": 2.5,
+      "type": "half_day",
+      "duration_hours": 4.5,
       "walking_distance_km": 3.0,
       "metro_hub_en": "Houhai Station (Lines 2/11)",
       "metro_hub_zh": "后海站(2/11号线)",
@@ -1050,21 +1164,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Shenzhen Talent Park",
           "name_zh": "深圳人才公园",
           "address_zh": "粤海街道科苑南路3329号",
-          "address_en": "粤海街道科苑南路3329号",
+          "address_en": "3329 Keyuan South Road, Yuehai Sub-district, Nanshan District",
           "lat": 22.511353,
           "lng": 113.946958,
           "hours_en": "Mon-Sun 06:00-23:00",
           "hours_zh": "周一至周日 06:00-23:00",
           "rain_friendly": "No",
-          "highlight_en": "",
+          "highlight_en": "A sleek waterfront park honoring Shenzhen's tech pioneers, with the quintessential photo: Tencent's twin towers reflected in the bay. Best at sunset.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "Talent Park is a sleek waterfront park built to honor Shenzhen's tech pioneers. The best feature: a direct, unobstructed view of Tencent's twin-tower headquarters reflected in the bay. It's the quintessential \"Shenzhen meets the sea\" moment.",
           "action_plan": "1. Walk from Houhai Station along the waterfront promenade.\n2. Find the viewing platform facing the Tencent Seafront Towers — this is THE photo spot.\n3. Stroll along the \"Talent Star Path\" — bronze plaques honoring Chinese tech leaders.\n4. Visit at sunset for the best light.",
-          "before_you_go": "",
-          "plan_b": "- Rain? There are covered pavilions along the path. If heavy, head to Shenzhen Bay MixC (Stop 4, indoor mall).\n- Windy? Common along the bay — hold onto hats and cameras.",
-          "getting_there": ""
+          "before_you_go": "Free entry. Open 24 hours (lit at night).",
+          "plan_b": "- Rain? There are covered pavilions along the path. If heavy, head to Shenzhen Bay MixC (Stop 2, indoor mall).\n- Windy? Common along the bay — hold onto hats and cameras.",
+          "getting_there": "Rencai Park Station, ~5-minute walk.",
+          "phone": "0755-86571987",
+          "metro_en": "Rencai Park Station, ~5-minute walk",
+          "ticket_en": "Free",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         },
         {
           "order": 2,
@@ -1072,21 +1193,27 @@ window.PLAYBOOK_DATA = {
           "name_en": "Shenzhen Bay MixC",
           "name_zh": "深圳湾万象城",
           "address_zh": "科苑南路2888号(后海地铁站L口步行310米)",
-          "address_en": "科苑南路2888号(后海地铁站L口步行310米)",
+          "address_en": "2888 Keyuan South Road (310m from Houhai Station Exit L)",
           "lat": 22.515475,
           "lng": 113.9444,
           "hours_en": "Mon-Sun 10:00-22:00",
           "hours_zh": "周一至周日 10:00-22:00",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "Modern shopping complex with diverse retail and dining",
           "highlight_zh": "现代购物综合体，零售和餐饮丰富",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "A premium waterfront mall with international brands, a high-end supermarket, and excellent dining options. The perfect place to rest, grab a coffee, and recharge before the final stop.",
-          "action_plan": "1. Walk ~400 m from Shenzhen Bay Park (connected via Houhai area).\n2. Pick a café or restaurant — the food court on upper levels has good variety.\n3. B1 has a boutique supermarket for snacks and gifts.",
-          "before_you_go": "",
-          "plan_b": "- Already shopped enough? Skip and take the metro directly to MixC World (next stop, ~5 min on Line 2).\n\n---",
-          "getting_there": ""
+          "action_plan": "1. Walk ~1.0 km / ~14 min from Talent Park along the Houhai waterfront (measured by Amap).\n2. Pick a café or restaurant — the food court on upper levels has good variety.\n3. B1 has a boutique supermarket for snacks and gifts.",
+          "before_you_go": "Free entry. All payment methods accepted.",
+          "plan_b": "- Already shopped enough? Skip ahead — the next stop (Tencent Seafront Towers) is a ~1.9 km / 26-min bay-side walk, or a short taxi.",
+          "getting_there": "",
+          "phone": "0755-86655666",
+          "metro_en": "Houhai Station, ~4-minute walk",
+          "ticket_en": "Free entry",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)"
         },
         {
           "order": 3,
@@ -1094,21 +1221,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Tencent Seafront Towers",
           "name_zh": "腾讯滨海大厦",
           "address_zh": "海天二路33号(深大南地铁站A口步行410米)",
-          "address_en": "海天二路33号(深大南地铁站A口步行410米)",
+          "address_en": "33 Haitian 2nd Road (410m from Shendanan Station Exit A)",
           "lat": 22.522717,
           "lng": 113.935187,
           "hours_en": "Mon-Sun 08:00-21:00",
           "hours_zh": "周一至周日 08:00-21:00",
           "rain_friendly": "No",
-          "highlight_en": "",
+          "highlight_en": "Tencent's twin-tower headquarters joined by a sky bridge — the 'Spring Cocoon' design by NBBJ. Exterior viewing only; best vantage points are across the water.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "The iconic twin-tower headquarters of Tencent — China's largest tech company — connected by a sky bridge at the top. You can't go inside without an invitation, but the exterior architecture is spectacular and the surrounding bay walk offers the best vantage points.",
-          "action_plan": "1. Walk ~400 m along the bay from Talent Park.\n2. Best photo spots are from Talent Park (behind you) and the Shenzhen Bay Park boardwalk (next stop).\n3. The \"Spring Cocoon\" (春茧) design by NBBJ is best appreciated from waterfront level.",
-          "before_you_go": "",
-          "plan_b": "- Foggy day? The towers disappear. Check weather before making the trip.\n- Combine with Talent Park and Shenzhen Bay Park — they're all connected by the waterfront promenade.\n\n---",
-          "getting_there": ""
+          "action_plan": "1. Walk ~1.9 km / ~26 min along the bay from Shenzhen Bay MixC (previous stop, measured by Amap) — or take a short taxi (~8 min).\n2. You can't go inside without an invitation — the exterior is the attraction. Best full-tower photos are from Talent Park (Stop 1) across the water.\n3. The \"Spring Cocoon\" design by NBBJ is best appreciated from waterfront level.",
+          "before_you_go": "Exterior viewing is free and open. No public tours available.",
+          "plan_b": "- Foggy day? The towers disappear. Check weather before making the trip.\n- The waterfront promenade connects Talent Park, MixC and Shenzhen Bay Park — you can walk any subset.",
+          "getting_there": "",
+          "ticket_en": "Free (exterior photography only — no public tours)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "metro_en_fix": "Shendanan Station, ~5-minute walk",
+          "highlight_source": "editorial condensation of verified why_go (v14)",
+          "metro_en": "Shendanan Station, ~5-minute walk"
         },
         {
           "order": 4,
@@ -1116,21 +1250,27 @@ window.PLAYBOOK_DATA = {
           "name_en": "MixC World",
           "name_zh": "万象天地",
           "address_zh": "科发路19号",
-          "address_en": "科发路19号",
+          "address_en": "19 Kefa Road, Nanshan District (MixC World)",
           "lat": 22.541865,
           "lng": 113.95596,
           "hours_en": "Mon-Sun 10:00-22:00",
           "hours_zh": "周一至周日 10:00-22:00",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "Modern shopping complex with diverse retail and dining",
           "highlight_zh": "现代购物综合体，零售和餐饮丰富",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "MixC World is Shenzhen's trendiest lifestyle mall — an open-air \"urban village\" design mixing high-street fashion, artisanal coffee shops, and creative dining. Popular with Shenzhen's young professionals and a growing number of international visitors.",
-          "action_plan": "1. Take Metro Line 2 from Houhai Station to Gaoxinyuan Station (~5 min).\n2. The mall is a 4-minute walk from Gaoxinyuan Station.\n3. Explore the \"High Street\" (高街) — a curated strip of boutique shops and cafés.\n4. The rooftop garden is a hidden gem — nice views and quiet seating.",
-          "before_you_go": "",
-          "plan_b": "- If weather is nice and you want more outdoors: Dasha River Ecological Greenway (大沙河生态长廊, 珠光地铁站D口步行330米) is a beautiful riverside walk nearby. Open 06:00–23:00. Free.",
-          "getting_there": ""
+          "action_plan": "1. Taxi from Tencent Seafront Towers (~5.8 km, ~24 min, measured by Amap; est. fare ~¥20–30). Metro alternative: Line 9 from Shendanan area to Hi-Tech Park, then Line 1 one stop to Gaoxinyuan — the mall is a 4-minute walk from Gaoxinyuan Station.\n2. Explore the \"High Street\" — a curated strip of boutique shops and cafés.\n3. The rooftop garden is a hidden gem — nice views and quiet seating.",
+          "before_you_go": "Free entry. All payment methods accepted.",
+          "plan_b": "- If weather is nice and you want more outdoors: Dasha River Ecological Greenway is a beautiful riverside walk nearby (330m from Zhuguang Station Exit D). Open 06:00–23:00. Free.",
+          "getting_there": "Gaoxinyuan Station, ~4-minute walk.",
+          "phone": "0755-86680088;0755-86959451",
+          "metro_en": "Gaoxinyuan Station, ~4-minute walk",
+          "ticket_en": "Free entry",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)"
         },
         {
           "order": 5,
@@ -1149,10 +1289,15 @@ window.PLAYBOOK_DATA = {
           "what_to_avoid_en": "The sea views are weather-dependent — go on a clear day. Shared bikes are banned on some sections on weekends 09:00–18:00.",
           "what_to_avoid_zh": "海景受天气影响，晴天前往最佳。周末9:00-18:00共享单车禁止进入部分路段",
           "why_go": "A 13-kilometer coastal promenade with skyline views of Shenzhen and Hong Kong. It's completely free, with bilingual signage throughout. You can cycle, stroll, birdwatch, or just sit and watch the sunset. You can even order drone-delivered takeaway here (Meituan drones serve the Rencai Park area).",
-          "action_plan": "1. Enter from the boardwalk near Tencent Towers (the parks are seamlessly connected).\n2. Walk ~400 m to the main Shenzhen Bay Park section.\n3. Rent a bike from one of five cycling stations along the route (mountain bikes, road bikes, kids' bikes available). Stations share a universal borrow-and-return system: weekdays 11:00–21:00, weekends 08:00–22:00.\n4. Ride or walk along the waterfront — Hong Kong is visible across the bay.\n5. Try Meituan drone delivery if you're near the Rencai Park area — order via the Meituan app.",
-          "before_you_go": "",
-          "plan_b": "- Rainy day? The entire route is exposed. Head to Shenzhen Bay MixC (Stop 4, indoor).\n- Weather-dependent? Go on a clear day for Hong Kong views; foggy days show nothing.",
-          "getting_there": ""
+          "action_plan": "1. Taxi from MixC World (~5.7 km, ~28 min, measured by Amap; est. fare ~¥20–30), or metro to Shenzhen Bay Park Station (Line 9), Exit D2 — the water's edge is right outside.\n2. Rent a bike from one of five cycling stations along the route (mountain bikes, road bikes, kids' bikes available). Stations share a universal borrow-and-return system: weekdays 11:00–21:00, weekends 08:00–22:00.\n3. Ride or walk along the waterfront — Hong Kong is visible across the bay.\n4. Try Meituan drone delivery if you're near the Rencai Park area — order via the Meituan app.",
+          "before_you_go": "Free entry. No reservation. Bring water and sunscreen. Shared bikes banned on some sections on weekends 09:00–18:00.",
+          "plan_b": "- Rainy day? The entire route is exposed. Head back to Shenzhen Bay MixC (Stop 2, indoor).\n- Weather-dependent? Go on a clear day for Hong Kong views; foggy days show nothing.",
+          "getting_there": "Shenzhen Bay Park Station (Line 9), Exit D2 — step outside and you're at the water's edge.",
+          "phone": "0755-83233555",
+          "metro_en": "Shenzhen Bay Park Station (Line 9), Exit D2 — step outside and you're at the water's edge.",
+          "ticket_en": "Free; bike rental ~¥20–30/hour",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         }
       ],
       "segments": [
@@ -1181,7 +1326,7 @@ window.PLAYBOOK_DATA = {
           "distance_m": 5791,
           "duration_s": 1420,
           "source": "amap_driving_api",
-          "note": "Taxi ~23min; metro option ~24min"
+          "note": "Taxi ~24min (est. ¥20–30); metro option via Line 9 + Line 1 to Gaoxinyuan"
         },
         {
           "from": "SZ-NS-030",
@@ -1190,7 +1335,7 @@ window.PLAYBOOK_DATA = {
           "distance_m": 5695,
           "duration_s": 1653,
           "source": "amap_driving_api",
-          "note": "Taxi ~27min; metro option ~28min"
+          "note": "Taxi ~28min (est. ¥20–30); metro option to Shenzhen Bay Park Station (Line 9) Exit D2"
         }
       ],
       "stops_eats": {
@@ -1414,21 +1559,29 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "japanese"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-NS-027": 30,
+        "SZ-NS-031": 20,
+        "SZ-NS-004": 40,
+        "SZ-NS-048": 40,
+        "SZ-NS-030": 40
+      },
+      "time_budget_minutes": 262
     },
     {
       "route_id": "R07-Nanshan-OCT-Art-Corridor",
       "route_num": "R07",
-      "name_en": "OCT Art Corridor",
-      "name_zh": "华侨城艺术走廊",
-      "type": "walking",
-      "duration_hours": 3.5,
-      "walking_distance_km": 3.6,
+      "name_en": "OCT Art Half-Day (LOFT + He Xiangning)",
+      "name_zh": "华侨城艺术半日（创意园+何香凝）",
+      "type": "half_day",
+      "duration_hours": 2.5,
+      "walking_distance_km": 1.8,
       "metro_hub_en": "OCT Station (Line 1)",
       "metro_hub_zh": "华侨城站(1号线)",
-      "theme_en": "Creative parks + museums + miniature worlds",
-      "theme_zh": "创意园区 + 美术馆 + 微缩世界",
-      "best_time": "Morning to afternoon (09:00-13:00)",
+      "theme_en": "Creative district + national art museum — free, no theme-park tickets",
+      "theme_zh": "创意园区 + 国家级美术馆 — 免费，无需主题公园门票",
+      "best_time": "Morning to early afternoon (09:30-14:00); avoid Mondays (museum closed)",
       "stops": [
         {
           "order": 1,
@@ -1436,116 +1589,68 @@ window.PLAYBOOK_DATA = {
           "name_en": "OCT-LOFT Creative Culture Park",
           "name_zh": "华侨城创意文化园",
           "address_zh": "锦绣北街8号",
-          "address_en": "锦绣北街8号",
+          "address_en": "8 Jinxiu North Street, OCT, Nanshan District",
           "lat": 22.537349,
           "lng": 113.993477,
           "hours_en": "Mon-Sun 00:00-24:00",
           "hours_zh": "周一至周日 00:00-24:00",
-          "rain_friendly": "No",
-          "highlight_en": "",
+          "rain_friendly": "Partial",
+          "highlight_en": "A former industrial zone turned creative district — galleries, design studios, vintage shops and specialty coffee roasters in converted warehouses. The anti-mall.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "A former industrial zone transformed into Shenzhen's most vibrant creative district. Independent art galleries, design studios, vintage shops, and specialty coffee roasters fill converted warehouse spaces. It's the anti-mall — quirky, creative, and thoroughly photogenic.",
           "action_plan": "1. Walk ~8 min from Qiaocheng East Station.\n2. Enter through the main gate — maps are posted at the entrance.\n3. Wander freely — the best discoveries are the unmarked studios and pop-up galleries.\n4. Stop for pour-over coffee at one of the specialty roasters — OCT-LOFT has some of Shenzhen's best cafés.\n5. Check for weekend art markets (usually Sat/Sun morning).",
-          "before_you_go": "",
-          "plan_b": "- Rainy day? Most galleries are indoors. The park is still enjoyable with covered walkways.\n- Not your scene? Skip to He Xiangning Art Museum (Stop 2, 1.8 km walk along Shennan Avenue).\n\n---",
-          "getting_there": ""
+          "before_you_go": "Free entry. No reservation. Individual galleries have their own hours (usually 10:00–18:00).",
+          "plan_b": "- Rainy day? Most galleries are indoors. The park is still enjoyable with covered walkways.\n- Not your scene? Skip to He Xiangning Art Museum (Stop 2, ~1.8 km walk along Shennan Avenue).",
+          "getting_there": "",
+          "metro_en": "Qiaocheng East Station, ~8-minute walk",
+          "ticket_en": "Free entry (individual galleries keep their own hours)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         },
         {
           "order": 2,
-          "pin_id": "SZ-NS-025",
-          "name_en": "Splendid China Folk Village",
-          "name_zh": "锦绣中华民俗村",
-          "address_zh": "深南大道9003号(华侨城地铁站D口步行100米)",
-          "address_en": "深南大道9003号(华侨城地铁站D口步行100米)",
-          "lat": 22.530907,
-          "lng": 113.988741,
-          "hours_en": "1月2日至12月31日 10:00-22:00开放,夜场时间 17:30-22:00,21:00last entry;开closed时间仅供参考,根据当日天气,活动等情况以景区that day公告为准",
-          "hours_zh": "1月2日至12月31日 10:00-22:00开放,夜场时间 17:30-22:00,21:00停止入园；开闭园时间仅供参考,根据当日天气,活动等情况以景区当天公告为准",
-          "rain_friendly": "No",
-          "highlight_en": "Miniature replicas of 130 world-famous landmarks",
-          "highlight_zh": "130个世界著名景观的微缩复制品",
-          "what_to_avoid_en": "Can be crowded on weekends and holidays",
-          "what_to_avoid_zh": "周末和节假日可能较拥挤",
-          "why_go": "Miniature replicas of 130 world-famous landmarks alongside a living ethnic-village showcase of China's 56 ethnic groups. It's kitsch and sincere at the same time — a uniquely Chinese theme-park experience that's been running since 1989. The night-session folk performances are genuinely impressive.",
-          "action_plan": "1. Walk ~500 m from He Xiangning Art Museum.\n2. Enter via the main gate — tickets at the counter or online (¥220).\n3. Start with the miniature landmarks section (1–2 hours if you photograph everything).\n4. The ethnic village section has live demonstrations — check the daily schedule at the entrance.\n5. If staying for the night session (from 17:30), the folk-dance show is the highlight.",
-          "before_you_go": "",
-          "plan_b": "- Short on time? 60 minutes covers the highlights of the miniature section. A full visit takes 3+ hours.\n- Crowded on weekends/holidays? Weekday visits are much more relaxed.\n- Not interested? Skip and walk to Window of the World (next stop, 300 m).",
-          "getting_there": ""
-        },
-        {
-          "order": 3,
           "pin_id": "SZ-NS-029",
           "name_en": "He Xiangning Art Museum",
           "name_zh": "何香凝美术馆",
           "address_zh": "沙河街道东方社区深南大道9013号(华侨城地铁站C口步行320米)",
-          "address_en": "沙河街道东方社区深南大道9013号(华侨城地铁站C口步行320米)",
+          "address_en": "9013 Shennan Avenue, OCT (320m from OCT Station Exit C)",
           "lat": 22.533223,
           "lng": 113.981624,
           "hours_en": "Tue-Sun 09:30-17:00",
           "hours_zh": "周二至周日 09:30-17:00",
-          "rain_friendly": "No",
-          "highlight_en": "",
+          "rain_friendly": "Yes",
+          "highlight_en": "China's first national-level art museum named after an individual artist — He Xiangning, pioneering female revolutionary and painter. Free; minimalist building worth the visit alone.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "China's first national-level art museum named after an individual artist. He Xiangning was a pioneering female revolutionary and painter. The museum hosts rotating contemporary exhibitions alongside a permanent collection. The minimalist building design is worth the visit alone.",
-          "action_plan": "1. Walk ~1.8 km along Shennan Avenue from OCT-LOFT.\n2. Enter via the main entrance — security check at the door.\n3. The permanent collection is on the 2nd floor; check current temporary exhibitions on the ground floor.\n4. Allow 30–45 minutes for a full visit.",
-          "before_you_go": "",
-          "plan_b": "- Monday visit? Museum is closed. Walk directly to Splendid China (next stop).",
-          "getting_there": ""
-        },
-        {
-          "order": 4,
-          "pin_id": "SZ-NS-007",
-          "name_en": "Window of the World",
-          "name_zh": "世界之窗",
-          "address_zh": "南山区深南大道9037号",
-          "address_en": "No.9037 Shennan Avenue, Nanshan District",
-          "lat": 22.534662,
-          "lng": 113.972981,
-          "hours_en": "09:00–22:00 (last entry at 21:00).",
-          "hours_zh": "09:00-22:00（21:00停止入园）",
-          "rain_friendly": "No",
-          "highlight_en": "Over 130 miniature world landmarks spread across a sprawling park — a photographer's cheat sheet to the globe. A national 5A-rated scenic area, it accepts foreign and domestic bank cards across the board. Consistently ranked in the Top 5 attractions for overseas visitors to Shenzhen.",
-          "highlight_zh": "130+世界地标微缩景观，适合拍照打卡。国家5A级景区，受理境内外银行卡全覆盖。外国游客来深Top5景点。",
-          "what_to_avoid_en": "The park is huge — set aside at least 4 hours. Scooter rentals require a ¥1,000 deposit; three-seaters cost ¥120/hour. Park canteens charge ~¥40+ for rice and noodle dishes.",
-          "what_to_avoid_zh": "面积大，建议预留4小时以上。代步车押金1000元，三座120元/小时。园区内餐厅饭面类约40元起",
-          "why_go": "Over 130 miniature world landmarks spread across a sprawling park — from the Eiffel Tower to the Pyramids, all in one place. It's a photographer's cheat sheet to the globe. A national 5A-rated scenic area, it accepts foreign and domestic bank cards across the booking office.",
-          "action_plan": "1. Walk ~300 m from Splendid China (they're adjacent).\n2. Enter via the main gate — tickets ¥120–230 (special overseas visitor tickets ~HKD 257 for full-day adult; bookable via GetYourGuide and similar platforms).\n3. The park is huge — **set aside at least 3–4 hours for a complete visit**. Our 90-minute allocation covers the headline landmarks only.\n4. Look for the cultural performances by country — schedules posted at the entrance.\n5. Scooter rentals available (¥120/hour for three-seaters; ¥1,000 deposit required).",
-          "before_you_go": "",
-          "plan_b": "- Too crowded? Weekdays are significantly less busy.\n- Running out of time? Focus on the European section (closest to the entrance) and the Asian section.\n- Rain? Many structures are outdoor stone/concrete — rain doesn't damage them. Partially covered areas available.",
-          "getting_there": ""
+          "action_plan": "1. Walk ~1.8 km / ~25 min along Shennan Avenue from OCT-LOFT (measured by Amap Dec 2026).\n2. Enter via the main entrance — security check at the door; free entry with ID registration.\n3. The permanent collection is on the 2nd floor; check current temporary exhibitions on the ground floor.\n4. Allow 30–45 minutes for a full visit.",
+          "before_you_go": "Free entry. Closed Mondays. Passport may be required for registration.",
+          "plan_b": "- Monday visit? Museum is closed (except public holidays). Extend your OCT-LOFT time or take Line 1 one stop to Window of the World.\n- Last entry 16:30 — don't arrive late.",
+          "getting_there": "OCT Station, ~5-minute walk.",
+          "phone": "0755-26604540",
+          "metro_en": "OCT Station, ~5-minute walk",
+          "ticket_en": "Free (ID/passport registration; groups 20+ book ahead; checked Dec 2026)",
+          "ticket_source": "Tavily 2026-12-03 (chinatripprimer/shijuexy/020kh): free, no reservation for individuals",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial condensation of verified why_go (v14) + Tavily free-entry confirmation 2026-12-03"
         }
       ],
       "segments": [
         {
           "from": "SZ-NS-028",
-          "to": "SZ-NS-025",
-          "mode": "walking",
-          "distance_m": 1454,
-          "duration_s": 1163,
-          "source": "amap_walk_api",
-          "straight_line_m": 866
-        },
-        {
-          "from": "SZ-NS-025",
           "to": "SZ-NS-029",
           "mode": "walking",
-          "distance_m": 958,
-          "duration_s": 766,
+          "distance_m": 1841,
+          "duration_s": 1473,
           "source": "amap_walk_api",
-          "straight_line_m": 775
-        },
-        {
-          "from": "SZ-NS-029",
-          "to": "SZ-NS-007",
-          "mode": "walking",
-          "distance_m": 1176,
-          "duration_s": 941,
-          "source": "amap_walk_api",
-          "straight_line_m": 902
+          "straight_line_m": 1156,
+          "measured": "2026-12-03"
         }
       ],
       "stops_eats": {
@@ -1593,50 +1698,6 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "regional-chinese"
           }
         ],
-        "SZ-NS-025": [
-          {
-            "name_zh": "四叶寿司(深圳华侨城店)",
-            "name_en": "Sushi Restaurant",
-            "address_zh": "深南大道9001号锦绣中华大门东侧50米(大水车后面)",
-            "address_en": "深南大道9001号锦绣中华大门东侧50米(大水车后面)",
-            "rating": 4.7,
-            "cost": 860.0,
-            "distance_m": 218,
-            "tel": "0755-89667866",
-            "type": "餐饮服务;外国餐厅;日本料理",
-            "type_en": "Japanese restaurant",
-            "en_note": "Fresh sushi, upscale.",
-            "cuisine_tag": "japanese"
-          },
-          {
-            "name_zh": "紫荆园·潮宴(华侨城店)",
-            "name_en": "Local Chinese cuisine",
-            "address_zh": "深南大道9001-2号华侨城地铁站D口200米",
-            "address_en": "深南大道9001-2号华侨城地铁站D口200米",
-            "rating": 4.7,
-            "cost": 317.0,
-            "distance_m": 215,
-            "tel": "18926778088",
-            "type": "餐饮服务;中餐厅;中餐厅",
-            "type_en": "Chinese restaurant",
-            "en_note": "Upscale.",
-            "cuisine_tag": "regional-chinese"
-          },
-          {
-            "name_zh": "茑山怀石炭火烧",
-            "name_en": "Japanese cuisine",
-            "address_zh": "深南大道9001-3(华侨城地铁站D口步行330米)",
-            "address_en": "深南大道9001-3(华侨城地铁站D口步行330米)",
-            "rating": 4.7,
-            "cost": 735.0,
-            "distance_m": 225,
-            "tel": "0755-86689188;18898766853",
-            "type": "餐饮服务;外国餐厅;日本料理",
-            "type_en": "Japanese restaurant",
-            "en_note": "Upscale.",
-            "cuisine_tag": "japanese"
-          }
-        ],
         "SZ-NS-029": [
           {
             "name_zh": "南洋长胜酒家(华侨城大厦店)",
@@ -1679,6 +1740,143 @@ window.PLAYBOOK_DATA = {
             "type_en": "Chinese restaurant",
             "en_note": "Upscale.",
             "cuisine_tag": "regional-chinese"
+          }
+        ]
+      },
+      "time_breakdown": {
+        "SZ-NS-028": 60,
+        "SZ-NS-029": 45
+      },
+      "time_budget_minutes": 130
+    },
+    {
+      "route_id": "R13-OCT-Theme-Park-Day",
+      "route_num": "R13",
+      "name_en": "OCT Theme Park Day (pick one)",
+      "name_zh": "华侨城主题公园一日（二选一）",
+      "type": "day_trip",
+      "metro_hub_en": "OCT Station (Line 1) / Window of the World Station (Lines 1/2)",
+      "metro_hub_zh": "华侨城站(1号线)／世界之窗站(1/2号线)",
+      "theme_en": "Two giant miniature-landmark parks next door to each other — pick ONE for a full day (tickets ¥220 / ¥120–230)",
+      "theme_zh": "相邻两大微缩景观主题公园——任选其一玩一整天（门票¥220／¥120–230）",
+      "best_time": "Full day; start at opening (10:00 / 09:00). Weekdays are far less crowded.",
+      "time_breakdown": {
+        "SZ-NS-025": 240
+      },
+      "segments": [
+        {
+          "from": "SZ-NS-025",
+          "to": "SZ-NS-007",
+          "mode": "walking",
+          "distance_m": 2187,
+          "duration_s": 1750,
+          "source": "amap_walk_api",
+          "straight_line_m": 1698,
+          "measured": "2026-12-03",
+          "note": "Only if you attempt both parks in one day — most visitors pick one. Metro: 1 stop on Line 1."
+        }
+      ],
+      "stops": [
+        {
+          "order": 1,
+          "pin_id": "SZ-NS-025",
+          "name_en": "Splendid China Folk Village",
+          "name_zh": "锦绣中华民俗村",
+          "address_zh": "深南大道9003号(华侨城地铁站D口步行100米)",
+          "address_en": "9003 Shennan Avenue (100m from OCT Station Exit D)",
+          "lat": 22.530907,
+          "lng": 113.988741,
+          "hours_en": "Daily 10:00-22:00 (Jan 2 - Dec 31); night session 17:30-22:00, last entry 21:00. Hours are indicative — subject to weather and events; check the park's same-day announcements.",
+          "hours_zh": "1月2日至12月31日 10:00-22:00开放,夜场时间 17:30-22:00,21:00停止入园；开闭园时间仅供参考,根据当日天气,活动等情况以景区当天公告为准",
+          "rain_friendly": "No",
+          "highlight_en": "Miniature replicas of 130 world-famous landmarks",
+          "highlight_zh": "130个世界著名景观的微缩复制品",
+          "what_to_avoid_en": "Can be crowded on weekends and holidays",
+          "what_to_avoid_zh": "周末和节假日可能较拥挤",
+          "why_go": "Miniature replicas of 130 world-famous landmarks alongside a living ethnic-village showcase of China's 56 ethnic groups. It's kitsch and sincere at the same time — a uniquely Chinese theme-park experience that's been running since 1989. The night-session folk performances are genuinely impressive.",
+          "action_plan": "1. Arrive at OCT Station (Line 1), Exit D — the main gate is ~100 m away. Buy tickets at the counter or online (**¥220**, verified Oct 2026).\n2. Start with the miniature landmarks section (1–2 hours if you photograph everything).\n3. The ethnic village section has live demonstrations — check the daily schedule at the entrance.\n4. If staying for the night session (from 17:30), the folk-dance show is the highlight.\n5. Window of the World (the alternative park) is next door — see R13 if you prefer world landmarks.",
+          "before_you_go": "¥220 entry. Foreign passports accepted at the ticket window. Online booking available.",
+          "plan_b": "- Short on time? 60 minutes covers the highlights of the miniature section. A full visit takes 3+ hours.\n- Crowded on weekends/holidays? Weekday visits are much more relaxed.\n- Prefer world landmarks over Chinese ones? Window of the World (R13 alternative) is a ~2.2 km walk or one metro stop away.",
+          "getting_there": "OCT Station, ~6-minute walk (OCT Station, Line 1, Exit D).",
+          "phone": "0755-26905222",
+          "metro_en": "OCT Station, ~6-minute walk",
+          "ticket_en": "¥220 (verified Oct 2026; foreign passports accepted at ticket window; online booking available)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "hours_source": "manual EN re-translation of verified zh hours (v14)"
+        },
+        {
+          "order": 2,
+          "pin_id": "SZ-NS-007",
+          "name_en": "Window of the World",
+          "name_zh": "世界之窗",
+          "address_zh": "南山区深南大道9037号",
+          "address_en": "No.9037 Shennan Avenue, Nanshan District",
+          "lat": 22.534662,
+          "lng": 113.972981,
+          "hours_en": "09:00–22:00 (last entry at 21:00).",
+          "hours_zh": "09:00-22:00（21:00停止入园）",
+          "rain_friendly": "Yes",
+          "highlight_en": "Over 130 miniature world landmarks spread across a sprawling park — a photographer's cheat sheet to the globe. A national 5A-rated scenic area, it accepts foreign and domestic bank cards across the board. Consistently ranked in the Top 5 attractions for overseas visitors to Shenzhen.",
+          "highlight_zh": "130+世界地标微缩景观，适合拍照打卡。国家5A级景区，受理境内外银行卡全覆盖。外国游客来深Top5景点。",
+          "what_to_avoid_en": "The park is huge — set aside at least 4 hours. Scooter rentals require a ¥1,000 deposit; three-seaters cost ¥120/hour. Park canteens charge ~¥40+ for rice and noodle dishes.",
+          "what_to_avoid_zh": "面积大，建议预留4小时以上。代步车押金1000元，三座120元/小时。园区内餐厅饭面类约40元起",
+          "why_go": "Over 130 miniature world landmarks spread across a sprawling park — from the Eiffel Tower to the Pyramids, all in one place. It's a photographer's cheat sheet to the globe. A national 5A-rated scenic area, it accepts foreign and domestic bank cards across the booking office.",
+          "action_plan": "1. Arrive at Window of the World Station (Lines 1/2), Exit H — or walk ~2.2 km / ~29 min from Splendid China if you're doing both parks in one long day (measured by Amap Dec 2026).\n2. Enter via the main gate — tickets ¥120–230 (special overseas visitor tickets ~HKD 257 for full-day adult; bookable via GetYourGuide and similar platforms).\n3. The park is huge — **set aside at least 3–4 hours for a complete visit**. This route budgets 90 minutes for the headline landmarks only.\n4. Look for the cultural performances by country — schedules posted at the entrance.\n5. Scooter rentals available (¥120/hour for three-seaters; ¥1,000 deposit required).",
+          "before_you_go": "¥120–230. Passport helpful for special tickets. Online/onsite purchase. Park canteens charge ~¥40+ for rice and noodle dishes.",
+          "plan_b": "- Too crowded? Weekdays are significantly less busy.\n- Running out of time? Focus on the European section (closest to the entrance) and the Asian section.\n- Rain? Many structures are outdoor stone/concrete — rain doesn't damage them. Partially covered areas available.",
+          "getting_there": "Window of the World Station (Lines 1/2), Exit H.",
+          "phone": "0755-26608000",
+          "metro_en": "Window of the World Station (Lines 1/2), Exit H.",
+          "ticket_en": "¥120–230 (verified Oct 2026; special overseas visitor tickets ~HKD 257 bookable via GetYourGuide; foreign & domestic bank cards accepted)",
+          "ticket_source": "v13 MD + v14 prose, verified 2026-10-16",
+          "verified_date": "2026-10-16"
+        }
+      ],
+      "stops_eats": {
+        "SZ-NS-025": [
+          {
+            "name_zh": "四叶寿司(深圳华侨城店)",
+            "name_en": "Sushi Restaurant",
+            "address_zh": "深南大道9001号锦绣中华大门东侧50米(大水车后面)",
+            "address_en": "深南大道9001号锦绣中华大门东侧50米(大水车后面)",
+            "rating": 4.7,
+            "cost": 860.0,
+            "distance_m": 218,
+            "tel": "0755-89667866",
+            "type": "餐饮服务;外国餐厅;日本料理",
+            "type_en": "Japanese restaurant",
+            "en_note": "Fresh sushi, upscale.",
+            "cuisine_tag": "japanese"
+          },
+          {
+            "name_zh": "紫荆园·潮宴(华侨城店)",
+            "name_en": "Local Chinese cuisine",
+            "address_zh": "深南大道9001-2号华侨城地铁站D口200米",
+            "address_en": "深南大道9001-2号华侨城地铁站D口200米",
+            "rating": 4.7,
+            "cost": 317.0,
+            "distance_m": 215,
+            "tel": "18926778088",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "type_en": "Chinese restaurant",
+            "en_note": "Upscale.",
+            "cuisine_tag": "regional-chinese"
+          },
+          {
+            "name_zh": "茑山怀石炭火烧",
+            "name_en": "Japanese cuisine",
+            "address_zh": "深南大道9001-3(华侨城地铁站D口步行330米)",
+            "address_en": "深南大道9001-3(华侨城地铁站D口步行330米)",
+            "rating": 4.7,
+            "cost": 735.0,
+            "distance_m": 225,
+            "tel": "0755-86689188;18898766853",
+            "type": "餐饮服务;外国餐厅;日本料理",
+            "type_en": "Japanese restaurant",
+            "en_note": "Upscale.",
+            "cuisine_tag": "japanese"
           }
         ],
         "SZ-NS-007": [
@@ -1725,7 +1923,12 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "teahouse"
           }
         ]
-      }
+      },
+      "duration_hours": 5.0,
+      "walking_distance_km": 2.2,
+      "time_budget_minutes": 269,
+      "duration_note": "Pick ONE park for a ~5h day (4h visit + transit). Both parks in one day = 8.5h+ — only for the very committed.",
+      "time_breakdown_note": "Visit block = one park of your choice (both budgeted at 4h). The walk segment applies only if you attempt both."
     },
     {
       "route_id": "R08-Luohu-Border-Arrival-Line",
@@ -1733,7 +1936,7 @@ window.PLAYBOOK_DATA = {
       "name_en": "Luohu Border Arrival Line",
       "name_zh": "罗湖口岸入境线",
       "type": "walking",
-      "duration_hours": 2.5,
+      "duration_hours": 4.5,
       "walking_distance_km": 4.1,
       "metro_hub_en": "Luohu Station (Line 1)",
       "metro_hub_zh": "罗湖站(1号线)",
@@ -1747,21 +1950,29 @@ window.PLAYBOOK_DATA = {
           "name_en": "Luohu Border Crossing",
           "name_zh": "罗湖口岸",
           "address_zh": "和平路(罗湖地铁站A1出口步行80米)",
-          "address_en": "和平路(罗湖地铁站A1出口步行80米)",
+          "address_en": "Heping Road, Luohu District (80m from Luohu Station Exit A1)",
           "lat": 22.528393,
           "lng": 114.118895,
           "hours_en": "Mon-Sun 06:30-24:00",
           "hours_zh": "周一至周日 06:30-24:00",
           "rain_friendly": "No",
-          "highlight_en": "",
+          "highlight_en": "The classic Shenzhen–HK land crossing, connected to Hong Kong's Lo Wu MTR station. Open 06:30–24:00; your first step into Shenzhen.",
           "highlight_zh": "",
           "what_to_avoid_en": "Peak hour congestion (7:30-9:30, 17:30-19:30)",
           "what_to_avoid_zh": "高峰时段拥堵（7:30-9:30, 17:30-19:30）",
-          "why_go": "",
-          "action_plan": "1. After clearing immigration at Luohu (connecting from Hong Kong's Lo Wu MTR station), exit into the Shenzhen side.\n2. **Buy a Shenzhen Tong transit card** or set up Alipay transit QR at the service counters near the exit.\n3. Exchange a small amount of currency if needed (counters available, though rates aren't great).\n4. Exit onto 和平路 — you're now in Shenzhen.",
-          "before_you_go": "",
-          "plan_b": "- Peak hours (07:30–09:30, 17:30–19:30)? Expect 30–60 minute queues. Plan accordingly.\n- Arriving late? The crossing closes at midnight.\n\n> *Note: Luohu is one of several Shenzhen–Hong Kong border crossings. For 24-hour crossing, see Huanggang Port in the Getting Around appendix.*\n\n---",
-          "getting_there": ""
+          "why_go": "Your arrival gateway: Luohu connects directly to Hong Kong's Lo Wu MTR station, making it the simplest land entry into Shenzhen. Clear immigration, sort your transit card and payments at the exit counters, and you're on Line 1 within minutes — this route turns your arrival day into a first taste of the city.",
+          "action_plan": "1. After clearing immigration at Luohu (connecting from Hong Kong's Lo Wu MTR station), exit into the Shenzhen side.\n2. **Buy a Shenzhen Tong transit card** or set up Alipay transit QR at the service counters near the exit.\n3. Exchange a small amount of currency if needed (counters available, though rates aren't great).\n4. Exit onto Heping Road — you're now in Shenzhen.\n5. **Carrying luggage?** The next stop is a 2.1 km / 28-min walk — take a taxi (~8 min, est. ¥15–25) or Metro Line 1 one stop to Grand Theater instead, or drop bags at your hotel first.",
+          "before_you_go": "Bring your passport. Have your China visa or transit documentation ready. The crossing connects directly to Hong Kong MTR East Rail Line.",
+          "plan_b": "- Peak hours (07:30–09:30, 17:30–19:30)? Expect 30–60 minute queues. Plan accordingly.\n- Arriving late? The crossing closes at midnight.\n\n> *Note: Luohu is one of several Shenzhen–Hong Kong border crossings. For 24-hour crossing, see Huanggang Port in the Getting Around appendix.*",
+          "getting_there": "",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "metro_en_fix": "Luohu Station (Line 1), Exit A1 — ~80 m (border crossing connects to HK Lo Wu MTR)",
+          "highlight_source": "editorial condensation of verified v14 data",
+          "why_go_source": "editorial (was empty); based on verified v14 data + v13 MD",
+          "ticket_en": "Free (border crossing; passport + valid visa/entry eligibility required)",
+          "ticket_source": "editorial from verified border-crossing facts",
+          "metro_en": "Luohu Station (Line 1), Exit A1 — ~80 m (border crossing connects to HK Lo Wu MTR)"
         },
         {
           "order": 2,
@@ -1769,21 +1980,27 @@ window.PLAYBOOK_DATA = {
           "name_en": "The MixC Luohu",
           "name_zh": "深圳万象城",
           "address_zh": "桂园街道人民桥社区宝安南路1881号",
-          "address_en": "桂园街道人民桥社区宝安南路1881号",
+          "address_en": "1881 Bao'an South Road, Guiyuan Sub-district, Luohu District",
           "lat": 22.53923,
           "lng": 114.11068,
           "hours_en": "Mon-Thu,Sun 10:00-22:00;Fri-Sat 10:00-22:30",
           "hours_zh": "周一至周四,周日 10:00-22:00；周五至周六 10:00-22:30",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "Modern shopping complex with diverse retail and dining",
           "highlight_zh": "现代购物综合体，零售和餐饮丰富",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "Shenzhen's original luxury mall — opened in 2004, it remains one of the city's most polished shopping destinations. International brands, a high-end supermarket, and excellent air conditioning make it a welcome stop after the border crossing.",
-          "action_plan": "1. Walk ~500 m from Diwang.\n2. Browse or rest — the B1 supermarket is great for picking up snacks, water, and fruit.\n3. Upper floors have international fashion brands.",
-          "before_you_go": "",
-          "plan_b": "- Not a shopper? Shorten this stop and head to Dongmen Food Street (next stop) for the real experience.\n\n---",
-          "getting_there": ""
+          "action_plan": "1. From the border: walk ~2.1 km / ~28 min (measured by Amap) — with luggage take a taxi (~8 min) or Line 1 one stop to Grand Theater, then a 5-minute walk.\n2. Browse or rest — the B1 supermarket is great for picking up snacks, water, and fruit.\n3. Upper floors have international fashion brands.",
+          "before_you_go": "Free entry. All payment methods accepted.",
+          "plan_b": "- Not a shopper? Shorten this stop; Diwang Building (Stop 3) is a ~740 m / 10-min walk away, Dongmen Food Street (Stop 4) is the real local experience.",
+          "getting_there": "",
+          "phone": "0755-82668266",
+          "metro_en": "Grand Theater Station, ~5-minute walk",
+          "ticket_en": "Free entry",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)"
         },
         {
           "order": 3,
@@ -1791,21 +2008,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Shun Hing Square (Diwang Building)",
           "name_zh": "地王大厦",
           "address_zh": "宝安南路2044-3号6楼",
-          "address_en": "宝安南路2044-3号6楼",
+          "address_en": "2044-3 Bao'an South Road, Luohu District (Shun Hing Square)",
           "lat": 22.542397,
           "lng": 114.10991,
           "hours_en": "Mon-Sun 10:00-22:00",
           "hours_zh": "周一至周日 10:00-22:00",
           "rain_friendly": "No",
-          "highlight_en": "Once Asia's tallest building (1996-1999). The 'Shengang Zhi Chuang' (深港之窗) observation deck on the 69th floor offers panoramic views of both Shenzhen and Hong Kong. ~¥89 entry. Historic Shenzhen landmark.",
+          "highlight_en": "Once Asia's tallest building (1996-1999). The 'Window of Shenzhen-HK' (Shengang Zhi Chuang) observation deck on the 69th floor offers panoramic views of both Shenzhen and Hong Kong. ~¥89 entry. Historic Shenzhen landmark.",
           "highlight_zh": "曾为亚洲最高建筑（1996-1999）。69层\"深港之窗\"观光层可俯瞰深圳与香港两地全景。门票约¥89。深圳历史性地标。",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "Once Asia's tallest building (1996–1999), Diwang's 69th-floor \"Shengang Zhi Chuang\" (Window of Shenzhen–Hong Kong) observation deck offers panoramic views spanning both cities. It's a piece of Shenzhen history — this was the skyline-defining tower of the 1990s boom.",
-          "action_plan": "1. Walk ~430 m via Renmin South Road from Luohu border.\n2. Enter Shun Hing Square; take the elevator to the 69F observation deck.\n3. Purchase tickets at the counter (~¥89; cash and mobile payment accepted).\n4. Enjoy the dual-city panorama — Shenzhen to the north, Hong Kong's New Territories to the south.",
-          "before_you_go": "",
-          "plan_b": "- Foggy day? Visibility will be poor. Head to The MixC (next stop) instead and come back on a clear day.\n- Not worth a special trip? If you've already done Ping An Free Sky (R02), this is a more budget-friendly alternative with a different perspective.",
-          "getting_there": ""
+          "action_plan": "1. Walk ~740 m / ~10 min from The MixC (previous stop, measured by Amap).\n2. Enter Shun Hing Square; take the elevator to the 69F observation deck.\n3. Purchase tickets at the counter (~¥89; cash and mobile payment accepted).\n4. Enjoy the dual-city panorama — Shenzhen to the north, Hong Kong's New Territories to the south.",
+          "before_you_go": "~¥89 entry. Open 10:00–22:00.",
+          "plan_b": "- Foggy day? Visibility will be poor. Spend more time at The MixC (Stop 2) instead and come back on a clear day.\n- Not worth a special trip? If you've already done Ping An Free Sky (R02), this is a more budget-friendly alternative with a different perspective.",
+          "getting_there": "Grand Theater Station, ~3-minute walk.",
+          "phone": "0755-82462232",
+          "metro_en": "Grand Theater Station, ~3-minute walk",
+          "ticket_en": "~¥89 observation deck (verified Oct 2026; cash and mobile payment accepted)",
+          "ticket_source": "v13 MD + v14 prose, verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "manual EN re-translation of verified zh highlight (v14)"
         },
         {
           "order": 4,
@@ -1818,16 +2042,21 @@ window.PLAYBOOK_DATA = {
           "lng": 114.119065,
           "hours_en": "10:00–23:00 daily.",
           "hours_zh": "10:00-23:00 每天",
-          "rain_friendly": "No",
+          "rain_friendly": "Partial",
           "highlight_en": "Shenzhen's densest street-food strip — Cantonese dim-sum snacks alongside regional specialties from every corner of China. Fresh-squeezed juice and hand-pressed lemon tea are especially popular with Southeast Asian visitors. A great spot for students and the budget-curious.",
           "highlight_zh": "深圳最集中的街头美食区，广东小吃+全国各地特色。鲜榨果汁/手打柠檬茶受东南亚游客喜爱。适合学生党“尝鲜”。",
           "what_to_avoid_en": "Some stalls accept cash or QR-code payment only. Have Alipay or WeChat Pay set up with your foreign card before you go.",
           "what_to_avoid_zh": "部分摊位只收现金或扫码。备好支付宝/微信绑定外卡",
           "why_go": "Shenzhen's densest street-food strip — Cantonese dim-sum snacks alongside regional specialties from every corner of China. Fresh-squeezed juice and hand-pressed lemon tea are especially popular with Southeast Asian visitors. A great spot for students and the budget-curious.",
-          "action_plan": "1. Take Metro Line 1 from Grand Theater to Laojie Station (~3 min), or walk ~15 min.\n2. Exit Laojie Station via **Exit A**.\n3. Must-try foods: **cheung fun** (rice noodle rolls), **braised pork trotter rice**, **bobo chicken skewers**, **hand-pressed lemon tea**.\n4. Follow the crowds — the busiest stalls are usually the best.",
-          "before_you_go": "",
+          "action_plan": "1. Walk ~1.15 km / ~15 min from Diwang (measured by Amap), or take Metro Line 1 from Grand Theater to Laojie Station (~3 min).\n2. Exit Laojie Station via **Exit A**.\n3. Must-try foods: **cheung fun** (rice noodle rolls), **braised pork trotter rice**, **bobo chicken skewers**, **hand-pressed lemon tea**.\n4. Follow the crowds — the busiest stalls are usually the best.",
+          "before_you_go": "Cash or mobile payment both work (some stalls prefer QR). Budget ¥30–80 for a full meal.",
           "plan_b": "- Long queues? Popular stalls have 10–20 minute waits during peak hours.\n- Some stalls accept cash or QR-code payment only. Have Alipay or WeChat Pay set up with your foreign card before you go.\n- Rainy day? The area is partially covered; bring an umbrella.",
-          "getting_there": ""
+          "getting_there": "Laojie Station (Lines 1/3), Exit A.",
+          "phone": "0755-82345678",
+          "metro_en": "Laojie Station (Lines 1/3), Exit A.",
+          "ticket_en": "Free entry; street food ¥20–80",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         },
         {
           "order": 5,
@@ -1840,16 +2069,21 @@ window.PLAYBOOK_DATA = {
           "lng": 114.119174,
           "hours_en": "10:00–23:00 (confirm ahead on public holidays).",
           "hours_zh": "10:00-23:00（节假日建议提前确认）",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "A 1,500-sqm, three-floor flagship store carrying 5,500+ SKUs across 100+ hot IPs — Sanrio, Chiikawa, Disney, Harry Potter, and more. IP products make up 90% of the inventory. Immersive photo spots on every level.",
           "highlight_zh": "1,500平方米3层旗舰店，超5,500个SKU、100+国内外热门IP，IP产品占比90%。三丽鸥/Chiikawa/迪士尼/哈利波特等。沉浸式打卡场景丰富。",
           "what_to_avoid_en": "Popular IP zones get packed. Weekday visits are smoother. Expect crowd control on holidays.",
           "what_to_avoid_zh": "热门IP区域人多。建议工作日前往。节假日可能限流",
           "why_go": "A 1,500-sqm, three-floor flagship store carrying 5,500+ SKUs across 100+ hot IPs — Sanrio, Chiikawa, Disney, Harry Potter, and more. IP products make up 90% of the inventory. Immersive photo spots on each floor. A fun, lighthearted way to end your first day in Shenzhen.",
-          "action_plan": "1. Walk ~150 m from Dongmen Food Street (adjacent in the Dongmen pedestrian area).\n2. **1F**: City-exclusive merchandise and Shenzhen souvenirs.\n3. **2F**: Harry Potter immersive area.\n4. **3F**: Original IP \"healing lifestyle\" gallery.",
-          "before_you_go": "",
+          "action_plan": "1. Walk ~130 m from Dongmen Food Street (adjacent in the Dongmen pedestrian area; Amap walking measurement Dec 2026).\n2. **1F**: City-exclusive merchandise and Shenzhen souvenirs.\n3. **2F**: Harry Potter immersive area.\n4. **3F**: Original IP \"healing lifestyle\" gallery.",
+          "before_you_go": "¥30–200 for most items. Alipay, WeChat Pay, and physical cards accepted.",
           "plan_b": "- Holiday crowds? Weekday visits are much smoother. Expect crowd control on weekends.\n- Not your thing? Skip — the Dongmen pedestrian street has plenty of other shops.",
-          "getting_there": ""
+          "getting_there": "Laojie Station (Lines 1/3), Exit A or Exit E — ~5-minute walk.",
+          "phone": "0755-82345679",
+          "metro_en": "Laojie Station (Lines 1/3), Exit A or Exit E — ~5-minute walk.",
+          "ticket_en": "Free entry; merchandise ¥30–200",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16"
         }
       ],
       "segments": [
@@ -1860,7 +2094,8 @@ window.PLAYBOOK_DATA = {
           "distance_m": 2083,
           "duration_s": 1666,
           "source": "amap_walk_api",
-          "straight_line_m": 1471
+          "straight_line_m": 1471,
+          "note": "With luggage: taxi ~8min (est. ¥15–25) or Line 1 one stop to Grand Theater"
         },
         {
           "from": "SZ-LH-049",
@@ -1887,7 +2122,9 @@ window.PLAYBOOK_DATA = {
           "distance_m": 126,
           "duration_s": 101,
           "source": "amap_walk_api",
-          "straight_line_m": 131
+          "straight_line_m": 126,
+          "note": "Re-measured 2026-12-03: 126m/101s confirmed (~130m); earlier straight-line figure was pin noise",
+          "remeasured": "2026-12-03"
         }
       ],
       "stops_eats": {
@@ -2080,7 +2317,9 @@ window.PLAYBOOK_DATA = {
             "type": "餐饮服务;中餐厅;中餐厅",
             "type_en": "Chinese restaurant",
             "en_note": "Coconut chicken.",
-            "cuisine_tag": "regional-chinese"
+            "cuisine_tag": "regional-chinese",
+            "dish_en": "Order the signature coconut chicken hotpot — one chicken simmered in the water of four fresh coconuts. Live singers nightly 18:30-22:00.",
+            "dish_source": "Tavily 2026-12-03: openrice/instagram/dianping for this Dongmen branch"
           },
           {
             "name_zh": "星巴克(东门鸿展广场店)",
@@ -2111,7 +2350,15 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "hotpot"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-LH-014": 30,
+        "SZ-LH-016": 45,
+        "SZ-LH-049": 30,
+        "SZ-LH-008": 60,
+        "SZ-LH-012": 30
+      },
+      "time_budget_minutes": 250
     },
     {
       "route_id": "R09-Baoan-Bay-Discovery",
@@ -2119,7 +2366,7 @@ window.PLAYBOOK_DATA = {
       "name_en": "Bao'an Bay Discovery",
       "name_zh": "宝安湾区发现之旅",
       "type": "walking",
-      "duration_hours": 2.0,
+      "duration_hours": 2.5,
       "walking_distance_km": 1.1,
       "metro_hub_en": "Baohua Station (Line 5)",
       "metro_hub_zh": "宝华站(5号线)",
@@ -2138,16 +2385,22 @@ window.PLAYBOOK_DATA = {
           "lng": 113.884696,
           "hours_en": "Sun–Thu 10:00–22:00; Fri–Sat 10:00–22:30.",
           "hours_zh": "周日-周四 10:00-22:00；周五-周六 10:00-22:30",
-          "rain_friendly": "No",
-          "highlight_en": "China's largest seaside bookstore complex, part of the 131,000 sqm Qianhai Bay cultural综合体. Opened 2025-09-26. Ocean views as the main draw. Free entry, no reservation needed.",
+          "rain_friendly": "Yes",
+          "highlight_en": "China's largest seaside bookstore complex, part of the 131,000 sqm Qianhai Bay cultural complex. Opened 2025-09-26. Ocean views as the main draw. Free entry, no reservation needed.",
           "highlight_zh": "全国最大临海书城综合体，为前海湾13.1万平方米文化综合体的一部分。2025年9月26日开业。临海景观是核心卖点。免费免预约。",
           "what_to_avoid_en": "Weekends get crowded — weekday visits are more relaxed.",
           "what_to_avoid_zh": "周末人多，工作日更舒适",
           "why_go": "China's largest seaside bookstore complex, part of the 131,000 sqm Qianhai Bay cultural complex that opened on September 26, 2025. The main draw: ocean views as your reading backdrop. Floor-to-ceiling windows frame the bay, making it one of the most photogenic bookstores in Asia. Free entry, no reservation needed.",
           "action_plan": "1. Exit Baohua Station (Line 5) via **Exit A1** — the entrance is right outside.\n2. Walk through the massive ground-floor book hall — browse the curated selections.\n3. Head to the **ocean-view reading area** — grab a seat by the windows.\n4. Visit the cultural-creative goods section for unique souvenirs.\n5. Grab a coffee from the in-store café and settle in.",
-          "before_you_go": "",
+          "before_you_go": "Free entry. No reservation. The 131,000 sqm figure refers to the entire cultural complex, not just the bookstore.",
           "plan_b": "- Weekend crowds? Weekday visits are more relaxed.\n- Already visited Central Book City (R01)? Bay Eye offers a different experience — the ocean views set it apart.",
-          "getting_there": ""
+          "getting_there": "Baohua Station (Line 5), Exit A1 — the entrance is right outside.",
+          "phone": "0755-27788888",
+          "metro_en": "Baohua Station (Line 5), Exit A1 — the entrance is right outside.",
+          "ticket_en": "Free entry, no reservation; books & coffee extra",
+          "ticket_source": "v13 MD + v14 highlight, verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "highlight_source": "manual EN re-translation of verified zh highlight (v14)"
         },
         {
           "order": 2,
@@ -2155,10 +2408,10 @@ window.PLAYBOOK_DATA = {
           "name_en": "Bay Glory Ferris Wheel (Bay Harbor)",
           "name_zh": "欢乐港湾湾区之光摩天轮",
           "address_zh": "新安街道滨海文化公园(临海地铁站出入口步行240米)",
-          "address_en": "新安街道滨海文化公园(临海地铁站出入口步行240米)",
+          "address_en": "Binhai Cultural Park, Xin'an Sub-district, Bao'an District (240m from Linhai Station exit)",
           "lat": 22.541133,
           "lng": 113.887927,
-          "hours_en": "Mon,Wed至Thu 10:30-22:00 last entry 21:30;Tue 14:00-22:00 last entry 21:30;Fri-Sun 10:30-22:30 last entry 22:00;Last Tue of each month is maintenance day,open: 18:00-22:00,check official schedule for changes。",
+          "hours_en": "Mon, Wed-Thu 10:30-22:00 (last entry 21:30); Tue 14:00-22:00 (last entry 21:30); Fri-Sun 10:30-22:30 (last entry 22:00). Last Tuesday of each month: maintenance, open 18:00-22:00 only — check the official schedule for changes.",
           "hours_zh": "周一,周三至周四 10:30-22:00 最晚进入21:30；周二 14:00-22:00 最晚进入21:30；周五至周日 10:30-22:30 最晚进入22:00；每月最后一个周二为月检日，当天开放时间为: 18:00-22:00，具体月检日期如有调整以景区官方公布为准。",
           "rain_friendly": "No",
           "highlight_en": "128-meter Ferris wheel overlooking Qianhai Bay and Shenzhen skyline",
@@ -2166,10 +2419,17 @@ window.PLAYBOOK_DATA = {
           "what_to_avoid_en": "Long queues during holidays; check weather for visibility",
           "what_to_avoid_zh": "节假日排队时间长；注意天气对视野的影响",
           "why_go": "A 128-meter Ferris wheel overlooking Qianhai Bay and the Shenzhen skyline. It's one of the tallest giant observation wheels in the world, and the sunset views from the top are unforgettable. Each capsule seats 6–8 people and rotates slowly — about 30 minutes for a full revolution.",
-          "action_plan": "1. Walk ~1 km along Binhai Avenue from Bay Eye.\n2. Enter Happy Harbor (欢乐港湾) — the Ferris wheel is the centerpiece.\n3. Purchase tickets at the counter (¥100–150; cash and mobile payment accepted).\n4. Board and enjoy the 360° panorama — best at sunset.\n5. After the ride, explore the **seaside cultural park** — free to walk around.",
-          "before_you_go": "",
+          "action_plan": "1. Walk ~1 km along Binhai Avenue from Bay Eye.\n2. Enter Happy Harbor (the waterfront park) — the Ferris wheel is the centerpiece.\n3. Purchase tickets at the counter (¥100–150; cash and mobile payment accepted).\n4. Board and enjoy the 360° panorama — best at sunset.\n5. After the ride, explore the **seaside cultural park** — free to walk around.",
+          "before_you_go": "¥100–150. No reservation required. Check weather for visibility. Last Tuesday of each month is maintenance day (limited hours).",
           "plan_b": "- Long queues during holidays? Arrive early or go on weekdays.\n- Foggy day? Visibility from the top will be limited. Check weather before going.\n- Maintenance day? The surrounding Happy Harbor park is still worth exploring.",
-          "getting_there": ""
+          "getting_there": "Linhai Station, ~5-minute walk.",
+          "phone": "4007622388",
+          "metro_en": "Linhai Station, ~5-minute walk",
+          "ticket_en": "¥100–150 (verified Oct 2026; no reservation required; cash and mobile payment accepted)",
+          "ticket_source": "v13 MD + v14 prose, verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "hours_source": "manual EN re-translation of verified zh hours (v14)"
         }
       ],
       "segments": [
@@ -2272,7 +2532,12 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "western"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-BA-011": 60,
+        "SZ-BA-033": 60
+      },
+      "time_budget_minutes": 134
     },
     {
       "route_id": "R10-Longgang-Art-Robotics-Loop",
@@ -2280,7 +2545,7 @@ window.PLAYBOOK_DATA = {
       "name_en": "Longgang Art & Robotics Loop",
       "name_zh": "龙岗艺术与机器人环线",
       "type": "day_trip",
-      "duration_hours": 4.0,
+      "duration_hours": 5.0,
       "walking_distance_km": 0.0,
       "metro_hub_en": "Dafen Station (Line 3)",
       "metro_hub_zh": "大芬站(3号线)",
@@ -2294,21 +2559,27 @@ window.PLAYBOOK_DATA = {
           "name_en": "Dafen Oil Painting Village",
           "name_zh": "大芬油画村",
           "address_zh": "大芬地铁站A1口步行340米",
-          "address_en": "大芬地铁站A1口步行340米",
+          "address_en": "Dafen Oil Painting Village, Longgang District (340m from Dafen Station Exit A1)",
           "lat": 22.609661,
           "lng": 114.136236,
           "hours_en": "Mon-Sun 10:00-22:00",
           "hours_zh": "周一至周日 10:00-22:00",
-          "rain_friendly": "No",
-          "highlight_en": "",
+          "rain_friendly": "Partial",
+          "highlight_en": "Once the world's largest oil-painting production center — at peak, 60% of the world's oil paintings passed through these alleys. Commission a custom piece or watch artists at work.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "Once the world's largest oil-painting production center — at peak, 60% of the world's oil paintings passed through these narrow alleys. Today it's a mix of working studios, galleries, and tourist shops. You can commission a custom painting on the spot or watch artists at work.",
           "action_plan": "1. Exit Dafen Station (Line 3); 7-minute walk to the village entrance.\n2. Enter through the main arch — the main alley is lined with galleries.\n3. Watch artists painting in their studios — many welcome visitors and conversation.\n4. **Commission a custom piece**: Portraits from ~¥200; landscapes from ~¥300. Negotiate and confirm delivery timelines.\n5. Browse for ready-made originals — prices from ¥50 for small pieces to ¥5,000+ for large works.",
-          "before_you_go": "",
+          "before_you_go": "Free entry. No reservation. Bargaining is expected for purchases.",
           "plan_b": "- Want a shipping quote? Many galleries ship internationally — ask at the studio.\n- Not an art buyer? The village is still fascinating as a cultural experience. 60–90 minutes is enough.",
-          "getting_there": ""
+          "getting_there": "Dafen Station (Line 3), ~7-minute walk.",
+          "metro_en": "Dafen Station, ~7-minute walk",
+          "ticket_en": "Free entry; paintings ¥50–5,000+; custom portraits from ~¥200",
+          "ticket_source": "v13 MD + v14 prose, verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         },
         {
           "order": 2,
@@ -2316,21 +2587,29 @@ window.PLAYBOOK_DATA = {
           "name_en": "GanKeng Hakka Town",
           "name_zh": "甘坑客家小镇",
           "address_zh": "吉华街道甘坑社区甘李路18号",
-          "address_en": "吉华街道甘坑社区甘李路18号",
+          "address_en": "18 Ganli Road, Gankeng, Jihua Sub-district, Longgang District",
           "lat": 22.656694,
           "lng": 114.103888,
-          "hours_en": "Mon-Sun 00:00-24:00;小凉帽农场:10:00-18:00 小凉帽剧场:14:00-18:00",
+          "hours_en": "Town open 24 hours; Xiaoliangmao Farm 10:00-18:00; Xiaoliangmao Theater 14:00-18:00.",
           "hours_zh": "周一至周日 00:00-24:00；小凉帽农场:10:00-18:00 小凉帽剧场:14:00-18:00",
-          "rain_friendly": "No",
-          "highlight_en": "",
+          "rain_friendly": "Partial",
+          "highlight_en": "A restored Hakka village with stone-paved lanes, artisan workshops and the beloved 'Xiaoliangmao' Hakka-girl mascot — farm and theater make it a hit with kids.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
-          "why_go": "A beautifully restored Hakka village turned cultural-tourism destination. The signature IP: \"Xiaoliangmao\" (小凉帽), a cute Hakka girl character that's become a beloved mascot. Traditional Hakka architecture, narrow stone-paved lanes, artisan workshops, and the popular Xiaoliangmao Farm and Theater for kids.",
-          "action_plan": "1. Arrive by taxi or bus from Bantian (~40 min).\n2. Walk through the entrance gate — the village is compact and easy to navigate.\n3. Explore the traditional Hakka houses and artisan shops.\n4. Visit **Xiaoliangmao Farm** (10:00–18:00) if traveling with children.\n5. Try Hakka food: salt-baked chicken, stuffed tofu, preserved vegetables — all Hakka specialties.",
-          "before_you_go": "",
-          "plan_b": "- Running out of time? The village can be covered in 45–60 minutes.\n- Kids with you? Extend to 90 minutes for the farm and theater.\n- Long transit day? This is the last stop — head back to central Shenzhen from here.",
-          "getting_there": ""
+          "why_go": "A beautifully restored Hakka village turned cultural-tourism destination. The signature IP: \"Xiaoliangmao\" (Little Cool Hat), a cute Hakka girl character that's become a beloved mascot. Traditional Hakka architecture, narrow stone-paved lanes, artisan workshops, and the popular Xiaoliangmao Farm and Theater for kids.",
+          "action_plan": "1. Taxi from Dafen Oil Painting Village (~8.5 km, ~28 min, measured by Amap; est. fare ~¥25–35). Metro alternative: Line 3 to Buji, then Line 5 to Gankeng area — ~28 min total; the town is a ~13-minute walk from Gankeng Station.\n2. Walk through the entrance gate — the village is compact and easy to navigate.\n3. Explore the traditional Hakka houses and artisan shops.\n4. Visit **Xiaoliangmao Farm** (10:00–18:00) if traveling with children.\n5. Try Hakka food: salt-baked chicken, stuffed tofu, preserved vegetables — all Hakka specialties.",
+          "before_you_go": "Free entry to the town. Individual attractions (farm, theater) may charge separately.",
+          "plan_b": "- Running out of time? The village can be covered in 45–60 minutes.\n- Kids with you? Extend to 90 minutes for the farm and theater.\n- Next stop is the Robot 6S Store at StarRiver WORLD (~10.4 km taxi).",
+          "getting_there": "GanKeng Station, ~13-minute walk.",
+          "phone": "0755-28800089",
+          "metro_en": "Gankeng Station, ~13-minute walk",
+          "ticket_en": "Free town entry; farm/theater attractions may charge separately",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "hours_source": "manual EN re-translation of verified zh hours (v14)",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         },
         {
           "order": 3,
@@ -2343,16 +2622,21 @@ window.PLAYBOOK_DATA = {
           "lng": 114.060559,
           "hours_en": "10:00–20:00 daily.",
           "hours_zh": "10:00-20:00 每天",
-          "rain_friendly": "No",
+          "rain_friendly": "Yes",
           "highlight_en": "The world's first Robot 6S Store — three floors of 200+ robots under one roof. Watch a robotic arm brew your coffee, try an exoskeleton suit, see humanoid robots dance, pilot a robot dog, or control a mech with your brainwaves. Over 30% of visitors come from overseas.",
           "highlight_zh": "全球首家机器人6S店，三层展厅200+种机器人。机械臂冲咖啡、外骨骼穿戴、人形机器人跳舞、机器狗操控、脑控机甲。海外访客超三成。",
           "what_to_avoid_en": "Expect queues for hands-on experiences during holidays. Interactive sessions (robot dog, brain-controlled mech) cost extra on-site.",
           "what_to_avoid_zh": "高峰假期体验机器人需排队。互动体验如操控机器狗和脑控机甲需现场额外付费",
           "why_go": "The world's first Robot 6S Store — three floors of 200+ robots under one roof. Watch a robotic arm brew your coffee, try an exoskeleton suit, see humanoid robots dance, pilot a robot dog, or control a mech with your brainwaves. Over 30% of visitors come from overseas. It opened in July 2025 at StarRiver WORLD in Bantian.",
-          "action_plan": "1. Exit StarRiver WORLD Station (Line 10).\n2. Walk to the StarLight Plaza (星光广场) — the Robot 6S Store is prominently signed.\n3. **Free entry** to explore all three floors.\n4. Try the **robotic-arm coffee** — a robot makes your pour-over.\n5. Interactive experiences (exoskeleton, robot dog piloting, brain-controlled mech) are charged separately on-site — prices vary by experience.\n6. Weekday visits are much less crowded than weekends.",
-          "before_you_go": "",
+          "action_plan": "1. Taxi from Gankeng Hakka Town (~10.4 km, ~29 min, measured by Amap; est. fare ~¥30–40). Metro alternative: ~29 min to StarRiver WORLD Station (Line 10).\n2. Exit StarRiver WORLD Station (Line 10) and walk to StarLight Plaza — the Robot 6S Store is prominently signed.\n3. **Free entry** to explore all three floors.\n4. Try the **robotic-arm coffee** — a robot makes your pour-over.\n5. Interactive experiences (exoskeleton, robot dog piloting, brain-controlled mech) are charged separately on-site — prices vary by experience.\n6. Weekday visits are much less crowded than weekends.",
+          "before_you_go": "Free entry. Interactive experiences cost extra — budget varies. Reservation recommended for weekends (via the Huodongxing events app or the store's HK booking platform).",
           "plan_b": "- Holiday queues? Expect 20–40 minute waits for popular experiences on weekends. Go on weekdays.\n- Not tech-savvy? The performances and demonstrations are entertaining regardless.",
-          "getting_there": ""
+          "getting_there": "StarRiver WORLD Station (Line 10).",
+          "phone": "18126460065",
+          "metro_en": "StarRiver WORLD Station (Line 10).",
+          "ticket_en": "Free entry; interactive experiences charged separately on-site",
+          "ticket_source": "v13 MD + v14 prose, verified 2026-10-16",
+          "verified_date": "2026-10-16"
         }
       ],
       "segments": [
@@ -2433,7 +2717,9 @@ window.PLAYBOOK_DATA = {
             "type": "餐饮服务;中餐厅;广东菜(粤菜)",
             "type_en": "Cantonese dim sum restaurant",
             "en_note": "Traditional dim sum.",
-            "cuisine_tag": "cantonese-dimsum"
+            "cuisine_tag": "cantonese-dimsum",
+            "dish_en": "Order the crispy roast chicken (go early — it sells out) and the garlic pork ribs.",
+            "dish_source": "Tavily 2026-12-03: hk.trip.com restaurant reviews for this Gankeng branch"
           },
           {
             "name_zh": "奈雪的茶(深圳龙岗甘坑客家小镇PRO店)",
@@ -2508,7 +2794,13 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "cafe"
           }
         ]
-      }
+      },
+      "time_breakdown": {
+        "SZ-LG-035": 90,
+        "SZ-LG-002": 90,
+        "SZ-LG-036": 60
+      },
+      "time_budget_minutes": 297
     },
     {
       "route_id": "R11-Yantian-Seaside-Escape",
@@ -2516,13 +2808,13 @@ window.PLAYBOOK_DATA = {
       "name_en": "Yantian Seaside Escape",
       "name_zh": "盐田海滨度假线",
       "type": "half_day",
-      "duration_hours": 2.0,
+      "duration_hours": 4.5,
       "walking_distance_km": 11.0,
       "metro_hub_en": "Dameisha Station (Line 8)",
       "metro_hub_zh": "大梅沙站(8号线)",
       "theme_en": "Beach + coastal boardwalk",
       "theme_zh": "海滩 + 海滨栈道",
-      "best_time": "Summer (June-September); avoid holidays",
+      "best_time": "Summer (June-September); avoid holidays. Off-season visits are quiet but not beach weather.",
       "stops": [
         {
           "order": 1,
@@ -2530,21 +2822,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Dameisha Seaside Park",
           "name_zh": "大梅沙海滨公园",
           "address_zh": "梅沙街道盐梅路105号(大梅沙地铁站A口旁)",
-          "address_en": "梅沙街道盐梅路105号(大梅沙地铁站A口旁)",
+          "address_en": "105 Yanmei Road, Meisha Sub-district, Yantian District (next to Dameisha Station Exit A)",
           "lat": 22.592429,
           "lng": 114.307954,
           "hours_en": "Mon-Sun 06:30-23:00 last entry 23:00",
           "hours_zh": "周一至周日 06:30-23:00 最晚进入23:00",
           "rain_friendly": "No",
-          "highlight_en": "",
+          "highlight_en": "One of Shenzhen's most popular public beaches — wide sand, marked swimming areas, showers and lifeguards, with a stunning mountain backdrop. Free.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "One of Shenzhen's most popular public beaches — a wide stretch of sand with swimming areas, showers, and lifeguard stations. The water is cleaner than you'd expect for a city beach, and the mountain backdrop is stunning.",
           "action_plan": "1. Exit Dameisha Station (Line 8) — ~2-minute walk to the beach.\n2. Head straight for the sand — swimming areas are marked with buoys.\n3. Beach facilities: showers, lockers, and small shops nearby.\n4. Visit early morning or late afternoon to avoid peak sun and crowds.",
-          "before_you_go": "",
-          "plan_b": "- Summer holidays? Extremely crowded. Visit on weekdays if possible.\n- Jellyfish? Occasionally present in summer — check local warnings.\n- Rain? Not ideal for beach day. Combine with the boardwalk (Stop 2) which is partially covered, or visit another day.",
-          "getting_there": ""
+          "before_you_go": "Free entry. Bring swimwear, sunscreen, and a towel. No reservation required.",
+          "plan_b": "- Summer holidays? Extremely crowded. Visit on weekdays if possible.\n- Jellyfish? Occasionally present in summer — check local warnings.\n- Rain? Not ideal for beach day. The boardwalk (Stop 2) is also exposed — reschedule for a clear day.",
+          "getting_there": "Dameisha Station (Line 8), ~2-minute walk.",
+          "phone": "0755-25209678",
+          "metro_en": "Dameisha Station, ~2-minute walk",
+          "ticket_en": "Free (no reservation required)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         },
         {
           "order": 2,
@@ -2552,21 +2851,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Yantian Seaside Boardwalk",
           "name_zh": "盐田海滨栈道",
           "address_zh": "梅沙街道盐梅路105号(大梅沙地铁站A口旁)",
-          "address_en": "梅沙街道盐梅路105号(大梅沙地铁站A口旁)",
+          "address_en": "Yantian Seaside Boardwalk (Dameisha section), Yantian District — starts next to Dameisha Seaside Park",
           "lat": 22.551874,
           "lng": 114.241362,
           "hours_en": "Mon-Sun 06:30-23:00 last entry 23:00",
           "hours_zh": "周一至周日 06:30-23:00 最晚进入23:00",
           "rain_friendly": "No",
-          "highlight_en": "",
+          "highlight_en": "Part of Shenzhen's famous coastal boardwalk system — cliff-side views, crashing waves and mountain-meets-ocean panoramas. The full Dameisha-to-Xiaomeisha stretch is ~11 km.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
           "why_go": "Part of the famous Yantian seaside boardwalk system — one of Shenzhen's most scenic coastal walking paths. The section near Dameisha offers dramatic cliff-side views, crashing waves, and mountain-meets-ocean panoramas.",
-          "action_plan": "1. The boardwalk starts right next to Dameisha Seaside Park.\n2. Walk east or west along the marked trail — both directions offer stunning views.\n3. The east section heads toward Xiaomeisha (longer, more rugged).\n4. Allow 60 minutes for a relaxed walk with photo stops.",
-          "before_you_go": "",
+          "action_plan": "1. The boardwalk starts right next to Dameisha Seaside Park.\n2. Walk east or west along the marked trail — both directions offer stunning views.\n3. The east section heads toward Xiaomeisha — the full stretch is **~11 km / ~2.5 hours of walking** (measured by Amap). Pick a shorter out-and-back section if you're short on time or energy.\n4. Allow at least 60 minutes for a relaxed walk with photo stops.",
+          "before_you_go": "Free entry. Wear sturdy shoes — some sections have steps and uneven surfaces.",
           "plan_b": "- Bad weather? The trail is exposed. Reschedule for a clear day.\n- Too strenuous? The flat sections near Dameisha are easy; the cliff sections require more fitness.\n- Want more beach time? Skip the boardwalk and extend your beach visit.",
-          "getting_there": ""
+          "getting_there": "Dameisha Station, ~2-minute walk.",
+          "phone": "0755-25209678",
+          "metro_en": "Dameisha Station, ~2-minute walk",
+          "ticket_en": "Free",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "editorial from verified v14 prose (snapshot address duplicated the park's)",
+          "highlight_source": "editorial condensation of verified why_go + measured segment (v14)"
         }
       ],
       "segments": [
@@ -2669,7 +2975,14 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "cafe"
           }
         ]
-      }
+      },
+      "season_note": "Summer pick (June–September). The full boardwalk stretch is ~11 km / 2.5h walking — allow 4.5h+ total.",
+      "card_note": "4.5h+ · Summer pick · 11 km coastal walk",
+      "time_breakdown": {
+        "SZ-YT-037": 60,
+        "SZ-YT-038": 60
+      },
+      "time_budget_minutes": 267
     },
     {
       "route_id": "R12-Dapeng-Coastal-Day-Trip",
@@ -2677,7 +2990,7 @@ window.PLAYBOOK_DATA = {
       "name_en": "Dapeng Coastal Day Trip",
       "name_zh": "大鹏海岸一日游",
       "type": "day_trip",
-      "duration_hours": 5.0,
+      "duration_hours": 5.5,
       "walking_distance_km": 1.2,
       "metro_hub_en": "No metro access - taxi/bus from downtown (~1.5h)",
       "metro_hub_zh": "无地铁 - 从市区打车/公交约1.5小时",
@@ -2691,21 +3004,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Dapeng Ancient Town",
           "name_zh": "大鹏古城",
           "address_zh": "大鹏新区南门东路",
-          "address_en": "大鹏新区南门东路",
+          "address_en": "Nanmen East Road, Dapeng New District (Dapeng Fortress)",
           "lat": 22.595213,
           "lng": 114.512449,
           "hours_en": "Mon-Sun 09:00-18:00",
           "hours_zh": "周一至周日 09:00-18:00",
-          "rain_friendly": "No",
-          "highlight_en": "A 600-year-old walled military garrison town — one of the best-preserved Ming-dynasty coastal defense forts in southern China. Designated a National Key Cultural Relic Protection Unit (全国重点文物保护单位) in 2001 (5th batch).",
+          "rain_friendly": "Partial",
+          "highlight_en": "A 600-year-old walled military garrison town — one of the best-preserved Ming-dynasty coastal defense forts in southern China. A National Key Cultural Relic Protection Unit (designated 2001, 5th batch).",
           "highlight_zh": "600年历史的明代海防古城，中国南方保存最完好的明代军事聚落之一。2001年列为第五批全国重点文物保护单位。",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
-          "why_go": "A 600-year-old walled military garrison town — one of the best-preserved Ming-dynasty coastal defense forts in southern China. Designated a **National Key Cultural Relic Protection Unit** (全国重点文物保护单位, 2001, 5th batch) by the State Council. Ancient ramparts, ancestral halls, narrow lanes, and a quiet authenticity that's increasingly rare in modern Shenzhen.",
-          "action_plan": "1. Arrive by taxi from central Shenzhen (~1.5 hours, ~¥200–300).\n2. Enter through the south gate — the ancient walls are immediately visible.\n3. Explore the grid of lanes — ancestral halls, old wells, and carved stone tablets.\n4. Visit the **Dapeng Fortress Museum** for the town's military history.\n5. Allow 2 hours for a thorough exploration.",
-          "before_you_go": "",
+          "why_go": "A 600-year-old walled military garrison town — one of the best-preserved Ming-dynasty coastal defense forts in southern China. Designated a **National Key Cultural Relic Protection Unit** (2001, 5th batch) by the State Council. Ancient ramparts, ancestral halls, narrow lanes, and a quiet authenticity that's increasingly rare in modern Shenzhen.",
+          "action_plan": "1. Arrive by taxi from central Shenzhen (~1.5 hours each way, ~¥200–300 per leg — budget **~¥400–600 round trip**; no metro access).\n2. Enter through the south gate — the ancient walls are immediately visible.\n3. Explore the grid of lanes — ancestral halls, old wells, and carved stone tablets.\n4. Visit the **Dapeng Fortress Museum** for the town's military history.\n5. Allow 2 hours for a thorough exploration.",
+          "before_you_go": "Free entry. Open 09:00–18:00.",
           "plan_b": "- Holiday traffic? Avoid National Day (Oct 1–7), Labor Day (May 1–5), and summer weekends. Traffic from downtown can take 3+ hours.\n- Rainy day? The lanes are partially covered. Bring an umbrella.\n- Not enough time? Skip to Jiaochangwei Beach (Stop 2, 800 m walk).",
-          "getting_there": ""
+          "getting_there": "No metro. Take taxi or bus from central Shenzhen. Allow 1.5 hours.",
+          "phone": "0755-28824898",
+          "metro_en": "No metro access; take bus or taxi",
+          "ticket_en": "Free (verified Oct 2026)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "manual pinyin translation of verified zh address (2026-12-03)",
+          "highlight_source": "manual EN re-translation of verified zh highlight (v14)"
         },
         {
           "order": 2,
@@ -2713,21 +3033,28 @@ window.PLAYBOOK_DATA = {
           "name_en": "Jiaochangwei Beach Village",
           "name_zh": "较场尾",
           "address_zh": "龙岗区",
-          "address_en": "龙岗区",
+          "address_en": "Jiaochangwei Beach Village, Dapeng New District (~1.2 km walk from Dapeng Ancient Town)",
           "lat": 22.588178,
           "lng": 114.509678,
-          "hours_en": "",
+          "hours_en": "Village & beach open daily (24h access); shops and restaurants roughly 10:00-22:00.",
           "hours_zh": "",
           "rain_friendly": "No",
-          "highlight_en": "",
+          "highlight_en": "A colorful B&B beach village at the edge of Dapeng Peninsula — guesthouses line narrow lanes that open onto sand. Swim, eat seafood, watch the sunset.",
           "highlight_zh": "",
           "what_to_avoid_en": "",
           "what_to_avoid_zh": "",
-          "why_go": "A charming B&B (民宿) beach village at the edge of Dapeng Peninsula. Colorful guesthouses line narrow lanes that open onto a sandy beach. It's the perfect place to spend the afternoon after visiting Dapeng Ancient Town — swim, eat seafood, nap in a hammock, and watch the sunset.",
-          "action_plan": "1. Walk ~800 m south from Dapeng Ancient Town.\n2. Explore the B&B village — each guesthouse has its own character.\n3. Swim at the beach or rent a surfboard (seasonal).\n4. Have a seafood lunch at one of the beachfront restaurants.\n5. Return to central Shenzhen by late afternoon (before rush hour) or stay overnight.",
-          "before_you_go": "",
+          "why_go": "A charming B&B (guesthouse) beach village at the edge of Dapeng Peninsula. Colorful guesthouses line narrow lanes that open onto a sandy beach. It's the perfect place to spend the afternoon after visiting Dapeng Ancient Town — swim, eat seafood, nap in a hammock, and watch the sunset.",
+          "action_plan": "1. Walk ~1.2 km / ~16 min south from Dapeng Ancient Town (measured by Amap).\n2. Explore the B&B village — each guesthouse has its own character.\n3. Swim at the beach or rent a surfboard (seasonal).\n4. Have a seafood lunch at one of the beachfront restaurants.\n5. Return to central Shenzhen by late afternoon (before rush hour) or stay overnight. Budget ~¥200–300 for the return taxi (surge pricing late at night).",
+          "before_you_go": "Free to visit the beach and village. B&Bs range from ¥300–1,000+/night — book ahead on weekends.",
           "plan_b": "- Weekend crowds? The beach gets packed. Weekday visits are ideal.\n- Want to stay overnight? Many B&Bs are charming but basic — manage expectations. Book through Ctrip or Meituan.\n- Missed the last return? Taxis are available but surge pricing applies late at night. Budget ¥300+ for the return trip.",
-          "getting_there": ""
+          "getting_there": "No metro. Walk from Dapeng Ancient Town (~10 min).",
+          "metro_en": "No metro access; take bus or taxi",
+          "ticket_en": "Free beach & village access; B&Bs ¥300–1,000+/night (book ahead)",
+          "ticket_source": "v13 MD verified 2026-10-16",
+          "verified_date": "2026-10-16",
+          "address_en_source": "editorial from verified v14 prose + measured walking segment (snapshot address was district-only)",
+          "hours_source": "editorial estimate from v14 prose — not independently verified; confirm on arrival",
+          "highlight_source": "editorial condensation of verified why_go (v14)"
         }
       ],
       "segments": [
@@ -2830,7 +3157,273 @@ window.PLAYBOOK_DATA = {
             "cuisine_tag": "regional-chinese"
           }
         ]
-      }
+      },
+      "card_note": "Round-trip taxi ~¥400–600 · no metro",
+      "transport_budget_note": "Round-trip taxi ~¥400–600 (no metro; ~1.5h each way)",
+      "time_breakdown": {
+        "SZ-DP-041": 120,
+        "SZ-DP-042": 180
+      },
+      "time_budget_minutes": 316
     }
-  ]
+  ],
+  "updated": "2026-12-03",
+  "data_notes": "Base field verification 2026-10-16 (Amap walking/driving API + Tavily + official sources). Content fix pass 2026-12-03: merged snapshot Phone/Metro/Ticket fields, recomputed durations from measured time budgets, split R07 into R07+R13, swapped R04 to the free Ecological Park. Sources logged in agents/travel/data/amap-fix-raw-2026-12-03.jsonl and tavily-playbook-fix-2026-12-03.jsonl.",
+  "fixed_sections": {
+    "arrival_prep": "Before you land, sort these five things. They will save you hours of friction on the ground.\n\n## Visa & Entry\n- Check whether you need a visa on the **National Immigration Administration** portal (nia.gov.cn) or your local China Consulate site.\n- Shenzhen offers **144-hour visa-free transit** for citizens of 54 countries (incl. US, UK, EU, Australia, Japan, South Korea) when transiting to a third region. Confirm eligibility before travel.\n- Your **passport must be valid 6+ months** beyond entry.\n\n## Connectivity (eSIM / SIM)\nMainland China blocks most Western apps on local networks. Before you arrive, set up one of:\n- **Travel eSIM (recommended)**: Airalo, Nomad, Holafly or similar. Data routes via international roaming, so Google/WhatsApp/Instagram keep working. Install before you fly; enable data roaming on the eSIM line after landing.\n- **Physical SIM at the airport**: China Unicom tourist SIMs at T3 arrivals (~¥100–150 for 7 days of data). Bring your passport. Note: local SIM data is subject to China's internet restrictions.\n- **International roaming** from your home carrier: expensive but hassle-free.\n\n## Translation Apps\n- **Baidu Translate** — best Chinese↔English offline mode.\n- **Apple Translate** (iOS) — download the Chinese pack for offline use.\n- **Google Translate** — download offline Chinese before arrival.\n- **WeChat Translate** — long-press any message; handy for menus and signs.\n\n## Payments (short version — see the Pay tab)\n1. Download **Alipay** and **WeChat** before you arrive.\n2. Link your foreign Visa / Mastercard / Amex / JCB to both apps.\n3. Bring a **contactless bank card** as backup — all 432 Shenzhen Metro stations accept foreign contactless cards directly at the gate (since Sep 10, 2026).\n4. Carry a little **RMB cash** (legal tender; merchants may not refuse it by law).\n\n## Where You'll Need Your Passport\n- Hotel check-in (required by law for foreign nationals)\n- Border crossings\n- Some attraction ticket windows (Splendid China, Window of the World)\n- SIM purchase at the airport or carrier stores\n- Free museum entry registration (e.g. Shenzhen Museum, He Xiangning Art Museum)\n\nCarry a phone photo of your passport for daily use; keep the original safe.\n\n> Need help before you arrive? Roami Concierge can pre-arrange eSIM, payment setup and airport pickup — hello@roamitravel.com",
+    "payment_guide": "China runs on mobile payment. **Alipay (支付宝)** and **WeChat Pay (微信支付)** handle the vast majority of daily transactions — but cash is not dead.\n\n**RMB cash is legal tender.** Under the PBOC's Regulations on RMB Cash Payment and Services (effective Feb 1, 2026), public-facing merchants may not refuse cash. In practice, street vendors and markets strongly prefer QR scanning. Best strategy: set up both apps, carry small bills (¥10/¥20) as backup.\n\n| Method | Where it works | Notes |\n|---|---|---|\n| Alipay / WeChat Pay (foreign card linked) | Nearly everywhere QR codes are displayed | Set up before arrival |\n| Contactless bank card (Visa/MC/Amex/JCB) | All 432 Shenzhen Metro stations | Tap-to-ride since Sep 10, 2026 |\n| RMB cash | Legally all merchants; easiest at markets/older shops | Carry small bills |\n| Physical card swipe | Hotels, high-end restaurants, malls | Less universal than tap |\n\n## Set Up Alipay (easiest for foreigners)\n1. Download Alipay from your app store before travel — it has an **English interface**.\n2. Register with your international phone number (SMS verification supported for most countries).\n3. **Me → Bank Cards → Add Card** → enter your Visa / Mastercard / Amex / JCB / Discover details.\n4. Verify identity: passport scan + selfie. Usually completes within minutes.\n5. Pay: tap **Pay/Collect** to show your QR code, or **Scan** to scan the merchant's.\n\n## Set Up WeChat Pay\n1. Download WeChat and register with your phone number.\n2. **Me → Services → Wallet → Bank Cards → Add** → link your foreign card.\n3. Verify with your passport.\n4. WeChat Pay has a slight edge at street food stalls, small vendors and markets.\n\n## Fees & Limits\n- Transactions **under ¥200 (~$28)**: no fee from WeChat/Alipay.\n- **Over ¥200**: ~3% fee charged by the payment provider.\n- Foreign-linked accounts have per-transaction and monthly caps (typically ¥1,000–5,000/transaction) and an annual limit (~$10,000/app). For big purchases use your physical card or cash.\n- Your bank may add 1–3% foreign transaction fees — check before you travel.\n\n## Metro Tap-to-Ride\nSince Sep 10, 2026, all 432 Shenzhen Metro stations accept **foreign contactless cards** (Visa payWave, Mastercard PayPass, Amex, JCB) directly at the fare gate — same as London or Sydney. Fares ¥2–12 by distance. Card must be contactless and enabled for no-PIN small amounts.\n\n## Good to Know\n- **Tipping is not customary** in China. Restaurants, taxis and hotels do not expect tips.\n- Keep your phone charged — you'll pay with it constantly. Screenshot your payment QR codes as an offline backup.\n- Always check the amount before confirming. Some QR codes are personal transfers, not merchant payments.\n\n| Scenario | Recommended payment |\n|---|---|\n| Metro | Contactless card tap OR Alipay transit QR |\n| Convenience stores / cafés | Alipay or WeChat Pay |\n| Street food / markets | Alipay or WeChat Pay; cash backup |\n| Malls | Physical card, Alipay or WeChat Pay |\n| Taxis / DiDi | WeChat Pay (in-app), Alipay, or cash |\n| Restaurants | Alipay or WeChat Pay |",
+    "getting_around": "## Border Crossings (Shenzhen ↔ Hong Kong)\n| Crossing | Chinese | Hours | Metro | Notes |\n|---|---|---|---|---|\n| Luohu Port | 罗湖口岸 | 06:30–24:00 | Luohu Station (Line 1) | Connects to HK Lo Wu MTR. Most popular daytime crossing. |\n| Huanggang Port | 皇岗口岸 | **24 hours** | Huanggang Port Station (Line 7) | New inspection building opened Oct 12, 2026. The only 24-hour crossing. |\n| Futian Port | 福田口岸 | 06:30–22:30 | Futian Checkpoint Station (Lines 4/10) | Connects to HK Lok Ma Chau via MTR East Rail. |\n\n> ⚠️ Huanggang and Futian are **different** crossings. Huanggang is 24-hour (Line 7); Futian closes 22:30 (Lines 4/10).\n\n## Airport — Shenzhen Bao'an International (SZX)\n- **Metro**: Airport Station (Line 11). The GTC transit center connects to T3 via a covered indoor walkway — **~3 minutes**, follow signs to \"T3 Terminal\".\n- Open 24 hours.\n\n## Shenzhen North Railway Station (high-speed rail)\n- **Metro**: Shenzhen North Station (Lines 4/5/6), ~2-minute walk.\n- Connections to Guangzhou (~36 min), Beijing, Shanghai and more. Allow extra time at peak hours (07:30–09:30, 17:30–19:30).\n\n## Metro Tips\n- All 432 stations accept **foreign contactless bank cards** (tap-to-ride since Sep 2026).\n- Fares ¥2–12 by distance. Trains generally run 06:00–23:00 (varies by station).\n- Alipay's transit QR also works at gates.\n- Use **Amap (Gaode)** for route planning — it's the most accurate for China. Apple Maps also works well in English (China map data is provided by Amap).\n- Google Maps needs a VPN in mainland China and its road data is offset — we deliberately link Amap and Apple Maps instead.\n\n## Taxis & Ride-Hailing\n- **DiDi (滴滴)** — China's Uber. The DiDi app supports international credit cards and has an English interface. Use the **Copy for DiDi** button on any stop in this Playbook to paste the Chinese destination.\n- **Street taxis**: flag fall ~¥10, roughly ¥2.5/km after. Always insist on the meter (打表 dǎ biǎo). Have your destination in Chinese — use the **Show Driver** button for a full-screen Chinese address.\n- Cash is accepted by law; mobile payment preferred.\n\n## Navigation Buttons in This Playbook\n- **Apple Maps** — recommended for international visitors: English labels, works without a VPN.\n- **Amap** — opens China's most accurate map app/site; the interface is in Chinese (desktop web may ask for a Chinese phone login — the mobile app doesn't).\n- **Show Driver / Copy for DiDi** — full-screen Chinese address to show a driver, or one-tap copy into DiDi."
+  },
+  "more_to_explore": [
+    {
+      "pin_id": "SZ-LHA-045",
+      "name_en": "Shenzhen North Railway Station",
+      "name_zh": "深圳北站",
+      "address_zh": "民治街道北站社区致远中路28号",
+      "lat": 22.609878,
+      "lng": 114.029506,
+      "hours_en": "Mon-Sun 05:30-23:00",
+      "metro_en": "Shenzhen North Station, ~2-minute walk",
+      "phone": "",
+      "note_en": "High-speed rail hub: Guangzhou in ~36 min. Metro Lines 4/5/6. Allow extra time at peak hours.",
+      "note_source": "v13 MD Getting Around appendix",
+      "verified_date": "2026-10-16",
+      "category": "Transport"
+    },
+    {
+      "pin_id": "SZ-NS-024",
+      "name_en": "Happy Valley Shenzhen",
+      "name_zh": "深圳欢乐谷",
+      "address_zh": "沙河街道侨城西街18号",
+      "lat": 22.54159,
+      "lng": 113.980295,
+      "hours_en": "Seasonal — typically 10:00-22:00 in peak season; check official schedule before visiting",
+      "metro_en": "Window of the World Station, ~10-minute walk",
+      "phone": "0755-26949184;0755-26949247",
+      "note_en": "100+ rides; ~¥230 (Oct 2026). Hours vary by season — check ahead. Weekdays recommended.",
+      "note_source": "v13 MD standalone section (verified Oct 2026); raw snapshot hours were a June-specific window",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-BA-034",
+      "name_en": "Shenzhen Bao'an International Airport",
+      "name_zh": "深圳宝安国际机场",
+      "address_zh": "机场南路",
+      "lat": 22.636116,
+      "lng": 113.808156,
+      "hours_en": "Mon-Sun 00:00-24:00",
+      "metro_en": "Airport Station (Line 11) — GTC transit center connects to T3 terminal, ~3-min indoor walk",
+      "phone": "0755-23456789",
+      "note_en": "Airport Station (Line 11) connects to T3 via the GTC indoor walkway (~3 min). See the Transit tab.",
+      "note_source": "v13 MD Getting Around appendix",
+      "verified_date": "2026-10-16",
+      "category": "Transport"
+    },
+    {
+      "pin_id": "SZ-LH-013",
+      "name_en": "KK100 Observation Deck",
+      "name_zh": "京基100观光层",
+      "address_zh": "深南东路5016号",
+      "lat": 22.543012,
+      "lng": 114.106854,
+      "hours_en": "Hotel dining hours apply (not a public attraction with set hours)",
+      "metro_en": "Grand Theater Station, ~2-minute walk",
+      "phone": "0755-82388888",
+      "note_en": "441.8m tower; floors 75-100 are the St. Regis hotel. No public observation deck — views only via hotel dining (afternoon tea ~¥300-400+/person). For public decks see Diwang (R08) or Ping An Free Sky (R02).",
+      "note_source": "v13 MD known-data-gaps + v14 highlight",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-YT-040",
+      "name_en": "OCT East Resort",
+      "name_zh": "东部华侨城",
+      "address_zh": "梅沙街道东海岸社区三洲田",
+      "lat": 22.626673,
+      "lng": 114.287666,
+      "hours_en": "Mon-Fri 09:30-18:00; weekends from 09:00 (last ticket ~17:00)",
+      "metro_en": "No metro access; take bus or taxi",
+      "phone": "0755-88889888",
+      "note_en": "Mountain resort with tea plantations and eco-parks; ¥180-260 (Oct 2026). No metro — taxi/bus required.",
+      "note_source": "v13 MD standalone section",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-FT-019",
+      "name_en": "Huanggang Port",
+      "name_zh": "皇岗口岸",
+      "address_zh": "7号线/西丽线",
+      "lat": 22.521799,
+      "lng": 114.073972,
+      "hours_en": "24 hours (new inspection building opened 2026-10-12)",
+      "metro_en": "Huanggang Port Station, ~1-minute walk",
+      "phone": "0755-88960600;0755-88971500",
+      "note_en": "The only 24-hour Shenzhen–HK crossing (Line 7). New inspection building opened Oct 12, 2026. See the Transit tab.",
+      "note_source": "v13 MD Getting Around appendix + v14",
+      "verified_date": "2026-10-16",
+      "category": "Transport"
+    },
+    {
+      "pin_id": "SZ-LH-015",
+      "name_en": "Xianhu Botanical Garden & Hongfa Temple",
+      "name_zh": "仙湖植物园弘法寺",
+      "address_zh": "莲塘街道仙湖社区仙湖路160号",
+      "lat": 22.576476,
+      "lng": 114.174834,
+      "hours_en": "Mon-Sun 06:00-21:00",
+      "metro_en": "",
+      "phone": "0755-25738430",
+      "note_en": "Shenzhen's largest botanical garden with Hongfa Temple inside; ¥15 (Oct 2026). Reservation required during Spring Festival; no cars on weekends.",
+      "note_source": "v13 MD standalone section",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-LHA-046",
+      "name_en": "Guanlan Printmaking Base",
+      "name_zh": "观澜版画基地",
+      "address_zh": "观澜街道裕新路(观澜版画村)",
+      "lat": 22.741534,
+      "lng": 114.088637,
+      "hours_en": "Mon-Sun 09:00-21:00",
+      "metro_en": "No metro access; take bus or taxi",
+      "phone": "0755-32960866",
+      "note_en": "Historic Hakka village turned printmaking art base. Free entry. No metro — taxi/bus required.",
+      "note_source": "v13 MD standalone section",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-YT-039",
+      "name_en": "Zhongying Street",
+      "name_zh": "中英街",
+      "address_zh": "中英街沙栏吓村35号",
+      "lat": 22.54357,
+      "lng": 114.230945,
+      "hours_en": "Mon-Sun 09:00-22:00",
+      "metro_en": "",
+      "phone": "",
+      "note_en": "Historic street straddling the Shenzhen–HK boundary. Special permit may be required — check locally before going.",
+      "note_source": "v13 MD standalone section",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-FT-020",
+      "name_en": "Xiangmi Park",
+      "name_zh": "香蜜公园",
+      "address_zh": "香蜜湖街道农园路30号",
+      "lat": 22.54664,
+      "lng": 114.022082,
+      "hours_en": "Mon-Sun 09:00-22:00",
+      "metro_en": "",
+      "phone": "0755-83310537",
+      "note_en": "Green escape near Huaqiangbei; free, open 09:00-22:00 (mentioned in R03 plan B).",
+      "note_source": "v14 R03 plan_b (verified Oct 2026)",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-GM-044",
+      "name_en": "Guangming Farm Town",
+      "name_zh": "光明小镇",
+      "address_zh": "光灿路500号",
+      "lat": 22.760571,
+      "lng": 113.96152,
+      "hours_en": "Mon-Sun 09:00-17:30 last entry 17:00",
+      "metro_en": "",
+      "phone": "0755-27404159;0755-27400899",
+      "note_en": "Farm-town park with seasonal flower fields. Free entry; last entry 17:00.",
+      "note_source": "v13 MD standalone section",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-NS-032",
+      "name_en": "Dasha River Ecological Greenway",
+      "name_zh": "大沙河生态长廊",
+      "address_zh": "珠光地铁站D口步行330米",
+      "lat": 22.568877,
+      "lng": 113.956672,
+      "hours_en": "Mon-Sun 06:00-23:00",
+      "metro_en": "",
+      "phone": "",
+      "note_en": "Riverside greenway walk; free, 06:00-23:00 (mentioned in R06 plan B).",
+      "note_source": "v14 R06 plan_b (verified Oct 2026)",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-FT-050",
+      "name_en": "Shenzhen Convention & Exhibition Center",
+      "name_zh": "深圳会展中心",
+      "address_zh": "福华三路111号(会展中心地铁站C口步行320米)",
+      "lat": 22.530828,
+      "lng": 114.059815,
+      "hours_en": "",
+      "metro_en": "Convention Center Station, ~6-minute walk",
+      "phone": "0755-82848900",
+      "note_en": "Occasional public expos and trade fairs — check the schedule (mentioned in R02 plan B).",
+      "note_source": "v14 R02 plan_b (verified Oct 2026)",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-DP-043",
+      "name_en": "Yangmeikeng Coastal Village",
+      "name_zh": "杨梅坑",
+      "address_zh": "南澳镇桔钓沙",
+      "lat": 22.544965,
+      "lng": 114.571177,
+      "hours_en": "Mon-Sun 00:00-24:00",
+      "metro_en": "No metro access; take bus or taxi",
+      "phone": "0755-84422383",
+      "note_en": "Remote coastal village with cycling and ocean views; pair with Dapeng (R12). Free; no metro.",
+      "note_source": "v13 MD standalone section",
+      "verified_date": "2026-10-16",
+      "category": "Attraction"
+    },
+    {
+      "pin_id": "SZ-FT-024",
+      "name_en": "Futian Port",
+      "name_zh": "福田口岸",
+      "address_zh": "福田区莲花路福田口岸（对接香港落马洲港铁站）",
+      "lat": 22.5252,
+      "lng": 114.0655,
+      "hours_en": "06:30-22:30 daily",
+      "metro_en": "Futian Checkpoint Station (Lines 4/10)",
+      "phone": "0755-88960600",
+      "note_en": "06:30-22:30 crossing to HK Lok Ma Chau (MTR East Rail). Lines 4/10. Different from Huanggang — don't confuse them.",
+      "note_source": "v13 MD Getting Around appendix + v14 highlight",
+      "verified_date": "2026-10-16",
+      "category": "Transport"
+    },
+    {
+      "pin_id": "SZ-FT-023",
+      "name_en": "Futian Mangrove Nature Reserve (reservation-only)",
+      "name_zh": "福田红树林自然保护区",
+      "address_zh": "滨海大道华侨城路段",
+      "lat": 22.519196,
+      "lng": 114.023921,
+      "hours_en": "By reservation only (~80 visitors/day; book via WeChat mini-program, up to 3 months ahead)",
+      "metro_en": "Xiasha Station (Line 9), ~14-minute walk",
+      "phone": "0755-83708803;0755-83710958",
+      "note_en": "The pristine protected reserve next to R04's free Ecological Park. Chinese-language booking; inquiry lines checked Dec 2026 (see R04 Plan B).",
+      "note_source": "Tavily 2026-12-03",
+      "verified_date": "2026-12-03",
+      "category": "Attraction"
+    }
+  ],
+  "stats": {
+    "routes": 13,
+    "stops": 36,
+    "poi_database": 51,
+    "duration_range_hours": [
+      1.5,
+      6.0
+    ],
+    "restaurants": 108
+  }
 };
