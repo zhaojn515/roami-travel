@@ -152,16 +152,26 @@ img { max-width: 100%; display: block; }
   font-size: 14px; color: var(--gray-500);
   margin-bottom: 24px;
 }
-.payment-qr-wrap {
-  width: 200px; height: 200px;
-  margin: 0 auto 20px;
-  background: var(--gray-100);
-  border: 2px dashed var(--gray-300);
-  border-radius: var(--radius-md);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--gray-500);
-  font-size: 13px;
+.payment-price {
+  font-size: 36px; font-weight: 800;
+  color: var(--gray-900);
+  margin-bottom: 16px;
 }
+.payment-price span { font-size: 13px; font-weight: 500; color: var(--gray-500); }
+.payment-buy-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  background: var(--green-700);
+  color: white;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.payment-buy-btn:hover { background: var(--green-900); }
 .payment-note {
   font-size: 12px; color: var(--gray-500);
   line-height: 1.5;
@@ -975,14 +985,16 @@ img { max-width: 100%; display: block; }
     <div class="payment-modal-close" id="payment-modal-close">
       <svg class="icon" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
     </div>
-    <div class="payment-modal-title">Get Roami Playbook</div>
-    <div class="payment-modal-sub">Scan QR code to pay (WeChat / Alipay)</div>
-    <div class="payment-qr-wrap">
-      <span>QR code placeholder<br>(Boss will provide)</span>
-    </div>
-    <div class="payment-note">After payment, you'll receive an access code via email.<br>Enter the code to unlock your Playbook.</div>
+    <div class="payment-modal-title">Shenzhen Playbook</div>
+    <div class="payment-modal-sub">12 curated walking routes in Shenzhen — detailed stops, food picks and navigation tips for exploring the city on foot.</div>
+    <div class="payment-price">$5 <span>USD · one-time</span></div>
+    <a class="payment-buy-btn" href="https://www.creem.io/payment/prod_7d6dJccrK2CiesvbTo3CNl" target="_blank" rel="noopener">Buy Now — $5</a>
+    <div class="payment-note">After payment, we'll email your personal access code within 24 hours (usually much faster).<br>Enter the code to unlock your Playbook.</div>
   </div>
 </div>
+
+<!-- ========== BOOT LOADING (re-verifying stored code) ========== -->
+<div id="boot-loading" style="display:none;position:fixed;inset:0;z-index:9998;background:linear-gradient(135deg,var(--green-900),var(--green-700));color:white;align-items:center;justify-content:center;font-size:15px;">Checking your access…</div>
 
 <!-- ========== GATE SCREEN (CODE ENTRY) ========== -->
 <div id="gate-screen">
@@ -1107,7 +1119,6 @@ img { max-width: 100%; display: block; }
   'use strict';
 
   const DATA = window.PLAYBOOK_DATA;
-  const LEGACY_CODE = 'ROAMI2026';
   const STORAGE_KEY = 'roami_playbook_unlocked';
 
   /* ---------- Utilities ---------- */
@@ -1186,15 +1197,29 @@ img { max-width: 100%; display: block; }
   }
 
   function initLanding() {
-    // If already unlocked, skip straight to app
-    if (localStorage.getItem(STORAGE_KEY)) {
-      unlock();
-      return;
-    }
-
     // Check ?redeem=1 param
     const params = new URLSearchParams(window.location.search);
-    if (params.get('redeem') === '1') {
+    const storedCode = localStorage.getItem(STORAGE_KEY);
+    if (storedCode) {
+      // Re-verify the stored code server-side before unlocking.
+      // localStorage alone is never trusted (bypass fix 2026-12-03).
+      $('#landing-screen').style.display = 'none';
+      const boot = $('#boot-loading');
+      boot.style.display = 'flex';
+      verifyCodeViaAPI(storedCode.trim().toUpperCase()).then(result => {
+        boot.style.display = 'none';
+        if (result.valid) {
+          unlock();
+        } else {
+          localStorage.removeItem(STORAGE_KEY);
+          if (params.get('redeem') === '1') {
+            showGate();
+          } else {
+            showLanding();
+          }
+        }
+      });
+    } else if (params.get('redeem') === '1') {
       showGate();
     } else {
       showLanding();
@@ -1229,17 +1254,7 @@ img { max-width: 100%; display: block; }
         return;
       }
       
-      // 先检查 legacy code
-      if (code === LEGACY_CODE) {
-        localStorage.setItem(STORAGE_KEY, code);
-        const url = new URL(window.location);
-        url.searchParams.delete('redeem');
-        window.history.replaceState({}, '', url);
-        unlock();
-        return;
-      }
-      
-      // 调用 API 验证
+      // 调用 API 验证（所有输入一律走服务端 /api/verify）
       submit.disabled = true;
       submit.textContent = 'Verifying...';
       

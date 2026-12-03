@@ -294,13 +294,39 @@
       messageDiv.className = `message show ${type}`;
     }
     
-    // Check if already has access
+    // Check if already has access — re-verify stored code server-side
+    // before redirecting (localStorage alone is never trusted, fix 2026-12-03)
     window.addEventListener('DOMContentLoaded', () => {
       const savedCode = localStorage.getItem('roami_playbook_unlocked');
-      if (savedCode) {
-        // Already has access, redirect to playbook
-        window.location.href = '/';
-      }
+      if (!savedCode) return;
+      submitBtn.disabled = true;
+      submitBtn.textContent = '验证中...';
+      fetch('/api/verify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ code: savedCode }),
+      })
+        .then(async (response) => {
+          const result = await response.json().catch(() => ({}));
+          if (response.ok && result.valid) {
+            // Stored code still valid — proceed to playbook
+            window.location.href = '/';
+          } else {
+            localStorage.removeItem('roami_playbook_unlocked');
+            localStorage.removeItem('roami_access_time');
+            submitBtn.disabled = false;
+            submitBtn.textContent = '验证并进入';
+            messageDiv.textContent = '';
+            messageDiv.className = 'message';
+          }
+        })
+        .catch(() => {
+          localStorage.removeItem('roami_playbook_unlocked');
+          localStorage.removeItem('roami_access_time');
+          submitBtn.disabled = false;
+          submitBtn.textContent = '验证并进入';
+          showMessage('验证服务暂时不可用，请稍后重试', 'error');
+        });
     });
   </script>
 </body>
