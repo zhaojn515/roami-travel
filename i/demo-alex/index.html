@@ -372,10 +372,6 @@ body {
           <circle cx="16" cy="16" r="4" fill="#0B7A6B"/>
         </svg>
         Roami
-        <span class="offline-badge">
-          <span class="offline-badge-dot"></span>
-          Offline Ready
-        </span>
       </div>
       <div class="header-actions">
         <button class="header-btn" aria-label="Settings" onclick="showToast('Settings coming soon')">
@@ -385,7 +381,7 @@ body {
     </div>
     <div class="header-subtitle">
       <span class="header-subtitle-icon">🇨🇳</span>
-      <span>Shenzhen Playbook · 6 Routes · 60+ POIs</span>
+      <span>Shenzhen Playbook Demo · 6 Routes · 29 Stops</span>
     </div>
   </header>
 
@@ -1168,7 +1164,8 @@ body {
       html += '<div class="poi-image">';
       html += '<div class="poi-image-bg"></div>';
       html += '<div class="poi-image-icon">' + getIcon(poi.photoIcon || 'chip') + '</div>';
-      if (poi.fsfScore) html += '<span class="poi-ffs-badge ' + (poi.fsfLevel||'good') + '">FFS ' + poi.fsfScore + '</span>';
+      // FFS score badges removed 2026-12-03: no verifiable scoring methodology exists in
+      // the source data, so the scores are not displayed (see itinerary-fixes-local report).
       html += '<span class="poi-badge">Stop ' + (sIdx + 1) + '</span>';
       html += '</div>';
 

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tell Us About Your Trip — Roami Travel</title>
+  <meta name="description" content="2–3 minute trip questionnaire for your personalized Shenzhen itinerary. Tell us your dates, group, interests and needs — we deliver within 24 hours.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="/styles/main.css">
+  <style>
+    .plan-wrap { max-width: 640px; margin: 0 auto; padding: var(--space-lg) var(--space-md) var(--space-xl); }
+    .plan-hero { text-align: center; margin-bottom: var(--space-lg); }
+    .plan-hero h1 { font-size: 1.75rem; color: var(--color-ink); margin-bottom: 8px; }
+    .plan-hero p { color: var(--color-text); line-height: 1.6; }
+    .plan-badge { display: inline-block; background: rgba(15,118,110,0.08); color: var(--color-primary); font-size: 0.8125rem; font-weight: 700; padding: 4px 14px; border-radius: 20px; margin-bottom: 12px; }
+    .plan-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: var(--space-lg); box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .plan-section-title { font-size: 1rem; font-weight: 700; color: var(--color-ink); margin: var(--space-lg) 0 var(--space-sm); padding-bottom: 6px; border-bottom: 2px solid rgba(15,118,110,0.12); }
+    .plan-section-title:first-child { margin-top: 0; }
+    .plan-field { margin-bottom: var(--space-md); }
+    .plan-field label { display: block; font-size: 0.9375rem; font-weight: 600; color: var(--color-ink); margin-bottom: 6px; }
+    .plan-field .hint { font-size: 0.8125rem; color: var(--color-text-light); font-weight: 400; margin-top: 2px; display: block; }
+    .plan-field input[type="text"], .plan-field input[type="email"], .plan-field input[type="date"], .plan-field input[type="number"], .plan-field select, .plan-field textarea {
+      width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 10px;
+      font-size: 1rem; font-family: inherit; color: var(--color-ink); background: #fff;
+    }
+    .plan-field input:focus, .plan-field select:focus, .plan-field textarea:focus { outline: 2px solid var(--color-primary); outline-offset: 1px; border-color: var(--color-primary); }
+    .plan-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+    @media (max-width: 520px) { .plan-row { grid-template-columns: 1fr; gap: 0; } }
+    .plan-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .plan-chip { position: relative; }
+    .plan-chip input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+    .plan-chip span { display: inline-block; padding: 8px 14px; border: 1.5px solid #cbd5e1; border-radius: 20px; font-size: 0.875rem; color: var(--color-text); cursor: pointer; user-select: none; transition: all 0.12s; }
+    .plan-chip input:checked + span { background: var(--color-primary); border-color: var(--color-primary); color: #fff; font-weight: 600; }
+    .plan-chip input:focus-visible + span { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+    .plan-radio-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .plan-submit { width: 100%; margin-top: var(--space-lg); padding: 14px; font-size: 1.0625rem; font-weight: 700; border: none; border-radius: 12px; background: linear-gradient(135deg,#0f766e,#14b8a6); color: #fff; cursor: pointer; box-shadow: 0 4px 16px rgba(15,118,110,0.25); }
+    .plan-submit:disabled { opacity: 0.6; cursor: wait; }
+    .plan-note { font-size: 0.8125rem; color: var(--color-text-light); text-align: center; margin-top: var(--space-sm); line-height: 1.6; }
+    .plan-error { display: none; background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; border-radius: 10px; padding: 12px 14px; font-size: 0.875rem; margin-top: var(--space-md); }
+    .plan-success { text-align: center; padding: var(--space-xl) var(--space-md); }
+    .plan-success-icon { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg,#0f766e,#14b8a6); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); color: #fff; }
+    .plan-success h2 { color: var(--color-ink); margin-bottom: 8px; }
+    .plan-success p { color: var(--color-text); line-height: 1.7; max-width: 440px; margin: 0 auto; }
+    .req { color: #dc2626; }
+    .founding-box { border: 1.5px solid rgba(15,118,110,0.35); background: rgba(15,118,110,0.04); border-radius: 12px; padding: 14px 16px; margin-top: var(--space-lg); }
+    .founding-box label { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 0.9375rem; color: var(--color-ink); font-weight: 600; margin: 0; }
+    .founding-box input[type="checkbox"] { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--color-primary); flex-shrink: 0; }
+    .founding-box .founding-detail { font-size: 0.8125rem; color: var(--color-text); font-weight: 400; line-height: 1.6; margin: 6px 0 0 28px; }
+    .founding-box.disabled { opacity: 0.55; }
+    .founding-note { display: none; margin-top: 14px; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 10px; padding: 12px 14px; font-size: 0.9375rem; color: #065f46; line-height: 1.6; }
+    .founding-note.warn { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="/" class="logo" aria-label="Roami Travel Home"><span style="display:inline-flex;align-items:center;gap:8px;"><svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1.6"/><path d="M16 0.5 L17.6 4.2 L14.4 4.2 Z" fill="currentColor"/><path fill="currentColor" d="M10.2 8.2h6.6c2.5 0 4.1 1.5 4.1 3.6 0 1.7-1.0 3.0-2.6 3.4L22.4 24h-3.3l-4.1-9.1H12.6V24h-2.4V8.2zm2.4 2.2v5.8h3.8c1.4 0 2.1-.85 2.1-1.9 0-1.05-.7-1.9-2.1-1.9h-3.8z"/></svg><span>Roami Travel</span></span></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/starter-kit/">Starter Kit</a></li>
+            <li><a href="mailto:hello@roamitravel.com">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="plan-wrap">
+      <div class="plan-hero">
+        <span class="plan-badge">Step 2 of your order · ~2–3 minutes</span>
+        <h1>Tell us about your trip</h1>
+        <p>Answer a few questions so our Shenzhen team can build your day-by-day itinerary. We deliver within <strong>24 hours</strong> of receiving this form, and <strong>1 round of revisions</strong> is included.</p>
+      </div>
+
+      <div class="plan-card" id="plan-card">
+        <form id="itinerary-form" novalidate>
+          <h2 class="plan-section-title">1 · Contact &amp; order</h2>
+          <div class="plan-field">
+            <label for="email">Email <span class="req">*</span><span class="hint">Use the same email you paid with — your itinerary will be delivered here.</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <div class="plan-row">
+            <div class="plan-field">
+              <label for="orderId">Creem Order ID <span class="hint">(optional)</span><span class="hint">From your payment receipt — helps us match your order faster.</span></label>
+              <input type="text" id="orderId" name="orderId" placeholder="e.g. ord_…">
+            </div>
+            <div class="plan-field">
+              <label for="product">Which product did you buy?</label>
+              <select id="product" name="product">
+                <option value="personalized">Personalized Itinerary — $19</option>
+                <option value="companion">Shenzhen Companion — $49</option>
+                <option value="unknown">Not sure / haven't paid yet</option>
+              </select>
+            </div>
+          </div>
+
+          <h2 class="plan-section-title">2 · Dates &amp; arrival</h2>
+          <div class="plan-row">
+            <div class="plan-field">
+              <label for="dateStart">First day in Shenzhen <span class="req">*</span></label>
+              <input type="date" id="dateStart" name="dateStart" required>
+            </div>
+            <div class="plan-field">
+              <label for="dateEnd">Last day in Shenzhen <span class="req">*</span></label>
+              <input type="date" id="dateEnd" name="dateEnd" required>
+            </div>
+          </div>
+          <div class="plan-row">
+            <div class="plan-field">
+              <label for="arrival">Arrival time <span class="hint">Flight/train + arrival time + where (airport/border), e.g. "CA1234, lands SZX 14:30"</span></label>
+              <input type="text" id="arrival" name="arrival" placeholder="Flight/train + time + entry point">
+            </div>
+            <div class="plan-field">
+              <label for="departure">Departure time <span class="hint">So we know how much of your last day is usable.</span></label>
+              <input type="text" id="departure" name="departure" placeholder="Flight/train + time + exit point">
+            </div>
+          </div>
+          <div class="plan-field">
+            <label for="hotel">Hotel name / area <span class="req">*</span><span class="hint">We plan routes around where you sleep. Not booked yet? Tell us the area you're considering.</span></label>
+            <input type="text" id="hotel" name="hotel" placeholder="e.g. Futian near Civic Center / hotel name" required>
+          </div>
+
+          <h2 class="plan-section-title">3 · Your group</h2>
+          <div class="plan-row">
+            <div class="plan-field">
+              <label for="groupSize">How many people? <span class="req">*</span></label>
+              <input type="number" id="groupSize" name="groupSize" min="1" max="20" value="2" required>
+            </div>
+            <div class="plan-field">
+              <label for="groupType">Who's traveling? <span class="req">*</span></label>
+              <select id="groupType" name="groupType" required>
+                <option value="solo">Solo</option>
+                <option value="couple" selected>Couple</option>
+                <option value="family-kids">Family with kids</option>
+                <option value="elderly">With elderly travelers</option>
+                <option value="friends">Friends</option>
+                <option value="business">Business trip</option>
+              </select>
+            </div>
+          </div>
+          <div class="plan-field">
+            <label for="mobility">Mobility / accessibility notes<span class="hint">Strollers, wheelchairs, limited walking, kids' nap times — anything that affects pacing.</span></label>
+            <textarea id="mobility" name="mobility" rows="2" placeholder="e.g. one traveler can't walk more than ~2 km at a time"></textarea>
+          </div>
+
+          <h2 class="plan-section-title">4 · Preferences</h2>
+          <div class="plan-field">
+            <label>What are you into? <span class="hint">Pick all that apply.</span></label>
+            <div class="plan-chips" role="group" aria-label="Interests">
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Food & dining"><span>Food &amp; dining</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Culture & history"><span>Culture &amp; history</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Art & design"><span>Art &amp; design</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Shopping & markets"><span>Shopping &amp; markets</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Tech & gadgets"><span>Tech &amp; gadgets</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Nature & parks"><span>Nature &amp; parks</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Nightlife"><span>Nightlife</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Photography"><span>Photography</span></label>
+              <label class="plan-chip"><input type="checkbox" name="interests" value="Family activities"><span>Family activities</span></label>
+            </div>
+          </div>
+          <div class="plan-row">
+            <div class="plan-field">
+              <label for="budget">Budget level <span class="hint">Per person per day, excl. hotel &amp; transport</span></label>
+              <select id="budget" name="budget">
+                <option value="budget">Budget (under ¥200)</option>
+                <option value="moderate" selected>Moderate (¥200–500)</option>
+                <option value="premium">Premium (¥500+)</option>
+              </select>
+            </div>
+            <div class="plan-field">
+              <label for="pace">Pace</label>
+              <select id="pace" name="pace">
+                <option value="relaxed" selected>Relaxed — fewer stops, more lingering</option>
+                <option value="packed">Packed — see as much as possible</option>
+              </select>
+            </div>
+          </div>
+          <div class="plan-field">
+            <label>Dietary needs <span class="hint">Pick all that apply — we'll only recommend restaurants that fit.</span></label>
+            <div class="plan-chips" role="group" aria-label="Dietary needs">
+              <label class="plan-chip"><input type="checkbox" name="dietary" value="halal"><span>Halal</span></label>
+              <label class="plan-chip"><input type="checkbox" name="dietary" value="vegetarian"><span>Vegetarian</span></label>
+              <label class="plan-chip"><input type="checkbox" name="dietary" value="vegan"><span>Vegan</span></label>
+              <label class="plan-chip"><input type="checkbox" name="dietary" value="allergies"><span>Allergies</span></label>
+              <label class="plan-chip"><input type="checkbox" name="dietary" value="none" id="diet-none"><span>No restrictions</span></label>
+            </div>
+          </div>
+          <div class="plan-field">
+            <label for="dietaryNotes">Dietary details<span class="hint">If you selected allergies or anything else, tell us specifics (e.g. "peanut allergy — severe").</span></label>
+            <textarea id="dietaryNotes" name="dietaryNotes" rows="2" placeholder="Allergy details or other food requirements"></textarea>
+          </div>
+          <div class="plan-field">
+            <label for="mustSee">Must-see spots or wishes<span class="hint">Anything you definitely want to do — a specific place, dish, or experience. We'll build around it.</span></label>
+            <textarea id="mustSee" name="mustSee" rows="3" placeholder="e.g. Huaqiangbei electronics market, authentic hotpot, skyline photos at sunset"></textarea>
+          </div>
+
+          <div class="founding-box" id="founding-box">
+            <label><input type="checkbox" id="foundingProgram" name="foundingProgram" value="true"><span>Join the Founding Customer Program — get 50% back after your honest review</span></label>
+            <p class="founding-detail">First 10 customers only (Personalized $19 / Companion $49). You pay full price today; after we deliver your itinerary, we email you a short feedback form. Leave an honest review — <strong>any rating, criticism welcome</strong> — and we refund 50% to your original payment method within 48 hours. One claim per email. We verify your payment before the refund.</p>
+          </div>
+
+          <div class="plan-error" id="plan-error" role="alert"></div>
+          <button type="submit" class="plan-submit" id="plan-submit">Submit my trip details →</button>
+          <p class="plan-note">We reply from <a href="mailto:hello@roamitravel.com">hello@roamitravel.com</a> within 24 hours with your live itinerary link. 1 revision included. Questions? Just email us.</p>
+        </form>
+
+        <div class="plan-success" id="plan-success" style="display:none;">
+          <div class="plan-success-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h2>Got it — we're on it!</h2>
+          <p>Your trip details are with our Shenzhen team. We'll email your <strong>live day-by-day itinerary within 24 hours</strong>, and you can request <strong>one round of revisions</strong> after that.</p>
+          <p style="margin-top:12px;">While you wait, browse a <a href="/i/sample-itinerary/">real 2-day sample itinerary →</a></p>
+          <p style="margin-top:12px;font-size:0.875rem;color:var(--color-text-light);">Need to add something? Email <a href="mailto:hello@roamitravel.com">hello@roamitravel.com</a> from the same address.</p>
+          <div class="founding-note" id="founding-note"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <ul class="footer-links">
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Service</a></li>
+          <li><a href="/starter-kit/">Free Starter Kit</a></li>
+        </ul>
+        <p class="footer-copyright">&copy; 2026 Roami Travel. All rights reserved. | <a href="mailto:hello@roamitravel.com" style="color:#94a3b8;">hello@roamitravel.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/scripts/main.js"></script>
+  <script>
+    (function() {
+      // Prefill from query params (thank-you page links here with ?email=…&product=…)
+      var params = new URLSearchParams(window.location.search);
+      var emailParam = params.get('email');
+      if (emailParam) document.getElementById('email').value = emailParam;
+      var productParam = params.get('product');
+      if (productParam && ['personalized','companion','unknown'].indexOf(productParam) >= 0) {
+        document.getElementById('product').value = productParam;
+      }
+      var orderParam = params.get('order');
+      if (orderParam) document.getElementById('orderId').value = orderParam;
+
+      // Founding program: only for paid $19/$49 products; disable for 'unknown'
+      var foundingBox = document.getElementById('founding-box');
+      var foundingCheck = document.getElementById('foundingProgram');
+      var productSelect = document.getElementById('product');
+      function syncFounding() {
+        var eligible = productSelect.value === 'personalized' || productSelect.value === 'companion';
+        foundingCheck.disabled = !eligible;
+        if (!eligible) foundingCheck.checked = false;
+        foundingBox.classList.toggle('disabled', !eligible);
+      }
+      productSelect.addEventListener('change', syncFounding);
+      syncFounding();
+
+      // "No restrictions" is mutually exclusive with other dietary options
+      var dietNone = document.getElementById('diet-none');
+      var dietBoxes = document.querySelectorAll('input[name="dietary"]');
+      dietBoxes.forEach(function(box) {
+        box.addEventListener('change', function() {
+          if (box === dietNone && box.checked) {
+            dietBoxes.forEach(function(b) { if (b !== dietNone) b.checked = false; });
+          } else if (box.checked) {
+            dietNone.checked = false;
+          }
+        });
+      });
+
+      var form = document.getElementById('itinerary-form');
+      var errorBox = document.getElementById('plan-error');
+
+      function showError(msg) {
+        errorBox.textContent = msg;
+        errorBox.style.display = 'block';
+        errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        errorBox.style.display = 'none';
+
+        var email = document.getElementById('email').value.trim();
+        var dateStart = document.getElementById('dateStart').value;
+        var dateEnd = document.getElementById('dateEnd').value;
+        var hotel = document.getElementById('hotel').value.trim();
+        var groupSize = parseInt(document.getElementById('groupSize').value, 10);
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError('Please enter a valid email address.'); return; }
+        if (!dateStart || !dateEnd) { showError('Please select your first and last day in Shenzhen.'); return; }
+        if (dateEnd < dateStart) { showError('Your last day can\'t be before your first day.'); return; }
+        if (!hotel) { showError('Please tell us your hotel name or area — we plan routes around it.'); return; }
+        if (!groupSize || groupSize < 1) { showError('Please enter how many people are traveling.'); return; }
+
+        function checkedValues(name) {
+          return Array.prototype.slice.call(document.querySelectorAll('input[name="' + name + '"]:checked')).map(function(b) { return b.value; });
+        }
+
+        var payload = {
+          email: email,
+          orderId: document.getElementById('orderId').value.trim(),
+          product: document.getElementById('product').value,
+          dateStart: dateStart,
+          dateEnd: dateEnd,
+          arrival: document.getElementById('arrival').value.trim(),
+          departure: document.getElementById('departure').value.trim(),
+          hotel: hotel,
+          groupSize: groupSize,
+          groupType: document.getElementById('groupType').value,
+          mobility: document.getElementById('mobility').value.trim(),
+          interests: checkedValues('interests'),
+          budget: document.getElementById('budget').value,
+          pace: document.getElementById('pace').value,
+          dietary: checkedValues('dietary'),
+          dietaryNotes: document.getElementById('dietaryNotes').value.trim(),
+          mustSee: document.getElementById('mustSee').value.trim(),
+          foundingProgram: foundingCheck.checked
+        };
+
+        var btn = document.getElementById('plan-submit');
+        btn.disabled = true;
+        btn.textContent = 'Sending…';
+
+        try {
+          var response = await fetch('/api/submit-itinerary-request', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          var data = await response.json();
+          if (response.ok && data.success) {
+            form.style.display = 'none';
+            document.getElementById('plan-success').style.display = 'block';
+            if (payload.foundingProgram && data.founding) {
+              var note = document.getElementById('founding-note');
+              if (data.founding === 'joined') {
+                note.innerHTML = '<strong>You\'re in the Founding Customer Program \ud83c\udf89</strong> After delivery we\'ll email your feedback link. Leave an honest review (any rating) and we\'ll refund <strong>50%</strong> to your original payment method within 48 hours.';
+              } else if (data.founding === 'duplicate') {
+                note.className = 'founding-note warn';
+                note.innerHTML = 'Heads-up: this email already has a Founding Customer claim, so no new slot was created (one claim per customer). Your itinerary order is unaffected.';
+              } else if (data.founding === 'full') {
+                note.className = 'founding-note warn';
+                note.innerHTML = 'Heads-up: all 10 Founding Customer slots have been claimed, so we couldn\'t add you to the 50%-back program. Your itinerary order is unaffected \u2014 sorry!';
+              } else {
+                note.className = 'founding-note warn';
+                note.innerHTML = 'We couldn\'t register your Founding Customer claim automatically. Email <a href="mailto:hello@roamitravel.com">hello@roamitravel.com</a> from this address and we\'ll sort it out manually.';
+              }
+              note.style.display = 'block';
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else {
+            throw new Error(data.error || 'Submission failed');
+          }
+        } catch (err) {
+          console.error('Itinerary form error:', err);
+          showError('Sorry, something went wrong sending your details. Please try again, or email us directly at hello@roamitravel.com — we\'ll take it from there.');
+          btn.disabled = false;
+          btn.textContent = 'Submit my trip details →';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

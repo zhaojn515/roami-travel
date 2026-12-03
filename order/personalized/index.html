@@ -101,15 +101,19 @@
           </div>
           <div class="kit-feature">
             <h3 class="feature-title">✓ Live Itinerary (Not a PDF)</h3>
-            <p class="feature-description">Mobile-optimized web page with one-tap navigation, copy-paste Chinese addresses for drivers, and real-time updates. Works offline.</p>
+            <p class="feature-description">Mobile-optimized web page with one-tap navigation, copy-paste Chinese addresses for drivers, and a full-screen "Show Driver" mode. Bookmark it on your phone — it stays available throughout your trip.</p>
           </div>
           <div class="kit-feature">
             <h3 class="feature-title">✓ Delivery Within 24 Hours</h3>
-            <p class="feature-description">We aim to deliver your itinerary within 24 hours of receiving your travel details.</p>
+            <p class="feature-description">We deliver your itinerary within 24 hours of receiving your trip questionnaire (a 2–3 minute form you fill right after payment). Miss the deadline? Full refund.</p>
           </div>
           <div class="kit-feature">
             <h3 class="feature-title">✓ 1 Revision Included</h3>
             <p class="feature-description">Not quite right? Request one round of changes and we'll adjust your plan at no extra cost.</p>
+          </div>
+          <div class="kit-feature">
+            <h3 class="feature-title">✓ Emergency Contacts &amp; In-Trip Help Entry</h3>
+            <p class="feature-description">Your itinerary includes tap-to-call emergency numbers (police, ambulance, fire) and useful Chinese phrases you can show on screen. For live answers while you travel — translations, bookings, "where do I eat tonight?" — upgrade to <a href="/order/companion/">Shenzhen Companion ($49)</a>, which adds 3 days of real-time WeChat support.</p>
           </div>
         </div>
       </div>
@@ -122,7 +126,7 @@
         <h2 class="section-title">See what your itinerary looks like</h2>
         <p style="color:var(--color-text);max-width:600px;margin:0 auto var(--space-lg);font-size:1.0625rem;">This is the actual format you'll receive — a mobile-optimized live page with real-time navigation, Chinese addresses for drivers, and curated local tips.</p>
 
-        <!-- Sample Day Card -->
+        <!-- Sample Day Card (mirrors the real sample at /i/sample-itinerary/) -->
         <div style="max-width:420px;margin:0 auto var(--space-md);background:#fff;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.12),0 4px 12px rgba(0,0,0,0.06);overflow:hidden;">
           <!-- Phone Status Bar -->
           <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 20px;font-size:0.75rem;font-weight:600;color:#333;">
@@ -139,44 +143,89 @@
             <div style="display:flex;gap:16px;padding:12px 0;border-bottom:1px solid #f0f0f0;">
               <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">09:00</div>
               <div style="text-align:left;">
-                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a3 3 0 1 1 0 6h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg> Breakfast at Oct Coffee</div>
-                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Nanshan · Specialty pour-over · ¥35</div>
+                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a3 3 0 1 1 0 6h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg> Breakfast near your hotel</div>
+                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Futian · local bakery café · ~¥25</div>
               </div>
             </div>
             <div style="display:flex;gap:16px;padding:12px 0;border-bottom:1px solid #f0f0f0;">
               <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">10:30</div>
               <div style="text-align:left;">
-                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> OCAT Contemporary Art</div>
-                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Free entry · 1.5h recommended</div>
+                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Shenzhen Civic Center</div>
+                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Futian · iconic "phoenix roof" · free plaza</div>
               </div>
             </div>
             <div style="display:flex;gap:16px;padding:12px 0;border-bottom:1px solid #f0f0f0;">
-              <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">12:30</div>
+              <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">12:45</div>
               <div style="text-align:left;">
-                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a3 3 0 1 1 0 6h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg> Lunch: Hakkabun</div>
-                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Hakka cuisine · English menu · ¥60</div>
+                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a3 3 0 1 1 0 6h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg> Shenzhen Museum</div>
+                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Bilingual exhibits · free entry · closed Mon</div>
               </div>
             </div>
             <div style="display:flex;gap:16px;padding:12px 0;border-bottom:1px solid #f0f0f0;">
-              <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">14:00</div>
+              <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">15:00</div>
               <div style="text-align:left;">
-                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20h5v-2a3 3 0 0 0-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 0 1 5.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 0 1 9.288 0M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg> OCT Loft Creative Park</div>
-                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Art galleries + cafes · Free entry</div>
+                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20h5v-2a3 3 0 0 0-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 0 1 5.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 0 1 9.288 0M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg> Lunch at Central Book City</div>
+                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">gaga鲜语 · Western-style · ~¥91/person</div>
               </div>
             </div>
             <div style="display:flex;gap:16px;padding:12px 0;">
-              <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">19:00</div>
+              <div style="font-size:0.8125rem;font-weight:700;color:var(--color-primary);min-width:44px;padding-top:2px;">18:30</div>
               <div style="text-align:left;">
-                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a3 3 0 1 1 0 6h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg> Dinner: Beef Hotpot</div>
-                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Chaoshan style · Photo menu available</div>
+                <div style="font-weight:600;font-size:0.9375rem;color:#0b1220;display:flex;align-items:center;gap:0.4em;"><svg class="itinerary-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a3 3 0 1 1 0 6h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg> Lianhua Hill summit</div>
+                <div style="font-size:0.8125rem;color:#64748b;margin-top:2px;">Best CBD skyline panorama · free</div>
               </div>
             </div>
           </div>
           <!-- Bottom Bar -->
-          <div style="background:#f8fafc;padding:12px 20px;text-align:center;font-size:0.75rem;color:#94a3b8;">Swipe for Day 2 →</div>
+          <div style="background:#f8fafc;padding:12px 20px;text-align:center;font-size:0.75rem;color:#94a3b8;">The live sample also includes Day 2 →</div>
         </div>
 
-        <a href="/i/demo-alex/" class="btn btn-primary" style="margin-top:var(--space-md);">View a live sample itinerary →</a>
+        <a href="/i/sample-itinerary/" class="btn btn-primary" style="margin-top:var(--space-md);">View a live sample itinerary →</a>
+      </div>
+    </section>
+
+    <!-- Who plans your trip -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Who plans your trip</h2>
+        <div style="max-width:720px;margin:0 auto;color:var(--color-text);line-height:1.7;">
+          <p style="margin-bottom:var(--space-sm);">Your itinerary is built by our small team <strong>based in Shenzhen</strong> — not a distant call center. We plan routes from our own POI database: <strong>51 locations cross-checked with Amap (Gaode Maps) data</strong>, including walking distances measured via Amap's routing API. The database snapshot used for planning was last verified on <strong>October 16, 2026</strong>.</p>
+          <p>For your specific plan, we re-check opening hours, ticket prices, and reservation rules for the spots we include before delivery. If a place has closed or changed since our snapshot, we swap in a verified alternative — and tell you why.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founding Customer Program (real mechanism — no fabricated testimonials) -->
+    <section class="section section-alt" id="founding">
+      <div class="container">
+        <div style="max-width:720px;margin:0 auto;background:#fff;border:1.5px solid rgba(15,118,110,0.35);border-radius:16px;padding:var(--space-lg);">
+          <div style="text-align:center;">
+            <div style="display:inline-block;background:rgba(15,118,110,0.08);color:var(--color-primary);font-size:0.8125rem;font-weight:700;padding:4px 14px;border-radius:20px;margin-bottom:12px;">First 10 customers only</div>
+            <h2 style="color:var(--color-ink);font-size:1.375rem;margin-bottom:8px;">Founding Customer Program: pay $19 now, get $9.50 back after your honest review</h2>
+            <p style="color:var(--color-text);line-height:1.7;margin-bottom:var(--space-md);">We just launched, so we don't have testimonials yet — and we'd rather earn your trust than fake it. Our first 10 customers get <strong>50% of their payment back</strong> in exchange for honest feedback. Full price now, half back after your review. Criticism welcome: <strong>any rating qualifies</strong>.</p>
+          </div>
+          <h3 style="font-size:1rem;color:var(--color-ink);margin-bottom:8px;">How it works</h3>
+          <ol style="color:var(--color-text);line-height:1.7;padding-left:20px;margin:0 0 var(--space-md);">
+            <li style="margin-bottom:6px;"><strong>Order at full price ($19)</strong> and tick “Join the Founding Customer Program” on the trip questionnaire right after payment.</li>
+            <li style="margin-bottom:6px;"><strong>Get your itinerary within 24h</strong> of the questionnaire, use it, then fill the short feedback form we email you after delivery (please review within 14 days of delivery).</li>
+            <li><strong>Get 50% back.</strong> We verify your order and refund $9.50 to your original payment method <strong>within 48 hours of your review</strong> (bank posting can take a few extra days).</li>
+          </ol>
+          <p style="font-size:0.8125rem;color:var(--color-text-light);line-height:1.6;margin-bottom:var(--space-md);">Limited to the first 10 founding customers across Personalized ($19) and Companion ($49) · one claim per email · we manually verify every payment before refunding · if all slots are taken, the questionnaire will tell you honestly. The $5 Playbook is not part of the program.</p>
+          <div style="text-align:center;">
+            <a href="#order" class="btn btn-primary">Order now &amp; tick the box →</a>
+            <p style="font-size:0.875rem;color:var(--color-text-light);margin-top:var(--space-sm);">Meanwhile, judge us by the work: <a href="/i/sample-itinerary/">see a real 2-day sample itinerary →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What early customers say (renders ONLY real permission-approved reviews from /data/reviews.json) -->
+    <section class="section" id="reviews">
+      <div class="container" style="text-align:center;">
+        <h2 class="section-title">What early customers say</h2>
+        <div id="reviews-list" style="max-width:640px;margin:0 auto;">
+          <p style="color:var(--color-text);line-height:1.7;">Reviews coming soon — we only publish real, permission-approved reviews from founding customers.</p>
+        </div>
       </div>
     </section>
 
@@ -194,7 +243,7 @@
     <section class="section" id="order">
       <div class="container" style="text-align:center;">
         <h2 class="section-title">Ready to Order?</h2>
-        <p style="margin-bottom:var(--space-lg);color:var(--color-text);max-width:600px;margin-left:auto;margin-right:auto;">After payment, you'll receive a form to share your travel details. Our team will craft your custom itinerary and deliver it to your inbox.</p>
+        <p style="margin-bottom:var(--space-lg);color:var(--color-text);max-width:600px;margin-left:auto;margin-right:auto;">After payment, you'll land on a page with a direct link to our <strong>2–3 minute trip questionnaire</strong> — no waiting for an email. Fill it in, and our team delivers your custom itinerary to your inbox within 24 hours.</p>
         <a href="https://www.creem.io/payment/prod_HZmCamFXaG2nfzWVVBBB7" class="btn btn-primary" style="font-size:1.125rem;padding:1rem 2.5rem;" data-track="personalized" id="creem-personalized">Order Now</a>
         <p style="margin-top:var(--space-sm);font-size:0.875rem;color:var(--color-text-light);">Payment processed securely via Creem. Credit/debit cards accepted.</p>
       </div>
@@ -207,7 +256,7 @@
         <div class="faq-list">
           <div class="faq-item">
             <div class="faq-question"><span>What information do you need from me?</span><span>+</span></div>
-            <div class="faq-answer"><p>After payment, you'll receive a form asking for your travel dates, interests (food, culture, shopping, nature, etc.), budget level, mobility considerations, and any must-see spots. The more detail, the better your plan.</p></div>
+            <div class="faq-answer"><p>Right after payment you'll get a link to our trip questionnaire (2–3 minutes). It asks for your travel dates, arrival/departure times, group size and type (kids? elderly?), hotel location, interests, budget level, pace, dietary needs (halal/vegetarian/allergies), mobility considerations, and any must-see spots. The more detail, the better your plan. <a href="/plan/">Preview the questionnaire</a>.</p></div>
           </div>
           <div class="faq-item">
             <div class="faq-question"><span>How many POIs will be included?</span><span>+</span></div>
@@ -216,6 +265,14 @@
           <div class="faq-item">
             <div class="faq-question"><span>What if I need changes?</span><span>+</span></div>
             <div class="faq-answer"><p>Your plan includes 1 revision. Reply to your delivery email with the changes you'd like and we'll update your itinerary. Additional revisions can be arranged.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question"><span>Can I ask questions during my trip?</span><span>+</span></div>
+            <div class="faq-answer"><p>The $19 Personalized plan covers planning, delivery, and one revision round — plus emergency contacts and Chinese phrases built into your itinerary page. For live in-trip help (translations, bookings, real-time answers), the <a href="/order/companion/">$49 Companion</a> adds 3 days of WeChat concierge support with a 30-minute response guarantee (8am–10pm China time).</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question"><span>How does the Founding Customer 50%-back program work?</span><span>+</span></div>
+            <div class="faq-answer"><p>You pay the full $19 at checkout (our payment links have fixed prices — no discount codes). Tick the founding-program box on the post-payment questionnaire, and after we deliver your itinerary we'll email you a short feedback form. Leave an honest review — any rating, we want the criticism too — and we refund $9.50 to your original payment method within 48 hours of receiving it. Limited to the first 10 customers across the $19 and $49 plans, one claim per email, and we verify every payment manually before refunding. Please submit your review within 14 days of delivery. If you'd rather we didn't quote your review publicly, just say so on the form — the refund is identical either way.</p></div>
           </div>
           <div class="faq-item">
             <div class="faq-question"><span>What payment methods do you accept?</span><span>+</span></div>
@@ -235,11 +292,12 @@
           <li><a href="/about/">About Us</a></li>
           <li><a href="/starter-kit/">Free Starter Kit</a></li>
         </ul>
-        <p class="footer-copyright">&copy; 2025 Roami Travel. All rights reserved. | <a href="mailto:hello@roamitravel.com" style="color:#94a3b8;">hello@roamitravel.com</a></p>
+        <p class="footer-copyright">&copy; 2026 Roami Travel. All rights reserved. | <a href="mailto:hello@roamitravel.com" style="color:#94a3b8;">hello@roamitravel.com</a></p>
       </div>
     </div>
   </footer>
 
   <script src="/scripts/main.js"></script>
+  <script src="/scripts/reviews.js"></script>
 </body>
 </html>

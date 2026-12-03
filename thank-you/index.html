@@ -277,7 +277,7 @@
         autoDownload: true,
         trackKey: 'starterKit',
         cards: [
-          { icon: '<svg class="si" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>', name: 'Shenzhen Playbook', desc: '12 walking routes, 51 POIs with verified hours, interactive maps, PWA offline mode.', link: 'https://playbook.roamitravel.com/sample/', hot: true },
+          { icon: '<svg class="si" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>', name: 'Shenzhen Playbook', desc: '12 walking routes with verified hours and interactive maps.', link: 'https://playbook.roamitravel.com/sample/', hot: true },
           { icon: '<svg class="si" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>', name: 'Personalized Itinerary', desc: 'A personal 1-3 day plan built around your dates, interests, and travel pace.', link: '/order/personalized/' }
         ]
       },
@@ -298,34 +298,40 @@
       'personalized': {
         emoji: '<svg class="si" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
         name: 'Custom Itinerary',
-        tagline: 'We\'ve received your order!',
+        tagline: 'Payment received — one quick step left!',
         delivery: null,
         download: null,
         autoDownload: false,
         trackKey: 'personalized',
         steps: [
-          'Check your email for our travel details form',
-          'Fill in your dates, interests, and preferences',
-          'We\'ll craft and deliver your plan within 24 hours'
+          '<strong>Tell us about your trip</strong> — tap the button below to fill our 2–3 minute questionnaire (dates, group, hotel, interests, dietary needs)',
+          'We build your day-by-day plan and deliver your live itinerary to your email <strong>within 24 hours</strong> of receiving the form',
+          'Review it and reply with changes — <strong>1 round of revisions</strong> is included'
         ],
+        cta: { label: 'Tell us about your trip →', link: '/plan/' },
+        ctaHint: 'Takes 2–3 minutes · your itinerary is delivered within 24h of submitting',
+        foundingNote: '<strong>Founding Customer Program:</strong> tick the box on the questionnaire to claim one of the first 10 slots. After delivery we\'ll email your feedback link — leave an honest review (any rating) and get <strong>50% back within 48 hours</strong>. Already ticked it? You\'re in — watch your inbox after delivery.',
         cards: [
-          { icon: '<svg class="si" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>', name: 'Shenzhen Playbook', desc: 'Explore 12 walking routes and 51 verified POIs while waiting for your plan.', link: 'https://playbook.roamitravel.com/sample/', hot: true },
+          { icon: '<svg class="si" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>', name: 'Shenzhen Playbook', desc: 'Explore 12 walking routes while waiting for your plan.', link: 'https://playbook.roamitravel.com/sample/', hot: true },
           { icon: '<svg class="si" viewBox="0 0 24 24"><path d="M6 20h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-4l-2-2H8l-2 2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/><line x1="9" y1="12" x2="15" y2="12"/></svg>', name: 'Shenzhen Companion', desc: '3-day live WeChat concierge with photo rescue, booking help, and instant answers.', link: '/order/companion/' }
         ]
       },
       'companion': {
         emoji: '<svg class="si" viewBox="0 0 24 24"><path d="M6 20h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-4l-2-2H8l-2 2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/><line x1="9" y1="12" x2="15" y2="12"/></svg>',
         name: 'Shenzhen Companion',
-        tagline: 'We\'ve received your order!',
+        tagline: 'Payment received — one quick step left!',
         delivery: null,
         download: null,
         autoDownload: false,
         trackKey: 'companion',
         steps: [
-          'Check your email for our detailed preferences form',
-          'Tell us your dates, interests, and any special requests',
-          'We\'ll deliver your full itinerary within 24 hours'
+          '<strong>Tell us about your trip</strong> — tap the button below to fill our 2–3 minute questionnaire (dates, group, hotel, interests, dietary needs)',
+          'We deliver your custom itinerary to your email <strong>within 24 hours</strong> of receiving the form, together with your WeChat concierge contact',
+          'During your 3 support days, message us anytime (8am–10pm China time) — we respond within 30 minutes'
         ],
+        cta: { label: 'Tell us about your trip →', link: '/plan/' },
+        ctaHint: 'Takes 2–3 minutes · covers both your itinerary and concierge setup',
+        foundingNote: '<strong>Founding Customer Program:</strong> tick the box on the questionnaire to claim one of the first 10 slots. After delivery we\'ll email your feedback link — leave an honest review (any rating) and get <strong>50% back within 48 hours</strong>. Already ticked it? You\'re in — watch your inbox after delivery.',
         cards: [
           { icon: '<svg class="si" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>', name: 'Shenzhen Playbook', desc: 'Explore 12 walking routes while our team builds your Companion plan.', link: 'https://playbook.roamitravel.com/sample/', hot: true },
           { icon: '<svg class="si" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>', name: 'Personalized Itinerary', desc: 'Know a travel companion? Give them their own custom plan.', link: '/order/personalized/' }
@@ -348,9 +354,22 @@
         orderBody = `<p>${p.delivery}</p>`;
       }
 
-      // Download / Access
+      // Download / Access / Questionnaire CTA
       let dlHtml = '';
-      if (p.download) {
+      if (p.cta) {
+        const ctaParams = new URLSearchParams();
+        ctaParams.set('product', key);
+        const emailParam = params.get('email');
+        if (emailParam) ctaParams.set('email', emailParam);
+        const orderParam = params.get('order') || params.get('order_id');
+        if (orderParam) ctaParams.set('order', orderParam);
+        const ctaHref = p.cta.link + '?' + ctaParams.toString();
+        dlHtml = `
+          <div class="ty-download">
+            <a href="${ctaHref}" class="ty-dl-btn"><svg class="si" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg> ${p.cta.label}</a>
+            <p class="ty-dl-hint">${p.ctaHint || ''}</p>
+          </div>`;
+      } else if (p.download) {
         dlHtml = `
           <div class="ty-download">
             <a href="${p.download}" class="ty-dl-btn" data-track="${p.trackKey}"><svg class="si" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> ${p.downloadLabel}</a>
@@ -390,6 +409,8 @@
           </div>
 
           ${dlHtml}
+
+          ${p.foundingNote ? `<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;padding:14px 16px;margin-bottom:var(--space-lg);text-align:left;font-size:0.875rem;color:#065f46;line-height:1.6;">${p.foundingNote}</div>` : ''}
 
           <div class="ty-upgrade">
             <div class="ty-upgrade-title"><svg class="si" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg> Level Up Your Trip</div>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Founding Customer Feedback — Roami Travel</title>
+  <meta name="description" content="Leave your honest review of your Roami itinerary and get 50% of your payment back. Founding Customer Program.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="/styles/main.css">
+  <style>
+    .plan-wrap { max-width: 640px; margin: 0 auto; padding: var(--space-lg) var(--space-md) var(--space-xl); }
+    .plan-hero { text-align: center; margin-bottom: var(--space-lg); }
+    .plan-hero h1 { font-size: 1.75rem; color: var(--color-ink); margin-bottom: 8px; }
+    .plan-hero p { color: var(--color-text); line-height: 1.6; }
+    .plan-badge { display: inline-block; background: rgba(15,118,110,0.08); color: var(--color-primary); font-size: 0.8125rem; font-weight: 700; padding: 4px 14px; border-radius: 20px; margin-bottom: 12px; }
+    .plan-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: var(--space-lg); box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .plan-field { margin-bottom: var(--space-md); }
+    .plan-field label { display: block; font-size: 0.9375rem; font-weight: 600; color: var(--color-ink); margin-bottom: 6px; }
+    .plan-field .hint { font-size: 0.8125rem; color: var(--color-text-light); font-weight: 400; margin-top: 2px; display: block; }
+    .plan-field input[type="text"], .plan-field input[type="email"], .plan-field textarea {
+      width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 10px;
+      font-size: 1rem; font-family: inherit; color: var(--color-ink); background: #fff;
+    }
+    .plan-field input:focus, .plan-field textarea:focus { outline: 2px solid var(--color-primary); outline-offset: 1px; border-color: var(--color-primary); }
+    .plan-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+    @media (max-width: 520px) { .plan-row { grid-template-columns: 1fr; gap: 0; } }
+    .fb-stars { display: flex; gap: 8px; flex-wrap: wrap; }
+    .fb-star { position: relative; }
+    .fb-star input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+    .fb-star span { display: inline-flex; flex-direction: column; align-items: center; min-width: 52px; padding: 10px 8px; border: 1.5px solid #cbd5e1; border-radius: 12px; font-size: 1.25rem; cursor: pointer; user-select: none; transition: all 0.12s; color: var(--color-text); }
+    .fb-star span small { font-size: 0.6875rem; font-weight: 600; margin-top: 2px; }
+    .fb-star input:checked + span { background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
+    .fb-star input:focus-visible + span { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+    .fb-perm { display: flex; flex-direction: column; gap: 8px; }
+    .fb-perm label { display: flex; align-items: flex-start; gap: 10px; border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 12px 14px; cursor: pointer; font-weight: 500; font-size: 0.9375rem; color: var(--color-text); margin: 0; }
+    .fb-perm input { margin-top: 3px; accent-color: var(--color-primary); }
+    .fb-perm label:has(input:checked) { border-color: var(--color-primary); background: rgba(15,118,110,0.05); }
+    .plan-submit { width: 100%; margin-top: var(--space-lg); padding: 14px; font-size: 1.0625rem; font-weight: 700; border: none; border-radius: 12px; background: linear-gradient(135deg,#0f766e,#14b8a6); color: #fff; cursor: pointer; box-shadow: 0 4px 16px rgba(15,118,110,0.25); }
+    .plan-submit:disabled { opacity: 0.6; cursor: wait; }
+    .plan-note { font-size: 0.8125rem; color: var(--color-text-light); text-align: center; margin-top: var(--space-sm); line-height: 1.6; }
+    .plan-error { display: none; background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; border-radius: 10px; padding: 12px 14px; font-size: 0.875rem; margin-top: var(--space-md); }
+    .fb-how { background: rgba(15,118,110,0.05); border: 1px solid rgba(15,118,110,0.15); border-radius: 12px; padding: 14px 16px; margin-bottom: var(--space-lg); font-size: 0.875rem; color: var(--color-text); line-height: 1.65; }
+    .fb-how strong { color: var(--color-ink); }
+    .plan-success { text-align: center; padding: var(--space-xl) var(--space-md); }
+    .plan-success-icon { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg,#0f766e,#14b8a6); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); color: #fff; }
+    .plan-success h2 { color: var(--color-ink); margin-bottom: 8px; }
+    .plan-success p { color: var(--color-text); line-height: 1.7; max-width: 440px; margin: 0 auto; }
+    .req { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="/" class="logo" aria-label="Roami Travel Home"><span style="display:inline-flex;align-items:center;gap:8px;"><svg viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1.6"/><path d="M16 0.5 L17.6 4.2 L14.4 4.2 Z" fill="currentColor"/><path fill="currentColor" d="M10.2 8.2h6.6c2.5 0 4.1 1.5 4.1 3.6 0 1.7-1.0 3.0-2.6 3.4L22.4 24h-3.3l-4.1-9.1H12.6V24h-2.4V8.2zm2.4 2.2v5.8h3.8c1.4 0 2.1-.85 2.1-1.9 0-1.05-.7-1.9-2.1-1.9h-3.8z"/></svg><span>Roami Travel</span></span></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/starter-kit/">Starter Kit</a></li>
+            <li><a href="mailto:hello@roamitravel.com">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="plan-wrap">
+      <div class="plan-hero">
+        <span class="plan-badge">Founding Customer Program · ~2 minutes</span>
+        <h1>How was your itinerary?</h1>
+        <p>Tell us honestly — the good, the bad, the confusing. <strong>Any rating qualifies</strong> for your 50% refund. Criticism is exactly what we need right now.</p>
+      </div>
+
+      <div class="plan-card" id="fb-card">
+        <div class="fb-how">
+          <strong>How your refund works:</strong> submit this form with the same email you ordered with → we check your order → <strong>50% of your payment goes back to your original payment method within 48 hours</strong> (bank posting may take a few extra days). One review per customer. Your refund does <em>not</em> depend on saying nice things.
+        </div>
+        <form id="feedback-form" novalidate>
+          <div class="plan-row">
+            <div class="plan-field">
+              <label for="email">Email you ordered with <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+            <div class="plan-field">
+              <label for="orderId">Creem Order ID <span class="hint">(optional — from your payment receipt)</span></label>
+              <input type="text" id="orderId" name="orderId" placeholder="e.g. ord_…">
+            </div>
+          </div>
+
+          <div class="plan-field">
+            <label>Overall, how was your Roami experience? <span class="req">*</span></label>
+            <div class="fb-stars" role="radiogroup" aria-label="Rating from 1 to 5">
+              <label class="fb-star"><input type="radio" name="rating" value="1"><span>1<small>Poor</small></span></label>
+              <label class="fb-star"><input type="radio" name="rating" value="2"><span>2<small>Meh</small></span></label>
+              <label class="fb-star"><input type="radio" name="rating" value="3"><span>3<small>OK</small></span></label>
+              <label class="fb-star"><input type="radio" name="rating" value="4"><span>4<small>Good</small></span></label>
+              <label class="fb-star"><input type="radio" name="rating" value="5"><span>5<small>Great</small></span></label>
+            </div>
+          </div>
+
+          <div class="plan-field">
+            <label for="review">Your honest review <span class="req">*</span><span class="hint">What worked? What didn't? Did the itinerary match reality on the ground? A few sentences is plenty (min. 20 characters).</span></label>
+            <textarea id="review" name="review" rows="6" placeholder="e.g. The day-by-day timing was realistic and the Chinese addresses saved us twice with taxi drivers. The museum was closed on Monday though — worth flagging in the plan…" required></textarea>
+          </div>
+
+          <div class="plan-field">
+            <label>May we quote your review on our website? <span class="req">*</span><span class="hint">Your 50% refund is the same either way — this is purely your choice.</span></label>
+            <div class="fb-perm">
+              <label><input type="radio" name="permission" value="yes"><span><strong>Yes</strong> — you may publish my review (quoted as written, with the attribution below).</span></label>
+              <label><input type="radio" name="permission" value="no"><span><strong>No</strong> — keep my feedback private (internal use only).</span></label>
+            </div>
+          </div>
+
+          <div class="plan-field">
+            <label for="attribution">How should we credit you? <span class="hint">(only used if you said yes — e.g. "Sarah, UK", "M. from Germany", or "Anonymous")</span></label>
+            <input type="text" id="attribution" name="attribution" placeholder="First name + country, or Anonymous">
+          </div>
+
+          <div class="plan-error" id="fb-error" role="alert"></div>
+          <button type="submit" class="plan-submit" id="fb-submit">Submit review &amp; claim my 50% back →</button>
+          <p class="plan-note">Refund is issued manually to your original payment method within 48 hours of this form. Questions? <a href="mailto:hello@roamitravel.com">hello@roamitravel.com</a></p>
+        </form>
+
+        <div class="plan-success" id="fb-success" style="display:none;">
+          <div class="plan-success-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h2>Thank you — review received!</h2>
+          <p>Your <strong>50% refund</strong> will be issued to your original payment method <strong>within 48 hours</strong> (your bank may take a few extra days to post it). We'll email you if anything needs checking.</p>
+          <p style="margin-top:12px;font-size:0.875rem;color:var(--color-text-light);">Your feedback genuinely shapes what we build next. Questions? <a href="mailto:hello@roamitravel.com">hello@roamitravel.com</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <ul class="footer-links">
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Service</a></li>
+          <li><a href="/starter-kit/">Free Starter Kit</a></li>
+        </ul>
+        <p class="footer-copyright">&copy; 2026 Roami Travel. All rights reserved. | <a href="mailto:hello@roamitravel.com" style="color:#94a3b8;">hello@roamitravel.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/scripts/main.js"></script>
+  <script>
+    (function() {
+      // Prefill from query params (boss sends /feedback/?email=…&order=… after delivery)
+      var params = new URLSearchParams(window.location.search);
+      var emailParam = params.get('email');
+      if (emailParam) document.getElementById('email').value = emailParam;
+      var orderParam = params.get('order');
+      if (orderParam) document.getElementById('orderId').value = orderParam;
+
+      var form = document.getElementById('feedback-form');
+      var errorBox = document.getElementById('fb-error');
+
+      function showError(msg) {
+        errorBox.textContent = msg;
+        errorBox.style.display = 'block';
+        errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      function radioValue(name) {
+        var el = document.querySelector('input[name="' + name + '"]:checked');
+        return el ? el.value : '';
+      }
+
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        errorBox.style.display = 'none';
+
+        var email = document.getElementById('email').value.trim();
+        var rating = radioValue('rating');
+        var review = document.getElementById('review').value.trim();
+        var permission = radioValue('permission');
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError('Please enter the email you ordered with.'); return; }
+        if (!rating) { showError('Please pick a rating from 1 to 5 — any rating qualifies for the refund.'); return; }
+        if (review.length < 20) { showError('Please write at least a couple of sentences (20+ characters). Honest detail helps us most.'); return; }
+        if (!permission) { showError('Please tell us whether we may quote your review (your refund is the same either way).'); return; }
+
+        var payload = {
+          email: email,
+          orderId: document.getElementById('orderId').value.trim(),
+          rating: rating,
+          review: review,
+          permission: permission,
+          attribution: document.getElementById('attribution').value.trim()
+        };
+
+        var btn = document.getElementById('fb-submit');
+        btn.disabled = true;
+        btn.textContent = 'Sending…';
+
+        try {
+          var response = await fetch('/api/submit-feedback', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          var data = await response.json();
+          if (response.ok && data.success) {
+            form.style.display = 'none';
+            document.querySelector('.fb-how').style.display = 'none';
+            document.getElementById('fb-success').style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else {
+            showError(data.error || 'Submission failed — please try again or email hello@roamitravel.com.');
+            btn.disabled = false;
+            btn.textContent = 'Submit review & claim my 50% back →';
+          }
+        } catch (err) {
+          console.error('Feedback form error:', err);
+          showError('Sorry, something went wrong sending your review. Please try again, or email hello@roamitravel.com — your refund won\'t be lost.');
+          btn.disabled = false;
+          btn.textContent = 'Submit review & claim my 50% back →';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
